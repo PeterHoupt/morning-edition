@@ -46,7 +46,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 .choice:disabled{opacity:.76;cursor:default}.choice.correct{border:2px solid var(--ok);background:var(--tint);opacity:1;color:var(--ok)}.choice.incorrect{border:2px solid var(--wrong);opacity:1;color:var(--wrong)}
 .feedback{background:var(--tint);border-radius:8px;padding:16px;margin-top:18px}.feedback strong{font-size:17px}.feedback p{margin-top:7px}.translation{font-style:italic;color:var(--muted)}.quiz-bottom{display:flex;justify-content:end;margin-top:18px}.quiz-result{margin-top:12px}.score{font:500 56px/1.1 Georgia,serif;color:var(--accent);margin:10px 0}
 .review{border-top:1px solid var(--line);padding-top:12px;margin-top:22px}.review-row{display:grid;grid-template-columns:1fr 1fr 22px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.review-row .result-mark{text-align:right;font-weight:750}.result-mark.ok{color:var(--ok)}.result-mark.bad{color:var(--wrong)}.review-row small{display:block;color:var(--muted)}
-.online-entry{position:relative;overflow:hidden;background:var(--paper);border:0;border-radius:6px;margin:15px auto 12px;width:100%;max-width:735px;height:540px}.online-entry iframe{display:block;border:0;width:730px;height:820px;transform-origin:top left;background:var(--paper)}
+.online-entry{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;min-height:120px;background:var(--paper);border:0;border-radius:6px;margin:15px auto 12px;padding:24px;text-align:center}
 .illustration{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid #dddccf;border-radius:6px;margin:15px auto 14px;min-height:215px;overflow:hidden;max-width:735px}.illustration img{display:block;width:100%;height:330px;object-fit:contain;padding:9px}#image-fallback{color:#444;text-align:center;padding:26px}
 .ops{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px;font-weight:650}
 .wisdom-quote{font:italic clamp(25px,4vw,37px)/1.5 Georgia,serif;margin:8px 0 20px;max-width:790px}.wisdom-source{color:var(--muted);font-size:14px;margin-bottom:28px}.wisdom-block{border-top:1px solid var(--line);padding-top:18px;margin-top:17px;max-width:750px}.wisdom-block h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:7px}.wisdom-block p{font:19px/1.65 Georgia,serif}.wisdom-practice{background:var(--tint);border-radius:8px;padding:17px 19px}
@@ -102,7 +102,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 <article class="mechanics" id="page-2" hidden>
 <div class="eyebrow"><span>507 Mechanical movements</span><span id="movement-count"></span></div>
 <h2 id="movement-title" tabindex="-1"></h2>
-<div class="online-entry" id="online-entry"><iframe id="original-frame" title="507 Mechanical Movements original animated page" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div>
+<div class="online-entry" id="online-entry"><p>Animated illustrations are hosted by 507 Movements and are not reproduced in this app.</p><a id="animation-direct" target="_blank" rel="noopener noreferrer">Open the animation on 507 Movements ↗</a></div>
 <div class="illustration" id="static-entry" hidden><img id="movement-image" alt=""><div id="image-fallback" hidden>Illustration unavailable offline.<br>Open the original page when connected.</div></div>
 <div class="ops"><button id="toggle-view">Static illustration</button><a id="movement-page" target="_blank" rel="noopener noreferrer">Open original page ↗</a><a id="movement-sim" target="_blank" rel="noopener noreferrer">Explore the simulation ↗</a></div>
 <p class="source">Henry T. Brown · <cite>Five Hundred and Seven Mechanical Movements</cite> · original illustrations via <a href="https://507movements.com/" target="_blank" rel="noopener noreferrer">507movements.com</a></p>
@@ -227,21 +227,13 @@ function resumeSpanish(){
  else selectSpanish(spanish.quizzes.length-1);
 }
 resumeSpanish();
-function fitMechanical(){
- const panel=el('online-entry'),frame=el('original-frame');
- if(page!==2||panel.hidden)return;
- const scale=Math.min(1,Math.max(.25,(panel.clientWidth-2)/730));
- frame.style.transform='scale('+scale+')';frame.style.marginLeft=Math.max(0,(panel.clientWidth-730*scale)/2)+'px';panel.style.height=Math.ceil(820*scale+2)+'px';
-}
 function updateMechanical(){
- const frame=el('original-frame');
- if(page!==2){if(frame.getAttribute('src')&&frame.getAttribute('src')!=='about:blank')frame.src='about:blank';return}
+ if(page!==2)return;
  el('online-entry').hidden=staticView;el('static-entry').hidden=!staticView;
  put('toggle-view',staticView?'Animated page':'Static illustration');
- if(staticView){if(frame.getAttribute('src')!=='about:blank')frame.src='about:blank';const img=el('movement-image');const url=mechanicalUrl.replace('/mm_','/img/mm_').replace('.html','.png');if(img.getAttribute('src')!==url){img.hidden=false;el('image-fallback').hidden=true;img.src=url}}
- else{if(frame.getAttribute('src')!==mechanicalUrl)frame.src=mechanicalUrl;fitMechanical()}
+ el('animation-direct').href=mechanicalUrl;
+ if(staticView){const img=el('movement-image');const url=mechanicalUrl.replace('/mm_','/img/mm_').replace('.html','.png');if(img.getAttribute('src')!==url){img.hidden=false;el('image-fallback').hidden=true;img.src=url}}
 }
-if(typeof ResizeObserver!=='undefined')new ResizeObserver(fitMechanical).observe(el('online-entry'));else window.addEventListener('resize',fitMechanical);
 function score(){return quiz.answers.reduce((total,a,i)=>total+(a===quiz.questions[i].correct?1:0),0)}
 function renderQuiz(){
  const done=quiz.position>=quiz.questions.length;

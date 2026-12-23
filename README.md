@@ -14,11 +14,21 @@ Open http://localhost:8000 in a browser. Stop the server with Ctrl+C. No package
 
 ## Publish
 
-Create a GitHub repository named `morning-edition`, then commit the contents of this folder at its root. For public hosting, publish from the main branch root via Settings → Pages. On GitHub Free, Pages requires a public repository; decide whether you are comfortable publishing the code and content before enabling it. A private working repository is fine during development. No repo has been created by this package.
+The existing repository is `PeterHoupt/morning-edition`. The intended GitHub Pages project URL is `https://peterhoupt.github.io/morning-edition/`.
 
-The app uses relative paths to work at a project Pages URL. Its Tech Talk repository links infer the owner/repository from a typical GitHub Pages project address; for a custom domain or local testing, set REPOSITORY_URL in index.html to the real repository URL.
+For public project hosting, publish the repository's `main` branch root through repository Settings → Pages. GitHub Pages requires a public repository on GitHub Free. The app uses relative paths for a project Pages URL. Its Tech Talk repository links infer the owner/repository from a typical GitHub Pages project address; for a custom domain or local testing, set `REPOSITORY_URL` in `index.html` to the real repository URL.
 
 [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+
+## Sources and attribution
+
+- Wisdom readings come from the repository's curated [content/wisdom.json](content/wisdom.json), with source links for Dhammapada editions on Project Gutenberg and Epictetus editions on Project Gutenberg or Standard Ebooks. The F. Max Müller Dhammapada edition and George Long/Standard Ebooks edition are source-specific references, but the repository's broader public-domain claims should be checked edition by edition. Project Gutenberg ebook 45109 is the Thomas W. Higginson *Enchiridion* edition and displays a 1948 copyright notice; it should not be represented as public domain without a separate rights determination.
+- Standard Ebooks states that it dedicates the entirety of its ebook files, including markup and cover art, to the public domain and provides further policy at [Standard Ebooks and the Public Domain](https://standardebooks.org/about/standard-ebooks-and-the-public-domain). This policy applies to Standard Ebooks contributions; underlying source text status may still depend on the relevant jurisdiction.
+- Mechanical movement titles are Henry T. Brown / *Five Hundred and Seven Mechanical Movements* titles stored in [content/mechanics.json](content/mechanics.json). The app attributes the material to 507 Movements and provides direct links to original pages. According to [507 Movements’ copyright information](https://507movements.com/about.html), 507 Movements states that it owns the copyright to its layout and animated illustrations and that animations may not be reproduced or embedded on other sites without permission. Morning Edition does not embed those animations; users follow direct links to 507 Movements. Static images and source text from the public-domain book are handled separately, and the app attributes 507 Movements. Reuse permission for 507 Simulations-hosted content remains to be established.
+- Merriam-Webster is linked as a user-facing dictionary destination; no Merriam-Webster content is copied into the app's word definitions.
+- Tech Talk references authoritative or primary sources where available, including The Turing Way, UK Government Data Quality Framework, Google ML Crash Course, OpenAI research, Microsoft Learn, Git documentation, SQLBolt, Snowflake documentation, and VS Code documentation. External sites retain their own terms.
+- The repository's quotations, excerpts, translations, and third-party source editions have not been independently audited for every copyright, attribution, or permission requirement. Specific content requiring review includes quotations and editions in `content/wisdom.json`, Standard Ebooks-linked editions, mechanical titles/illustrations/animations from external 507 sites, and any externally hosted or linked material. Provenance or permission concerns should not be assumed resolved by a public-domain claim or a source link.
+- Original app code and repository-authored explanatory text do not yet have a repository license; no repository license is selected here.
 
 ## Install and offline use
 

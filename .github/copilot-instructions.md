@@ -1,6 +1,6 @@
 # Morning Edition project instructions
 
-- Keep this a lightweight static HTML/CSS/JavaScript app. No framework, server database, accounts, or new dependencies without Peter's explicit approval.
+- Keep this a lightweight static HTML/CSS/JavaScript app. No framework, server database, accounts, or new dependencies without explicit approval.
 - Preserve the existing newspaper-inspired appearance and mobile-first experience. Weather appears only on Word of the Day.
 - Tech Talk helps working professionals gain confidence with technology and learn sound data practices. Explain why tools and practices matter. General coding concepts, not a standalone Python curriculum.
 - Tech Talk lessons are short, purposeful, sequential, and can be completed at any pace. Each has a substantive explanation, 2–3 quiz questions with clear feedback, and a practical activity only where it adds value. A practical exercise may be the subject of a subsequent lesson.
