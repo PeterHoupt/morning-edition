@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "es-0001",
+    "level": "A1",
+    "spanish": "Hola",
+    "english": "Hello",
+    "example": "Hola, ¿cómo estás?",
+    "translation": "Hello, how are you?"
+  },
+  {
+    "id": "es-0002",
+    "level": "A1",
+    "spanish": "Buenos días",
+    "english": "Good morning",
+    "example": "Buenos días, ¿cómo está usted?",
+    "translation": "Good morning, how are you? (polite)"
+  },
+  {
+    "id": "es-0003",
+    "level": "A1",
+    "spanish": "Buenas tardes",
+    "english": "Good afternoon",
+    "example": "Buenas tardes, señora.",
+    "translation": "Good afternoon, ma'am."
+  },
+  {
+    "id": "es-0004",
+    "level": "A1",
+    "spanish": "Buenas noches",
+    "english": "Good evening / good night",
+    "example": "Buenas noches, hasta mañana.",
+    "translation": "Good night, see you tomorrow."
+  },
+  {
+    "id": "es-0005",
+    "level": "A1",
+    "spanish": "¿Cómo estás?",
+    "english": "How are you?",
+    "example": "Hola, Ana. ¿Cómo estás?",
+    "translation": "Hi, Ana. How are you?"
+  },
+  {
+    "id": "es-0006",
+    "level": "A1",
+    "spanish": "Muy bien, gracias",
+    "english": "Very well, thank you",
+    "example": "Estoy muy bien, gracias.",
+    "translation": "I'm very well, thank you."
+  },
+  {
+    "id": "es-0007",
+    "level": "A1",
+    "spanish": "Por favor",
+    "english": "Please",
+    "example": "Un café, por favor.",
+    "translation": "A coffee, please."
+  },
+  {
+    "id": "es-0008",
+    "level": "A1",
+    "spanish": "Muchas gracias",
+    "english": "Thank you very much",
+    "example": "Muchas gracias por tu ayuda.",
+    "translation": "Thank you very much for your help."
+  },
+  {
+    "id": "es-0009",
+    "level": "A1",
+    "spanish": "De nada",
+    "english": "You're welcome",
+    "example": "Gracias. —De nada.",
+    "translation": "Thank you. —You're welcome."
+  },
+  {
+    "id": "es-0010",
+    "level": "A1",
+    "spanish": "Hasta luego",
+    "english": "See you later",
+    "example": "Hasta luego, nos vemos mañana.",
+    "translation": "See you later; see you tomorrow."
+  },
+  {
+    "id": "es-0011",
+    "level": "A1",
+    "spanish": "Me llamo…",
+    "english": "My name is…",
+    "example": "Hola, me llamo Pedro.",
+    "translation": "Hi, my name is Pedro."
+  },
+  {
+    "id": "es-0012",
+    "level": "A1",
+    "spanish": "Mucho gusto",
+    "english": "Nice to meet you",
+    "example": "Mucho gusto, soy María.",
+    "translation": "Nice to meet you, I'm María."
+  },
+  {
+    "id": "es-0013",
+    "level": "A1",
+    "spanish": "¿De dónde eres?",
+    "english": "Where are you from?",
+    "example": "¿De dónde eres? Soy de México.",
+    "translation": "Where are you from? I'm from Mexico."
+  },
+  {
+    "id": "es-0014",
+    "level": "A1",
+    "spanish": "Vivo en…",
+    "english": "I live in…",
+    "example": "Vivo en una ciudad grande.",
+    "translation": "I live in a big city."
+  },
+  {
+    "id": "es-0015",
+    "level": "A1",
+    "spanish": "Tengo…",
+    "english": "I have…",
+    "example": "Tengo dos hermanos.",
+    "translation": "I have two brothers."
+  },
+  {
+    "id": "es-0016",
+    "level": "A1",
+    "spanish": "La familia",
+    "english": "The family",
+    "example": "Mi familia vive en México.",
+    "translation": "My family lives in Mexico."
+  },
+  {
+    "id": "es-0017",
+    "level": "A1",
+    "spanish": "El desayuno",
+    "english": "Breakfast",
+    "example": "Como fruta en el desayuno.",
+    "translation": "I eat fruit for breakfast."
+  },
+  {
+    "id": "es-0018",
+    "level": "A1",
+    "spanish": "Tengo hambre",
+    "english": "I'm hungry",
+    "example": "Tengo hambre. ¿Comemos?",
+    "translation": "I'm hungry. Shall we eat?"
+  },
+  {
+    "id": "es-0019",
+    "level": "A1",
+    "spanish": "Tengo sed",
+    "english": "I'm thirsty",
+    "example": "Tengo sed. Quiero agua.",
+    "translation": "I'm thirsty. I want water."
+  },
+  {
+    "id": "es-0020",
+    "level": "A1",
+    "spanish": "Quiero…",
+    "english": "I want…",
+    "example": "Quiero un té, por favor.",
+    "translation": "I want a tea, please."
+  },
+  {
+    "id": "es-0021",
+    "level": "A1",
+    "spanish": "Me gusta…",
+    "english": "I like…",
+    "example": "Me gusta escuchar música.",
+    "translation": "I like listening to music."
+  },
+  {
+    "id": "es-0022",
+    "level": "A1",
+    "spanish": "No me gusta…",
+    "english": "I don't like…",
+    "example": "No me gusta el café frío.",
+    "translation": "I don't like cold coffee."
+  },
+  {
+    "id": "es-0023",
+    "level": "A1",
+    "spanish": "La casa",
+    "english": "The house / home",
+    "example": "Mi casa es pequeña.",
+    "translation": "My house is small."
+  },
+  {
+    "id": "es-0024",
+    "level": "A1",
+    "spanish": "La cocina",
+    "english": "The kitchen",
+    "example": "Mi mamá está en la cocina.",
+    "translation": "My mom is in the kitchen."
+  },
+  {
+    "id": "es-0025",
+    "level": "A1",
+    "spanish": "El agua",
+    "english": "Water",
+    "example": "Quiero un vaso de agua.",
+    "translation": "I want a glass of water. Agua is feminine, despite el in the singular."
+  },
+  {
+    "id": "es-0026",
+    "level": "A1",
+    "spanish": "El baño",
+    "english": "The bathroom",
+    "example": "¿Dónde está el baño?",
+    "translation": "Where is the bathroom?"
+  },
+  {
+    "id": "es-0027",
+    "level": "A1",
+    "spanish": "¿Cuánto cuesta?",
+    "english": "How much does it cost?",
+    "example": "¿Cuánto cuesta esta camisa?",
+    "translation": "How much does this shirt cost?"
+  },
+  {
+    "id": "es-0028",
+    "level": "A1",
+    "spanish": "El dinero",
+    "english": "Money",
+    "example": "No tengo dinero en efectivo.",
+    "translation": "I don't have cash."
+  },
+  {
+    "id": "es-0029",
+    "level": "A1",
+    "spanish": "La tienda",
+    "english": "The store",
+    "example": "La tienda está abierta.",
+    "translation": "The store is open."
+  },
+  {
+    "id": "es-0030",
+    "level": "A1",
+    "spanish": "La cuenta",
+    "english": "The bill / check",
+    "example": "La cuenta, por favor.",
+    "translation": "The check, please."
+  },
+  {
+    "id": "es-0031",
+    "level": "A1",
+    "spanish": "El camión",
+    "english": "The bus (Mexico)",
+    "example": "Voy al trabajo en camión.",
+    "translation": "I go to work by bus. Camión can also mean truck."
+  },
+  {
+    "id": "es-0032",
+    "level": "A1",
+    "spanish": "La calle",
+    "english": "The street",
+    "example": "La calle es muy larga.",
+    "translation": "The street is very long."
+  },
+  {
+    "id": "es-0033",
+    "level": "A1",
+    "spanish": "La mochila",
+    "english": "The backpack",
+    "example": "Mi mochila es azul.",
+    "translation": "My backpack is blue."
+  },
+  {
+    "id": "es-0034",
+    "level": "A1",
+    "spanish": "El celular",
+    "english": "The mobile phone",
+    "example": "¿Dónde está mi celular?",
+    "translation": "Where is my phone? Common term in Mexico."
+  },
+  {
+    "id": "es-0035",
+    "level": "A1",
+    "spanish": "La ropa",
+    "english": "Clothing",
+    "example": "Necesito ropa nueva.",
+    "translation": "I need new clothes."
+  },
+  {
+    "id": "es-0036",
+    "level": "A1",
+    "spanish": "La chamarra",
+    "english": "The jacket (Mexico)",
+    "example": "Tengo una chamarra negra.",
+    "translation": "I have a black jacket."
+  },
+  {
+    "id": "es-0037",
+    "level": "A1",
+    "spanish": "Hace frío",
+    "english": "It's cold",
+    "example": "Hoy hace frío.",
+    "translation": "It's cold today."
+  },
+  {
+    "id": "es-0038",
+    "level": "A1",
+    "spanish": "Hace calor",
+    "english": "It's hot",
+    "example": "Hace mucho calor en verano.",
+    "translation": "It's very hot in summer."
+  },
+  {
+    "id": "es-0039",
+    "level": "A1",
+    "spanish": "¿Qué hora es?",
+    "english": "What time is it?",
+    "example": "¿Qué hora es? Son las tres.",
+    "translation": "What time is it? It's three o'clock."
+  },
+  {
+    "id": "es-0040",
+    "level": "A1",
+    "spanish": "Hoy",
+    "english": "Today",
+    "example": "Hoy trabajo desde casa.",
+    "translation": "Today I work from home."
+  },
+  {
+    "id": "es-0041",
+    "level": "A1",
+    "spanish": "Mañana",
+    "english": "Tomorrow",
+    "example": "Mañana voy al parque.",
+    "translation": "Tomorrow I'm going to the park. La mañana also means morning."
+  },
+  {
+    "id": "es-0042",
+    "level": "A2",
+    "spanish": "Ayer",
+    "english": "Yesterday",
+    "example": "Ayer fui al supermercado.",
+    "translation": "Yesterday I went to the supermarket."
+  },
+  {
+    "id": "es-0043",
+    "level": "A2",
+    "spanish": "¿Me puede ayudar?",
+    "english": "Can you help me? (polite)",
+    "example": "Disculpe, ¿me puede ayudar?",
+    "translation": "Excuse me, can you help me?"
+  },
+  {
+    "id": "es-0044",
+    "level": "A2",
+    "spanish": "¿Dónde queda…?",
+    "english": "Where is…?",
+    "example": "¿Dónde queda el museo?",
+    "translation": "Where is the museum?"
+  },
+  {
+    "id": "es-0045",
+    "level": "A2",
+    "spanish": "A la derecha",
+    "english": "To the right",
+    "example": "La farmacia está a la derecha.",
+    "translation": "The pharmacy is on the right."
+  },
+  {
+    "id": "es-0046",
+    "level": "A2",
+    "spanish": "A la izquierda",
+    "english": "To the left",
+    "example": "Gira a la izquierda en la esquina.",
+    "translation": "Turn left at the corner."
+  },
+  {
+    "id": "es-0047",
+    "level": "A2",
+    "spanish": "Cerca de",
+    "english": "Near / close to",
+    "example": "El hotel está cerca de la estación.",
+    "translation": "The hotel is near the station."
+  },
+  {
+    "id": "es-0048",
+    "level": "A2",
+    "spanish": "La banqueta",
+    "english": "The sidewalk (Mexico)",
+    "example": "Camina por la banqueta.",
+    "translation": "Walk on the sidewalk."
+  },
+  {
+    "id": "es-0049",
+    "level": "A2",
+    "spanish": "La cuadra",
+    "english": "The city block",
+    "example": "El banco está a dos cuadras.",
+    "translation": "The bank is two blocks away."
+  },
+  {
+    "id": "es-0050",
+    "level": "A2",
+    "spanish": "El boleto",
+    "english": "The ticket",
+    "example": "Compré un boleto para el tren.",
+    "translation": "I bought a train ticket."
+  },
+  {
+    "id": "es-0051",
+    "level": "A2",
+    "spanish": "¿A qué hora…?",
+    "english": "At what time…?",
+    "example": "¿A qué hora sale el camión?",
+    "translation": "What time does the bus leave?"
+  },
+  {
+    "id": "es-0052",
+    "level": "A2",
+    "spanish": "La alberca",
+    "english": "The swimming pool (Mexico)",
+    "example": "El hotel tiene una alberca.",
+    "translation": "The hotel has a swimming pool."
+  },
+  {
+    "id": "es-0053",
+    "level": "A2",
+    "spanish": "Tengo ganas de…",
+    "english": "I feel like…",
+    "example": "Tengo ganas de caminar.",
+    "translation": "I feel like walking."
+  },
+  {
+    "id": "es-0054",
+    "level": "A2",
+    "spanish": "Voy a…",
+    "english": "I'm going to…",
+    "example": "Voy a preparar la cena.",
+    "translation": "I'm going to prepare dinner."
+  },
+  {
+    "id": "es-0055",
+    "level": "A2",
+    "spanish": "Acabo de…",
+    "english": "I just…",
+    "example": "Acabo de llegar a casa.",
+    "translation": "I just got home."
+  },
+  {
+    "id": "es-0056",
+    "level": "A2",
+    "spanish": "Tengo que…",
+    "english": "I have to…",
+    "example": "Tengo que levantarme temprano.",
+    "translation": "I have to get up early."
+  },
+  {
+    "id": "es-0057",
+    "level": "A2",
+    "spanish": "Necesito…",
+    "english": "I need…",
+    "example": "Necesito comprar leche.",
+    "translation": "I need to buy milk."
+  },
+  {
+    "id": "es-0058",
+    "level": "A2",
+    "spanish": "¿Puedes repetirlo?",
+    "english": "Can you repeat that?",
+    "example": "¿Puedes repetirlo más despacio?",
+    "translation": "Can you repeat that more slowly?"
+  },
+  {
+    "id": "es-0059",
+    "level": "A2",
+    "spanish": "No entiendo",
+    "english": "I don't understand",
+    "example": "Perdón, no entiendo la pregunta.",
+    "translation": "Sorry, I don't understand the question."
+  },
+  {
+    "id": "es-0060",
+    "level": "A2",
+    "spanish": "Más despacio",
+    "english": "More slowly",
+    "example": "¿Puede hablar más despacio, por favor?",
+    "translation": "Can you speak more slowly, please?"
+  },
+  {
+    "id": "es-0061",
+    "level": "A2",
+    "spanish": "¿Qué significa…?",
+    "english": "What does… mean?",
+    "example": "¿Qué significa esta palabra?",
+    "translation": "What does this word mean?"
+  },
+  {
+    "id": "es-0062",
+    "level": "A2",
+    "spanish": "Estoy aprendiendo…",
+    "english": "I'm learning…",
+    "example": "Estoy aprendiendo español.",
+    "translation": "I'm learning Spanish."
+  },
+  {
+    "id": "es-0063",
+    "level": "A2",
+    "spanish": "Me cuesta…",
+    "english": "I find it difficult to…",
+    "example": "Me cuesta hablar en español.",
+    "translation": "I find it difficult to speak Spanish."
+  },
+  {
+    "id": "es-0064",
+    "level": "A2",
+    "spanish": "Me duele…",
+    "english": "My … hurts",
+    "example": "Me duele la cabeza.",
+    "translation": "My head hurts."
+  },
+  {
+    "id": "es-0065",
+    "level": "A2",
+    "spanish": "El fin de semana",
+    "english": "The weekend",
+    "example": "¿Qué haces el fin de semana?",
+    "translation": "What are you doing this weekend?"
+  },
+  {
+    "id": "es-0066",
+    "level": "A2",
+    "spanish": "A veces",
+    "english": "Sometimes",
+    "example": "A veces voy al trabajo en bicicleta.",
+    "translation": "Sometimes I go to work by bicycle."
+  },
+  {
+    "id": "es-0067",
+    "level": "A2",
+    "spanish": "Casi siempre",
+    "english": "Almost always",
+    "example": "Casi siempre desayuno a las siete.",
+    "translation": "I almost always eat breakfast at seven."
+  },
+  {
+    "id": "es-0068",
+    "level": "A2",
+    "spanish": "Hace un año",
+    "english": "A year ago",
+    "example": "Empecé a estudiar español hace un año.",
+    "translation": "I started studying Spanish a year ago."
+  },
+  {
+    "id": "es-0069",
+    "level": "A2",
+    "spanish": "La última vez",
+    "english": "The last time",
+    "example": "La última vez fui con mi hermana.",
+    "translation": "The last time I went with my sister."
+  },
+  {
+    "id": "es-0070",
+    "level": "A2",
+    "spanish": "Me gustaría…",
+    "english": "I would like…",
+    "example": "Me gustaría visitar Oaxaca.",
+    "translation": "I would like to visit Oaxaca."
+  },
+  {
+    "id": "es-0071",
+    "level": "A2",
+    "spanish": "¿Me trae…?",
+    "english": "Could you bring me…? (polite)",
+    "example": "¿Me trae un vaso de agua, por favor?",
+    "translation": "Could you bring me a glass of water, please?"
+  },
+  {
+    "id": "es-0072",
+    "level": "A2",
+    "spanish": "Sin…",
+    "english": "Without…",
+    "example": "Un café sin azúcar, por favor.",
+    "translation": "A coffee without sugar, please."
+  },
+  {
+    "id": "es-0073",
+    "level": "A2",
+    "spanish": "¿Se puede…?",
+    "english": "Is it possible / allowed to…?",
+    "example": "¿Se puede pagar con tarjeta?",
+    "translation": "Can I pay by card?"
+  },
+  {
+    "id": "es-0074",
+    "level": "A2",
+    "spanish": "El mandado",
+    "english": "Grocery shopping / errands (Mexico)",
+    "example": "Voy a hacer el mandado.",
+    "translation": "I'm going to do the grocery shopping."
+  },
+  {
+    "id": "es-0075",
+    "level": "A2",
+    "spanish": "El tianguis",
+    "english": "The open-air market (Mexico)",
+    "example": "Compramos verduras en el tianguis.",
+    "translation": "We buy vegetables at the open-air market."
+  },
+  {
+    "id": "es-0076",
+    "level": "A2",
+    "spanish": "El antojo",
+    "english": "A craving",
+    "example": "Tengo antojo de tacos.",
+    "translation": "I'm craving tacos."
+  },
+  {
+    "id": "es-0077",
+    "level": "A2",
+    "spanish": "Platicar",
+    "english": "To chat (common in Mexico)",
+    "example": "Me gusta platicar con mis amigos.",
+    "translation": "I like chatting with my friends."
+  },
+  {
+    "id": "es-0078",
+    "level": "A2",
+    "spanish": "¿Mande?",
+    "english": "Pardon? (Mexico)",
+    "example": "¿Mande? No escuché bien.",
+    "translation": "Pardon? I didn't hear well. Traditional polite expression."
+  },
+  {
+    "id": "es-0079",
+    "level": "A2",
+    "spanish": "Qué padre",
+    "english": "How cool / that's great (Mexico)",
+    "example": "¡Qué padre tu bicicleta!",
+    "translation": "Your bike is so cool! Informal expression."
+  },
+  {
+    "id": "es-0080",
+    "level": "A2",
+    "spanish": "Sale",
+    "english": "Okay / agreed (Mexico)",
+    "example": "Nos vemos a las ocho. —Sale.",
+    "translation": "See you at eight. —Okay. Informal."
+  },
+  {
+    "id": "es-0081",
+    "level": "A2",
+    "spanish": "Buen provecho",
+    "english": "Enjoy your meal",
+    "example": "¡Buen provecho a todos!",
+    "translation": "Enjoy your meal, everyone!"
+  },
+  {
+    "id": "es-0082",
+    "level": "A1",
+    "spanish": "autobús",
+    "english": "the bus",
+    "example": "Una palabra útil es «autobús».",
+    "translation": "A useful word is 'the bus'."
+  },
+  {
+    "id": "es-0083",
+    "level": "A1",
+    "spanish": "estación de autobuses",
+    "english": "the bus station",
+    "example": "Una palabra útil es «estación de autobuses».",
+    "translation": "A useful word is 'the bus station'."
+  },
+  {
+    "id": "es-0084",
+    "level": "A1",
+    "spanish": "parada",
+    "english": "the stop",
+    "example": "Una palabra útil es «parada».",
+    "translation": "A useful word is 'the stop'."
+  },
+  {
+    "id": "es-0085",
+    "level": "A1",
+    "spanish": "tren",
+    "english": "the train",
+    "example": "Una palabra útil es «tren».",
+    "translation": "A useful word is 'the train'."
+  },
+  {
+    "id": "es-0086",
+    "level": "A1",
+    "spanish": "estación",
+    "english": "the station",
+    "example": "Una palabra útil es «estación».",
+    "translation": "A useful word is 'the station'."
+  },
+  {
+    "id": "es-0087",
+    "level": "A1",
+    "spanish": "avión",
+    "english": "the airplane",
+    "example": "Una palabra útil es «avión».",
+    "translation": "A useful word is 'the airplane'."
+  },
+  {
+    "id": "es-0088",
+    "level": "A1",
+    "spanish": "aeropuerto",
+    "english": "the airport",
+    "example": "Una palabra útil es «aeropuerto».",
+    "translation": "A useful word is 'the airport'."
+  },
+  {
+    "id": "es-0089",
+    "level": "A1",
+    "spanish": "billete",
+    "english": "the ticket",
+    "example": "Una palabra útil es «billete».",
+    "translation": "A useful word is 'the ticket'."
+  },
+  {
+    "id": "es-0090",
+    "level": "A1",
+    "spanish": "boleto",
+    "english": "the ticket",
+    "example": "Una palabra útil es «boleto».",
+    "translation": "A useful word is 'the ticket'."
+  },
+  {
+    "id": "es-0091",
+    "level": "A1",
+    "spanish": "pasaporte",
+    "english": "the passport",
+    "example": "Una palabra útil es «pasaporte».",
+    "translation": "A useful word is 'the passport'."
+  },
+  {
+    "id": "es-0092",
+    "level": "A1",
+    "spanish": "equipaje",
+    "english": "the luggage",
+    "example": "Una palabra útil es «equipaje».",
+    "translation": "A useful word is 'the luggage'."
+  },
+  {
+    "id": "es-0093",
+    "level": "A1",
+    "spanish": "maleta",
+    "english": "the suitcase",
+    "example": "Una palabra útil es «maleta».",
+    "translation": "A useful word is 'the suitcase'."
+  },
+  {
+    "id": "es-0094",
+    "level": "A1",
+    "spanish": "taxi",
+    "english": "the taxi",
+    "example": "Una palabra útil es «taxi».",
+    "translation": "A useful word is 'the taxi'."
+  },
+  {
+    "id": "es-0095",
+    "level": "A1",
+    "spanish": "pasajero",
+    "english": "the passenger",
+    "example": "Una palabra útil es «pasajero».",
+    "translation": "A useful word is 'the passenger'."
+  },
+  {
+    "id": "es-0096",
+    "level": "A1",
+    "spanish": "salida",
+    "english": "the departure",
+    "example": "Una palabra útil es «salida».",
+    "translation": "A useful word is 'the departure'."
+  },
+  {
+    "id": "es-0097",
+    "level": "A1",
+    "spanish": "llegada",
+    "english": "the arrival",
+    "example": "Una palabra útil es «llegada».",
+    "translation": "A useful word is 'the arrival'."
+  },
+  {
+    "id": "es-0098",
+    "level": "A1",
+    "spanish": "retraso",
+    "english": "the delay",
+    "example": "Una palabra útil es «retraso».",
+    "translation": "A useful word is 'the delay'."
+  },
+  {
+    "id": "es-0099",
+    "level": "A1",
+    "spanish": "horario",
+    "english": "the schedule",
+    "example": "Una palabra útil es «horario».",
+    "translation": "A useful word is 'the schedule'."
+  },
+  {
+    "id": "es-0100",
+    "level": "A1",
+    "spanish": "trayecto",
+    "english": "the route",
+    "example": "Una palabra útil es «trayecto».",
+    "translation": "A useful word is 'the route'."
+  },
+  {
+    "id": "es-0101",
+    "level": "A1",
+    "spanish": "asiento",
+    "english": "the seat",
+    "example": "Una palabra útil es «asiento».",
+    "translation": "A useful word is 'the seat'."
+  },
+  {
+    "id": "es-0102",
+    "level": "A1",
+    "spanish": "cambio",
+    "english": "the transfer",
+    "example": "Una palabra útil es «cambio».",
+    "translation": "A useful word is 'the transfer'."
+  },
+  {
+    "id": "es-0103",
+    "level": "A2",
+    "spanish": "ida y vuelta",
+    "english": "round trip",
+    "example": "Una expresión útil es «ida y vuelta».",
+    "translation": "A useful expression is 'round trip'."
+  },
+  {
+    "id": "es-0104",
+    "level": "A2",
+    "spanish": "sólo ida",
+    "english": "one way",
+    "example": "Una expresión útil es «sólo ida».",
+    "translation": "A useful expression is 'one way'."
+  },
+  {
+    "id": "es-0105",
+    "level": "A1",
+    "spanish": "¿A qué hora sale?",
+    "english": "What time does it leave?",
+    "example": "Una expresión útil es «¿A qué hora sale?».",
+    "translation": "A useful expression is 'What time does it leave?'."
+  },
+  {
+    "id": "es-0106",
+    "level": "A1",
+    "spanish": "¿Dónde bajo?",
+    "english": "Where do I get off?",
+    "example": "Una expresión útil es «¿Dónde bajo?».",
+    "translation": "A useful expression is 'Where do I get off?'."
+  },
+  {
+    "id": "es-0107",
+    "level": "A1",
+    "spanish": "¿Es directo?",
+    "english": "Is it direct?",
+    "example": "Una expresión útil es «¿Es directo?».",
+    "translation": "A useful expression is 'Is it direct?'."
+  },
+  {
+    "id": "es-0108",
+    "level": "A1",
+    "spanish": "¿Cuánto cuesta el pasaje?",
+    "english": "How much is the fare?",
+    "example": "Una expresión útil es «¿Cuánto cuesta el pasaje?».",
+    "translation": "A useful expression is 'How much is the fare?'."
+  },
+  {
+    "id": "es-0109",
+    "level": "A1",
+    "spanish": "Quiero reservar",
+    "english": "I want to reserve",
+    "example": "Una expresión útil es «Quiero reservar».",
+    "translation": "A useful expression is 'I want to reserve'."
+  },
+  {
+    "id": "es-0110",
+    "level": "A2",
+    "spanish": "confirmar",
+    "english": "to confirm",
+    "example": "Voy a confirmar mañana.",
+    "translation": "I'm going to confirm tomorrow."
+  },
+  {
+    "id": "es-0111",
+    "level": "A2",
+    "spanish": "cancelar",
+    "english": "to cancel",
+    "example": "Voy a cancelar mañana.",
+    "translation": "I'm going to cancel tomorrow."
+  },
+  {
+    "id": "es-0112",
+    "level": "A2",
+    "spanish": "facturar",
+    "english": "to check in luggage",
+    "example": "Voy a facturar mañana.",
+    "translation": "I'm going to check in luggage tomorrow."
+  },
+  {
+    "id": "es-0113",
+    "level": "A2",
+    "spanish": "abordar",
+    "english": "to board",
+    "example": "Voy a abordar mañana.",
+    "translation": "I'm going to board tomorrow."
+  },
+  {
+    "id": "es-0114",
+    "level": "A2",
+    "spanish": "transbordar",
+    "english": "to transfer",
+    "example": "Voy a transbordar mañana.",
+    "translation": "I'm going to transfer tomorrow."
+  },
+  {
+    "id": "es-0115",
+    "level": "A1",
+    "spanish": "hotel",
+    "english": "the hotel",
+    "example": "Una palabra útil es «hotel».",
+    "translation": "A useful word is 'the hotel'."
+  },
+  {
+    "id": "es-0116",
+    "level": "A1",
+    "spanish": "habitación",
+    "english": "the room",
+    "example": "Una palabra útil es «habitación».",
+    "translation": "A useful word is 'the room'."
+  },
+  {
+    "id": "es-0117",
+    "level": "A1",
+    "spanish": "recepción",
+    "english": "the reception desk",
+    "example": "Una palabra útil es «recepción».",
+    "translation": "A useful word is 'the reception desk'."
+  },
+  {
+    "id": "es-0118",
+    "level": "A1",
+    "spanish": "recepcionista",
+    "english": "the receptionist",
+    "example": "Una palabra útil es «recepcionista».",
+    "translation": "A useful word is 'the receptionist'."
+  },
+  {
+    "id": "es-0119",
+    "level": "A1",
+    "spanish": "llave",
+    "english": "the key",
+    "example": "Una palabra útil es «llave».",
+    "translation": "A useful word is 'the key'."
+  },
+  {
+    "id": "es-0120",
+    "level": "A2",
+    "spanish": "tarjeta de acceso",
+    "english": "the key card",
+    "example": "Una palabra útil es «tarjeta de acceso».",
+    "translation": "A useful word is 'the key card'."
+  },
+  {
+    "id": "es-0121",
+    "level": "A1",
+    "spanish": "cama",
+    "english": "the bed",
+    "example": "Una palabra útil es «cama».",
+    "translation": "A useful word is 'the bed'."
+  },
+  {
+    "id": "es-0122",
+    "level": "A2",
+    "spanish": "sábana",
+    "english": "the sheet",
+    "example": "Una palabra útil es «sábana».",
+    "translation": "A useful word is 'the sheet'."
+  },
+  {
+    "id": "es-0123",
+    "level": "A1",
+    "spanish": "toalla",
+    "english": "the towel",
+    "example": "Una palabra útil es «toalla».",
+    "translation": "A useful word is 'the towel'."
+  },
+  {
+    "id": "es-0124",
+    "level": "A1",
+    "spanish": "ducha",
+    "english": "the shower",
+    "example": "Una palabra útil es «ducha».",
+    "translation": "A useful word is 'the shower'."
+  },
+  {
+    "id": "es-0125",
+    "level": "A1",
+    "spanish": "baño",
+    "english": "the bathroom",
+    "example": "Una palabra útil es «baño».",
+    "translation": "A useful word is 'the bathroom'."
+  },
+  {
+    "id": "es-0126",
+    "level": "A1",
+    "spanish": "aire acondicionado",
+    "english": "the air conditioning",
+    "example": "Una palabra útil es «aire acondicionado».",
+    "translation": "A useful word is 'the air conditioning'."
+  },
+  {
+    "id": "es-0127",
+    "level": "A2",
+    "spanish": "toallero",
+    "english": "the towel rack",
+    "example": "Una palabra útil es «toallero».",
+    "translation": "A useful word is 'the towel rack'."
+  },
+  {
+    "id": "es-0128",
+    "level": "A1",
+    "spanish": "wifi",
+    "english": "wifi",
+    "example": "Una palabra útil es «wifi».",
+    "translation": "A useful word is 'wifi'."
+  },
+  {
+    "id": "es-0129",
+    "level": "A1",
+    "spanish": "contraseña",
+    "english": "the password",
+    "example": "Una palabra útil es «contraseña».",
+    "translation": "A useful word is 'the password'."
+  },
+  {
+    "id": "es-0130",
+    "level": "A2",
+    "spanish": "desayuno incluido",
+    "english": "breakfast included",
+    "example": "Una expresión útil es «desayuno incluido».",
+    "translation": "A useful expression is 'breakfast included'."
+  },
+  {
+    "id": "es-0131",
+    "level": "A1",
+    "spanish": "ocupado",
+    "english": "occupied",
+    "example": "Este lugar está ocupado.",
+    "translation": "This place is occupied."
+  },
+  {
+    "id": "es-0132",
+    "level": "A2",
+    "spanish": "disponible",
+    "english": "available",
+    "example": "Este lugar está disponible.",
+    "translation": "This place is available."
+  },
+  {
+    "id": "es-0133",
+    "level": "A1",
+    "spanish": "cómodo",
+    "english": "comfortable",
+    "example": "Este lugar está cómodo.",
+    "translation": "This place is comfortable."
+  },
+  {
+    "id": "es-0134",
+    "level": "A1",
+    "spanish": "limpio",
+    "english": "clean",
+    "example": "Este lugar está limpio.",
+    "translation": "This place is clean."
+  },
+  {
+    "id": "es-0135",
+    "level": "A2",
+    "spanish": "ruidoso",
+    "english": "noisy",
+    "example": "Este lugar está ruidoso.",
+    "translation": "This place is noisy."
+  },
+  {
+    "id": "es-0136",
+    "level": "A1",
+    "spanish": "reserva",
+    "english": "the reservation",
+    "example": "Una palabra útil es «reserva».",
+    "translation": "A useful word is 'the reservation'."
+  },
+  {
+    "id": "es-0137",
+    "level": "A2",
+    "spanish": "check-in",
+    "english": "check-in",
+    "example": "Una palabra útil es «check-in».",
+    "translation": "A useful word is 'check-in'."
+  },
+  {
+    "id": "es-0138",
+    "level": "A2",
+    "spanish": "checkout",
+    "english": "check-out",
+    "example": "Una palabra útil es «checkout».",
+    "translation": "A useful word is 'check-out'."
+  },
+  {
+    "id": "es-0139",
+    "level": "A1",
+    "spanish": "¿Tiene habitaciones?",
+    "english": "Do you have rooms?",
+    "example": "Una expresión útil es «¿Tiene habitaciones?».",
+    "translation": "A useful expression is 'Do you have rooms?'."
+  },
+  {
+    "id": "es-0140",
+    "level": "A1",
+    "spanish": "¿Está incluido?",
+    "english": "Is it included?",
+    "example": "Una expresión útil es «¿Está incluido?».",
+    "translation": "A useful expression is 'Is it included?'."
+  },
+  {
+    "id": "es-0141",
+    "level": "A1",
+    "spanish": "Una habitación para dos",
+    "english": "A room for two",
+    "example": "Una expresión útil es «Una habitación para dos».",
+    "translation": "A useful expression is 'A room for two'."
+  },
+  {
+    "id": "es-0142",
+    "level": "A1",
+    "spanish": "¿A qué hora es el desayuno?",
+    "english": "What time is breakfast?",
+    "example": "Una expresión útil es «¿A qué hora es el desayuno?».",
+    "translation": "A useful expression is 'What time is breakfast?'."
+  },
+  {
+    "id": "es-0143",
+    "level": "A1",
+    "spanish": "la cama está cómoda",
+    "english": "the bed is comfortable",
+    "example": "Una expresión útil es «la cama está cómoda».",
+    "translation": "A useful expression is 'the bed is comfortable'."
+  },
+  {
+    "id": "es-0144",
+    "level": "A1",
+    "spanish": "reservar",
+    "english": "to reserve",
+    "example": "Voy a reservar mañana.",
+    "translation": "I'm going to reserve tomorrow."
+  },
+  {
+    "id": "es-0145",
+    "level": "A2",
+    "spanish": "hospedarme",
+    "english": "to stay",
+    "example": "Voy a hospedarme mañana.",
+    "translation": "I'm going to stay tomorrow."
+  },
+  {
+    "id": "es-0146",
+    "level": "A2",
+    "spanish": "registrarme",
+    "english": "to check in",
+    "example": "Voy a registrarme mañana.",
+    "translation": "I'm going to check in tomorrow."
+  },
+  {
+    "id": "es-0147",
+    "level": "A1",
+    "spanish": "menú",
+    "english": "the menu",
+    "example": "Una palabra útil es «menú».",
+    "translation": "A useful word is 'the menu'."
+  },
+  {
+    "id": "es-0148",
+    "level": "A1",
+    "spanish": "mesa",
+    "english": "the table",
+    "example": "Una palabra útil es «mesa».",
+    "translation": "A useful word is 'the table'."
+  },
+  {
+    "id": "es-0149",
+    "level": "A1",
+    "spanish": "mesero",
+    "english": "the waiter",
+    "example": "Una palabra útil es «mesero».",
+    "translation": "A useful word is 'the waiter'."
+  },
+  {
+    "id": "es-0150",
+    "level": "A1",
+    "spanish": "mesera",
+    "english": "the waitress",
+    "example": "Una palabra útil es «mesera».",
+    "translation": "A useful word is 'the waitress'."
+  },
+  {
+    "id": "es-0151",
+    "level": "A1",
+    "spanish": "cuenta",
+    "english": "the bill",
+    "example": "Una palabra útil es «cuenta».",
+    "translation": "A useful word is 'the bill'."
+  },
+  {
+    "id": "es-0152",
+    "level": "A1",
+    "spanish": "propina",
+    "english": "the tip",
+    "example": "Una palabra útil es «propina».",
+    "translation": "A useful word is 'the tip'."
+  },
+  {
+    "id": "es-0153",
+    "level": "A1",
+    "spanish": "desayuno",
+    "english": "breakfast",
+    "example": "Una palabra útil es «desayuno».",
+    "translation": "A useful word is 'breakfast'."
+  },
+  {
+    "id": "es-0154",
+    "level": "A1",
+    "spanish": "comida",
+    "english": "lunch",
+    "example": "Una palabra útil es «comida».",
+    "translation": "A useful word is 'lunch'."
+  },
+  {
+    "id": "es-0155",
+    "level": "A1",
+    "spanish": "cena",
+    "english": "dinner",
+    "example": "Una palabra útil es «cena».",
+    "translation": "A useful word is 'dinner'."
+  },
+  {
+    "id": "es-0156",
+    "level": "A1",
+    "spanish": "entrada",
+    "english": "starter",
+    "example": "Una palabra útil es «entrada».",
+    "translation": "A useful word is 'starter'."
+  },
+  {
+    "id": "es-0157",
+    "level": "A2",
+    "spanish": "plato fuerte",
+    "english": "main course",
+    "example": "Una palabra útil es «plato fuerte».",
+    "translation": "A useful word is 'main course'."
+  },
+  {
+    "id": "es-0158",
+    "level": "A1",
+    "spanish": "postre",
+    "english": "dessert",
+    "example": "Una palabra útil es «postre».",
+    "translation": "A useful word is 'dessert'."
+  },
+  {
+    "id": "es-0159",
+    "level": "A1",
+    "spanish": "bebida",
+    "english": "drink",
+    "example": "Una palabra útil es «bebida».",
+    "translation": "A useful word is 'drink'."
+  },
+  {
+    "id": "es-0160",
+    "level": "A1",
+    "spanish": "agua",
+    "english": "water",
+    "example": "Una palabra útil es «agua».",
+    "translation": "A useful word is 'water'."
+  },
+  {
+    "id": "es-0161",
+    "level": "A1",
+    "spanish": "café",
+    "english": "coffee",
+    "example": "Una palabra útil es «café».",
+    "translation": "A useful word is 'coffee'."
+  },
+  {
+    "id": "es-0162",
+    "level": "A1",
+    "spanish": "té",
+    "english": "tea",
+    "example": "Una palabra útil es «té».",
+    "translation": "A useful word is 'tea'."
+  },
+  {
+    "id": "es-0163",
+    "level": "A1",
+    "spanish": "jugo",
+    "english": "juice",
+    "example": "Una palabra útil es «jugo».",
+    "translation": "A useful word is 'juice'."
+  },
+  {
+    "id": "es-0164",
+    "level": "A1",
+    "spanish": "pan",
+    "english": "bread",
+    "example": "Una palabra útil es «pan».",
+    "translation": "A useful word is 'bread'."
+  },
+  {
+    "id": "es-0165",
+    "level": "A1",
+    "spanish": "arroz",
+    "english": "rice",
+    "example": "Una palabra útil es «arroz».",
+    "translation": "A useful word is 'rice'."
+  },
+  {
+    "id": "es-0166",
+    "level": "A1",
+    "spanish": "pollo",
+    "english": "chicken",
+    "example": "Una palabra útil es «pollo».",
+    "translation": "A useful word is 'chicken'."
+  },
+  {
+    "id": "es-0167",
+    "level": "A1",
+    "spanish": "carne",
+    "english": "meat",
+    "example": "Una palabra útil es «carne».",
+    "translation": "A useful word is 'meat'."
+  },
+  {
+    "id": "es-0168",
+    "level": "A1",
+    "spanish": "pescado",
+    "english": "fish",
+    "example": "Una palabra útil es «pescado».",
+    "translation": "A useful word is 'fish'."
+  },
+  {
+    "id": "es-0169",
+    "level": "A1",
+    "spanish": "verduras",
+    "english": "vegetables",
+    "example": "Una palabra útil es «verduras».",
+    "translation": "A useful word is 'vegetables'."
+  },
+  {
+    "id": "es-0170",
+    "level": "A1",
+    "spanish": "fruta",
+    "english": "fruit",
+    "example": "Una palabra útil es «fruta».",
+    "translation": "A useful word is 'fruit'."
+  },
+  {
+    "id": "es-0171",
+    "level": "A1",
+    "spanish": "picante",
+    "english": "spicy",
+    "example": "Este lugar está picante.",
+    "translation": "This place is spicy."
+  },
+  {
+    "id": "es-0172",
+    "level": "A1",
+    "spanish": "dulce",
+    "english": "sweet",
+    "example": "Este lugar está dulce.",
+    "translation": "This place is sweet."
+  },
+  {
+    "id": "es-0173",
+    "level": "A2",
+    "spanish": "salado",
+    "english": "savory",
+    "example": "Este lugar está salado.",
+    "translation": "This place is savory."
+  },
+  {
+    "id": "es-0174",
+    "level": "A1",
+    "spanish": "sin hielo",
+    "english": "without ice",
+    "example": "Una expresión útil es «sin hielo».",
+    "translation": "A useful expression is 'without ice'."
+  },
+  {
+    "id": "es-0175",
+    "level": "A1",
+    "spanish": "para llevar",
+    "english": "to go",
+    "example": "Una expresión útil es «para llevar».",
+    "translation": "A useful expression is 'to go'."
+  },
+  {
+    "id": "es-0176",
+    "level": "A1",
+    "spanish": "La cuenta, por favor",
+    "english": "The bill, please",
+    "example": "Una expresión útil es «La cuenta, por favor».",
+    "translation": "A useful expression is 'The bill, please'."
+  },
+  {
+    "id": "es-0177",
+    "level": "A1",
+    "spanish": "¿Qué recomienda?",
+    "english": "What do you recommend?",
+    "example": "Una expresión útil es «¿Qué recomienda?».",
+    "translation": "A useful expression is 'What do you recommend?'."
+  },
+  {
+    "id": "es-0178",
+    "level": "A1",
+    "spanish": "¿Está picante?",
+    "english": "Is it spicy?",
+    "example": "Una expresión útil es «¿Está picante?».",
+    "translation": "A useful expression is 'Is it spicy?'."
+  },
+  {
+    "id": "es-0179",
+    "level": "A1",
+    "spanish": "pedir",
+    "english": "to order",
+    "example": "Voy a pedir mañana.",
+    "translation": "I'm going to order tomorrow."
+  },
+  {
+    "id": "es-0180",
+    "level": "A2",
+    "spanish": "probar",
+    "english": "to try",
+    "example": "Voy a probar mañana.",
+    "translation": "I'm going to try tomorrow."
+  },
+  {
+    "id": "es-0181",
+    "level": "A2",
+    "spanish": "reservar una mesa",
+    "english": "to reserve a table",
+    "example": "Voy a reservar una mesa mañana.",
+    "translation": "I'm going to reserve a table tomorrow."
+  },
+  {
+    "id": "es-0182",
+    "level": "A1",
+    "spanish": "tienda",
+    "english": "the store",
+    "example": "Una palabra útil es «tienda».",
+    "translation": "A useful word is 'the store'."
+  },
+  {
+    "id": "es-0183",
+    "level": "A1",
+    "spanish": "mercado",
+    "english": "the market",
+    "example": "Una palabra útil es «mercado».",
+    "translation": "A useful word is 'the market'."
+  },
+  {
+    "id": "es-0184",
+    "level": "A1",
+    "spanish": "supermercado",
+    "english": "the supermarket",
+    "example": "Una palabra útil es «supermercado».",
+    "translation": "A useful word is 'the supermarket'."
+  },
+  {
+    "id": "es-0185",
+    "level": "A1",
+    "spanish": "centro comercial",
+    "english": "the shopping center",
+    "example": "Una palabra útil es «centro comercial».",
+    "translation": "A useful word is 'the shopping center'."
+  },
+  {
+    "id": "es-0186",
+    "level": "A1",
+    "spanish": "precio",
+    "english": "the price",
+    "example": "Una palabra útil es «precio».",
+    "translation": "A useful word is 'the price'."
+  },
+  {
+    "id": "es-0187",
+    "level": "A1",
+    "spanish": "descuento",
+    "english": "the discount",
+    "example": "Una palabra útil es «descuento».",
+    "translation": "A useful word is 'the discount'."
+  },
+  {
+    "id": "es-0188",
+    "level": "A1",
+    "spanish": "oferta",
+    "english": "the sale",
+    "example": "Una palabra útil es «oferta».",
+    "translation": "A useful word is 'the sale'."
+  },
+  {
+    "id": "es-0189",
+    "level": "A1",
+    "spanish": "caja",
+    "english": "the checkout",
+    "example": "Una palabra útil es «caja».",
+    "translation": "A useful word is 'the checkout'."
+  },
+  {
+    "id": "es-0190",
+    "level": "A1",
+    "spanish": "efectivo",
+    "english": "cash",
+    "example": "Una palabra útil es «efectivo».",
+    "translation": "A useful word is 'cash'."
+  },
+  {
+    "id": "es-0191",
+    "level": "A1",
+    "spanish": "tarjeta",
+    "english": "the card",
+    "example": "Una palabra útil es «tarjeta».",
+    "translation": "A useful word is 'the card'."
+  },
+  {
+    "id": "es-0192",
+    "level": "A1",
+    "spanish": "recibo",
+    "english": "the receipt",
+    "example": "Una palabra útil es «recibo».",
+    "translation": "A useful word is 'the receipt'."
+  },
+  {
+    "id": "es-0193",
+    "level": "A1",
+    "spanish": "talla",
+    "english": "the size",
+    "example": "Una palabra útil es «talla».",
+    "translation": "A useful word is 'the size'."
+  },
+  {
+    "id": "es-0194",
+    "level": "A1",
+    "spanish": "calidad",
+    "english": "quality",
+    "example": "Una palabra útil es «calidad».",
+    "translation": "A useful word is 'quality'."
+  },
+  {
+    "id": "es-0195",
+    "level": "A1",
+    "spanish": "caro",
+    "english": "expensive",
+    "example": "Este lugar está caro.",
+    "translation": "This place is expensive."
+  },
+  {
+    "id": "es-0196",
+    "level": "A1",
+    "spanish": "barato",
+    "english": "cheap",
+    "example": "Este lugar está barato.",
+    "translation": "This place is cheap."
+  },
+  {
+    "id": "es-0197",
+    "level": "A1",
+    "spanish": "grande",
+    "english": "large",
+    "example": "Este lugar está grande.",
+    "translation": "This place is large."
+  },
+  {
+    "id": "es-0198",
+    "level": "A1",
+    "spanish": "pequeño",
+    "english": "small",
+    "example": "Este lugar está pequeño.",
+    "translation": "This place is small."
+  },
+  {
+    "id": "es-0199",
+    "level": "A1",
+    "spanish": "abierto",
+    "english": "open",
+    "example": "Este lugar está abierto.",
+    "translation": "This place is open."
+  },
+  {
+    "id": "es-0200",
+    "level": "A1",
+    "spanish": "cerrado",
+    "english": "closed",
+    "example": "Este lugar está cerrado.",
+    "translation": "This place is closed."
+  },
+  {
+    "id": "es-0201",
+    "level": "A1",
+    "spanish": "¿Tiene otro color?",
+    "english": "Do you have another color?",
+    "example": "Una expresión útil es «¿Tiene otro color?».",
+    "translation": "A useful expression is 'Do you have another color?'."
+  },
+  {
+    "id": "es-0202",
+    "level": "A1",
+    "spanish": "¿Puedo pagar con tarjeta?",
+    "english": "Can I pay by card?",
+    "example": "Una expresión útil es «¿Puedo pagar con tarjeta?».",
+    "translation": "A useful expression is 'Can I pay by card?'."
+  },
+  {
+    "id": "es-0203",
+    "level": "A1",
+    "spanish": "Me gustaría esto",
+    "english": "I would like this",
+    "example": "Una expresión útil es «Me gustaría esto».",
+    "translation": "A useful expression is 'I would like this'."
+  },
+  {
+    "id": "es-0204",
+    "level": "A1",
+    "spanish": "¿Hay descuento?",
+    "english": "Is there a discount?",
+    "example": "Una expresión útil es «¿Hay descuento?».",
+    "translation": "A useful expression is 'Is there a discount?'."
+  },
+  {
+    "id": "es-0205",
+    "level": "A1",
+    "spanish": "Necesito una bolsa",
+    "english": "I need a bag",
+    "example": "Una expresión útil es «Necesito una bolsa».",
+    "translation": "A useful expression is 'I need a bag'."
+  },
+  {
+    "id": "es-0206",
+    "level": "A1",
+    "spanish": "comprar",
+    "english": "to buy",
+    "example": "Voy a comprar mañana.",
+    "translation": "I'm going to buy tomorrow."
+  },
+  {
+    "id": "es-0207",
+    "level": "A1",
+    "spanish": "vender",
+    "english": "to sell",
+    "example": "Voy a vender mañana.",
+    "translation": "I'm going to sell tomorrow."
+  },
+  {
+    "id": "es-0208",
+    "level": "A2",
+    "spanish": "probarse",
+    "english": "to try on",
+    "example": "Voy a probarse mañana.",
+    "translation": "I'm going to try on tomorrow."
+  },
+  {
+    "id": "es-0209",
+    "level": "A1",
+    "spanish": "pagar",
+    "english": "to pay",
+    "example": "Voy a pagar mañana.",
+    "translation": "I'm going to pay tomorrow."
+  },
+  {
+    "id": "es-0210",
+    "level": "A1",
+    "spanish": "caminar",
+    "english": "to walk",
+    "example": "Voy a caminar mañana.",
+    "translation": "I'm going to walk tomorrow."
+  },
+  {
+    "id": "es-0211",
+    "level": "A1",
+    "spanish": "correr",
+    "english": "to run",
+    "example": "Voy a correr mañana.",
+    "translation": "I'm going to run tomorrow."
+  },
+  {
+    "id": "es-0212",
+    "level": "A1",
+    "spanish": "conducir",
+    "english": "to drive",
+    "example": "Voy a conducir mañana.",
+    "translation": "I'm going to drive tomorrow."
+  },
+  {
+    "id": "es-0213",
+    "level": "A1",
+    "spanish": "manejar",
+    "english": "to drive",
+    "example": "Voy a manejar mañana.",
+    "translation": "I'm going to drive tomorrow."
+  },
+  {
+    "id": "es-0214",
+    "level": "A1",
+    "spanish": "viajar",
+    "english": "to travel",
+    "example": "Voy a viajar mañana.",
+    "translation": "I'm going to travel tomorrow."
+  },
+  {
+    "id": "es-0215",
+    "level": "A1",
+    "spanish": "llegar",
+    "english": "to arrive",
+    "example": "Voy a llegar mañana.",
+    "translation": "I'm going to arrive tomorrow."
+  },
+  {
+    "id": "es-0216",
+    "level": "A1",
+    "spanish": "salir",
+    "english": "to leave",
+    "example": "Voy a salir mañana.",
+    "translation": "I'm going to leave tomorrow."
+  },
+  {
+    "id": "es-0217",
+    "level": "A1",
+    "spanish": "entrar",
+    "english": "to enter",
+    "example": "Voy a entrar mañana.",
+    "translation": "I'm going to enter tomorrow."
+  },
+  {
+    "id": "es-0218",
+    "level": "A1",
+    "spanish": "subir",
+    "english": "to go up",
+    "example": "Voy a subir mañana.",
+    "translation": "I'm going to go up tomorrow."
+  },
+  {
+    "id": "es-0219",
+    "level": "A1",
+    "spanish": "bajar",
+    "english": "to go down",
+    "example": "Voy a bajar mañana.",
+    "translation": "I'm going to go down tomorrow."
+  },
+  {
+    "id": "es-0220",
+    "level": "A1",
+    "spanish": "esperar",
+    "english": "to wait",
+    "example": "Voy a esperar mañana.",
+    "translation": "I'm going to wait tomorrow."
+  },
+  {
+    "id": "es-0221",
+    "level": "A1",
+    "spanish": "buscar",
+    "english": "to search for",
+    "example": "Voy a buscar mañana.",
+    "translation": "I'm going to search for tomorrow."
+  },
+  {
+    "id": "es-0222",
+    "level": "A1",
+    "spanish": "encontrar",
+    "english": "to find",
+    "example": "Voy a encontrar mañana.",
+    "translation": "I'm going to find tomorrow."
+  },
+  {
+    "id": "es-0223",
+    "level": "A1",
+    "spanish": "tomar",
+    "english": "to take",
+    "example": "Voy a tomar mañana.",
+    "translation": "I'm going to take tomorrow."
+  },
+  {
+    "id": "es-0224",
+    "level": "A1",
+    "spanish": "dejar",
+    "english": "to leave",
+    "example": "Voy a dejar mañana.",
+    "translation": "I'm going to leave tomorrow."
+  },
+  {
+    "id": "es-0225",
+    "level": "A2",
+    "spanish": "llevar",
+    "english": "to carry",
+    "example": "Voy a llevar mañana.",
+    "translation": "I'm going to carry tomorrow."
+  },
+  {
+    "id": "es-0226",
+    "level": "A1",
+    "spanish": "abrir",
+    "english": "to open",
+    "example": "Voy a abrir mañana.",
+    "translation": "I'm going to open tomorrow."
+  },
+  {
+    "id": "es-0227",
+    "level": "A1",
+    "spanish": "cerrar",
+    "english": "to close",
+    "example": "Voy a cerrar mañana.",
+    "translation": "I'm going to close tomorrow."
+  },
+  {
+    "id": "es-0228",
+    "level": "A1",
+    "spanish": "poner",
+    "english": "to put",
+    "example": "Voy a poner mañana.",
+    "translation": "I'm going to put tomorrow."
+  },
+  {
+    "id": "es-0229",
+    "level": "A2",
+    "spanish": "quitar",
+    "english": "to remove",
+    "example": "Voy a quitar mañana.",
+    "translation": "I'm going to remove tomorrow."
+  },
+  {
+    "id": "es-0230",
+    "level": "A1",
+    "spanish": "usar",
+    "english": "to use",
+    "example": "Voy a usar mañana.",
+    "translation": "I'm going to use tomorrow."
+  },
+  {
+    "id": "es-0231",
+    "level": "A1",
+    "spanish": "hacer",
+    "english": "to do",
+    "example": "Voy a hacer mañana.",
+    "translation": "I'm going to do tomorrow."
+  },
+  {
+    "id": "es-0232",
+    "level": "A1",
+    "spanish": "tener",
+    "english": "to have",
+    "example": "Voy a tener mañana.",
+    "translation": "I'm going to have tomorrow."
+  },
+  {
+    "id": "es-0233",
+    "level": "A2",
+    "spanish": "haber",
+    "english": "to have",
+    "example": "Voy a haber mañana.",
+    "translation": "I'm going to have tomorrow."
+  },
+  {
+    "id": "es-0234",
+    "level": "A1",
+    "spanish": "poder",
+    "english": "to be able",
+    "example": "Voy a poder mañana.",
+    "translation": "I'm going to be able tomorrow."
+  },
+  {
+    "id": "es-0235",
+    "level": "A1",
+    "spanish": "querer",
+    "english": "to want",
+    "example": "Voy a querer mañana.",
+    "translation": "I'm going to want tomorrow."
+  },
+  {
+    "id": "es-0236",
+    "level": "A1",
+    "spanish": "necesitar",
+    "english": "to need",
+    "example": "Voy a necesitar mañana.",
+    "translation": "I'm going to need tomorrow."
+  },
+  {
+    "id": "es-0237",
+    "level": "A1",
+    "spanish": "ayudar",
+    "english": "to help",
+    "example": "Voy a ayudar mañana.",
+    "translation": "I'm going to help tomorrow."
+  },
+  {
+    "id": "es-0238",
+    "level": "A1",
+    "spanish": "aprender",
+    "english": "to learn",
+    "example": "Voy a aprender mañana.",
+    "translation": "I'm going to learn tomorrow."
+  },
+  {
+    "id": "es-0239",
+    "level": "A1",
+    "spanish": "enseñar",
+    "english": "to teach",
+    "example": "Voy a enseñar mañana.",
+    "translation": "I'm going to teach tomorrow."
+  },
+  {
+    "id": "es-0240",
+    "level": "A1",
+    "spanish": "trabajar",
+    "english": "to work",
+    "example": "Voy a trabajar mañana.",
+    "translation": "I'm going to work tomorrow."
+  },
+  {
+    "id": "es-0241",
+    "level": "A1",
+    "spanish": "estudiar",
+    "english": "to study",
+    "example": "Voy a estudiar mañana.",
+    "translation": "I'm going to study tomorrow."
+  },
+  {
+    "id": "es-0242",
+    "level": "A1",
+    "spanish": "limpiar",
+    "english": "to clean",
+    "example": "Voy a limpiar mañana.",
+    "translation": "I'm going to clean tomorrow."
+  },
+  {
+    "id": "es-0243",
+    "level": "A1",
+    "spanish": "cocinar",
+    "english": "to cook",
+    "example": "Voy a cocinar mañana.",
+    "translation": "I'm going to cook tomorrow."
+  },
+  {
+    "id": "es-0244",
+    "level": "A1",
+    "spanish": "lavar",
+    "english": "to wash",
+    "example": "Voy a lavar mañana.",
+    "translation": "I'm going to wash tomorrow."
+  },
+  {
+    "id": "es-0245",
+    "level": "A1",
+    "spanish": "ahora",
+    "english": "now",
+    "example": "Una expresión útil es «ahora».",
+    "translation": "A useful expression is 'now'."
+  },
+  {
+    "id": "es-0246",
+    "level": "A1",
+    "spanish": "temprano",
+    "english": "early",
+    "example": "Una expresión útil es «temprano».",
+    "translation": "A useful expression is 'early'."
+  },
+  {
+    "id": "es-0247",
+    "level": "A1",
+    "spanish": "tarde",
+    "english": "late",
+    "example": "Una expresión útil es «tarde».",
+    "translation": "A useful expression is 'late'."
+  },
+  {
+    "id": "es-0248",
+    "level": "A1",
+    "spanish": "semana",
+    "english": "week",
+    "example": "Una palabra útil es «semana».",
+    "translation": "A useful word is 'week'."
+  },
+  {
+    "id": "es-0249",
+    "level": "A1",
+    "spanish": "mes",
+    "english": "month",
+    "example": "Una palabra útil es «mes».",
+    "translation": "A useful word is 'month'."
+  },
+  {
+    "id": "es-0250",
+    "level": "A1",
+    "spanish": "año",
+    "english": "year",
+    "example": "Una palabra útil es «año».",
+    "translation": "A useful word is 'year'."
+  },
+  {
+    "id": "es-0251",
+    "level": "A1",
+    "spanish": "día",
+    "english": "day",
+    "example": "Una palabra útil es «día».",
+    "translation": "A useful word is 'day'."
+  },
+  {
+    "id": "es-0252",
+    "level": "A1",
+    "spanish": "noche",
+    "english": "night",
+    "example": "Una palabra útil es «noche».",
+    "translation": "A useful word is 'night'."
+  },
+  {
+    "id": "es-0253",
+    "level": "A1",
+    "spanish": "fin de semana",
+    "english": "weekend",
+    "example": "Una palabra útil es «fin de semana».",
+    "translation": "A useful word is 'weekend'."
+  },
+  {
+    "id": "es-0254",
+    "level": "A1",
+    "spanish": "lunes",
+    "english": "Monday",
+    "example": "Una palabra útil es «lunes».",
+    "translation": "A useful word is 'Monday'."
+  },
+  {
+    "id": "es-0255",
+    "level": "A1",
+    "spanish": "martes",
+    "english": "Tuesday",
+    "example": "Una palabra útil es «martes».",
+    "translation": "A useful word is 'Tuesday'."
+  },
+  {
+    "id": "es-0256",
+    "level": "A1",
+    "spanish": "miércoles",
+    "english": "Wednesday",
+    "example": "Una palabra útil es «miércoles».",
+    "translation": "A useful word is 'Wednesday'."
+  },
+  {
+    "id": "es-0257",
+    "level": "A1",
+    "spanish": "jueves",
+    "english": "Thursday",
+    "example": "Una palabra útil es «jueves».",
+    "translation": "A useful word is 'Thursday'."
+  },
+  {
+    "id": "es-0258",
+    "level": "A1",
+    "spanish": "viernes",
+    "english": "Friday",
+    "example": "Una palabra útil es «viernes».",
+    "translation": "A useful word is 'Friday'."
+  },
+  {
+    "id": "es-0259",
+    "level": "A1",
+    "spanish": "sábado",
+    "english": "Saturday",
+    "example": "Una palabra útil es «sábado».",
+    "translation": "A useful word is 'Saturday'."
+  },
+  {
+    "id": "es-0260",
+    "level": "A1",
+    "spanish": "domingo",
+    "english": "Sunday",
+    "example": "Una palabra útil es «domingo».",
+    "translation": "A useful word is 'Sunday'."
+  },
+  {
+    "id": "es-0261",
+    "level": "A1",
+    "spanish": "enero",
+    "english": "January",
+    "example": "Una palabra útil es «enero».",
+    "translation": "A useful word is 'January'."
+  },
+  {
+    "id": "es-0262",
+    "level": "A1",
+    "spanish": "febrero",
+    "english": "February",
+    "example": "Una palabra útil es «febrero».",
+    "translation": "A useful word is 'February'."
+  },
+  {
+    "id": "es-0263",
+    "level": "A1",
+    "spanish": "marzo",
+    "english": "March",
+    "example": "Una palabra útil es «marzo».",
+    "translation": "A useful word is 'March'."
+  },
+  {
+    "id": "es-0264",
+    "level": "A1",
+    "spanish": "abril",
+    "english": "April",
+    "example": "Una palabra útil es «abril».",
+    "translation": "A useful word is 'April'."
+  },
+  {
+    "id": "es-0265",
+    "level": "A1",
+    "spanish": "mayo",
+    "english": "May",
+    "example": "Una palabra útil es «mayo».",
+    "translation": "A useful word is 'May'."
+  },
+  {
+    "id": "es-0266",
+    "level": "A1",
+    "spanish": "junio",
+    "english": "June",
+    "example": "Una palabra útil es «junio».",
+    "translation": "A useful word is 'June'."
+  },
+  {
+    "id": "es-0267",
+    "level": "A1",
+    "spanish": "julio",
+    "english": "July",
+    "example": "Una palabra útil es «julio».",
+    "translation": "A useful word is 'July'."
+  },
+  {
+    "id": "es-0268",
+    "level": "A1",
+    "spanish": "agosto",
+    "english": "August",
+    "example": "Una palabra útil es «agosto».",
+    "translation": "A useful word is 'August'."
+  },
+  {
+    "id": "es-0269",
+    "level": "A1",
+    "spanish": "septiembre",
+    "english": "September",
+    "example": "Una palabra útil es «septiembre».",
+    "translation": "A useful word is 'September'."
+  },
+  {
+    "id": "es-0270",
+    "level": "A1",
+    "spanish": "octubre",
+    "english": "October",
+    "example": "Una palabra útil es «octubre».",
+    "translation": "A useful word is 'October'."
+  },
+  {
+    "id": "es-0271",
+    "level": "A1",
+    "spanish": "noviembre",
+    "english": "November",
+    "example": "Una palabra útil es «noviembre».",
+    "translation": "A useful word is 'November'."
+  },
+  {
+    "id": "es-0272",
+    "level": "A1",
+    "spanish": "diciembre",
+    "english": "December",
+    "example": "Una palabra útil es «diciembre».",
+    "translation": "A useful word is 'December'."
+  },
+  {
+    "id": "es-0273",
+    "level": "A1",
+    "spanish": "media hora",
+    "english": "half an hour",
+    "example": "Una expresión útil es «media hora».",
+    "translation": "A useful expression is 'half an hour'."
+  },
+  {
+    "id": "es-0274",
+    "level": "A1",
+    "spanish": "a las ocho",
+    "english": "at eight o'clock",
+    "example": "Una expresión útil es «a las ocho».",
+    "translation": "A useful expression is 'at eight o'clock'."
+  },
+  {
+    "id": "es-0275",
+    "level": "A2",
+    "spanish": "desde las nueve",
+    "english": "since nine o'clock",
+    "example": "Una expresión útil es «desde las nueve».",
+    "translation": "A useful expression is 'since nine o'clock'."
+  },
+  {
+    "id": "es-0276",
+    "level": "A1",
+    "spanish": "derecha",
+    "english": "right",
+    "example": "Una palabra útil es «derecha».",
+    "translation": "A useful word is 'right'."
+  },
+  {
+    "id": "es-0277",
+    "level": "A1",
+    "spanish": "izquierda",
+    "english": "left",
+    "example": "Una palabra útil es «izquierda».",
+    "translation": "A useful word is 'left'."
+  },
+  {
+    "id": "es-0278",
+    "level": "A1",
+    "spanish": "recto",
+    "english": "straight ahead",
+    "example": "Una expresión útil es «recto».",
+    "translation": "A useful expression is 'straight ahead'."
+  },
+  {
+    "id": "es-0279",
+    "level": "A1",
+    "spanish": "cerca",
+    "english": "near",
+    "example": "Una expresión útil es «cerca».",
+    "translation": "A useful expression is 'near'."
+  },
+  {
+    "id": "es-0280",
+    "level": "A1",
+    "spanish": "lejos",
+    "english": "far",
+    "example": "Una expresión útil es «lejos».",
+    "translation": "A useful expression is 'far'."
+  },
+  {
+    "id": "es-0281",
+    "level": "A1",
+    "spanish": "calle",
+    "english": "the street",
+    "example": "Una palabra útil es «calle».",
+    "translation": "A useful word is 'the street'."
+  },
+  {
+    "id": "es-0282",
+    "level": "A1",
+    "spanish": "avenida",
+    "english": "the avenue",
+    "example": "Una palabra útil es «avenida».",
+    "translation": "A useful word is 'the avenue'."
+  },
+  {
+    "id": "es-0283",
+    "level": "A1",
+    "spanish": "cruce",
+    "english": "the intersection",
+    "example": "Una palabra útil es «cruce».",
+    "translation": "A useful word is 'the intersection'."
+  },
+  {
+    "id": "es-0284",
+    "level": "A1",
+    "spanish": "esquina",
+    "english": "the corner",
+    "example": "Una palabra útil es «esquina».",
+    "translation": "A useful word is 'the corner'."
+  },
+  {
+    "id": "es-0285",
+    "level": "A1",
+    "spanish": "plaza",
+    "english": "the plaza",
+    "example": "Una palabra útil es «plaza».",
+    "translation": "A useful word is 'the plaza'."
+  },
+  {
+    "id": "es-0286",
+    "level": "A1",
+    "spanish": "parque",
+    "english": "the park",
+    "example": "Una palabra útil es «parque».",
+    "translation": "A useful word is 'the park'."
+  },
+  {
+    "id": "es-0287",
+    "level": "A1",
+    "spanish": "iglesia",
+    "english": "the church",
+    "example": "Una palabra útil es «iglesia».",
+    "translation": "A useful word is 'the church'."
+  },
+  {
+    "id": "es-0288",
+    "level": "A1",
+    "spanish": "hospital",
+    "english": "the hospital",
+    "example": "Una palabra útil es «hospital».",
+    "translation": "A useful word is 'the hospital'."
+  },
+  {
+    "id": "es-0289",
+    "level": "A1",
+    "spanish": "farmacia",
+    "english": "the pharmacy",
+    "example": "Una palabra útil es «farmacia».",
+    "translation": "A useful word is 'the pharmacy'."
+  },
+  {
+    "id": "es-0290",
+    "level": "A1",
+    "spanish": "banco",
+    "english": "the bank",
+    "example": "Una palabra útil es «banco».",
+    "translation": "A useful word is 'the bank'."
+  },
+  {
+    "id": "es-0291",
+    "level": "A2",
+    "spanish": "cuerpo de bomberos",
+    "english": "the fire station",
+    "example": "Una palabra útil es «cuerpo de bomberos».",
+    "translation": "A useful word is 'the fire station'."
+  },
+  {
+    "id": "es-0292",
+    "level": "A1",
+    "spanish": "museo",
+    "english": "the museum",
+    "example": "Una palabra útil es «museo».",
+    "translation": "A useful word is 'the museum'."
+  },
+  {
+    "id": "es-0293",
+    "level": "A1",
+    "spanish": "cine",
+    "english": "the movie theater",
+    "example": "Una palabra útil es «cine».",
+    "translation": "A useful word is 'the movie theater'."
+  },
+  {
+    "id": "es-0294",
+    "level": "A1",
+    "spanish": "escuela",
+    "english": "the school",
+    "example": "Una palabra útil es «escuela».",
+    "translation": "A useful word is 'the school'."
+  },
+  {
+    "id": "es-0295",
+    "level": "A1",
+    "spanish": "oficina",
+    "english": "the office",
+    "example": "Una palabra útil es «oficina».",
+    "translation": "A useful word is 'the office'."
+  },
+  {
+    "id": "es-0296",
+    "level": "A1",
+    "spanish": "mapa",
+    "english": "the map",
+    "example": "Una palabra útil es «mapa».",
+    "translation": "A useful word is 'the map'."
+  },
+  {
+    "id": "es-0297",
+    "level": "A1",
+    "spanish": "dirección",
+    "english": "the address",
+    "example": "Una palabra útil es «dirección».",
+    "translation": "A useful word is 'the address'."
+  },
+  {
+    "id": "es-0298",
+    "level": "A1",
+    "spanish": "¿Dónde está?",
+    "english": "Where is it?",
+    "example": "Una expresión útil es «¿Dónde está?».",
+    "translation": "A useful expression is 'Where is it?'."
+  },
+  {
+    "id": "es-0299",
+    "level": "A1",
+    "spanish": "¿Cómo llego a...?",
+    "english": "How do I get to...?",
+    "example": "Una expresión útil es «¿Cómo llego a...?».",
+    "translation": "A useful expression is 'How do I get to...?'."
+  },
+  {
+    "id": "es-0300",
+    "level": "A1",
+    "spanish": "gire a la derecha",
+    "english": "turn right",
+    "example": "Una expresión útil es «gire a la derecha».",
+    "translation": "A useful expression is 'turn right'."
+  },
+  {
+    "id": "es-0301",
+    "level": "A1",
+    "spanish": "gire a la izquierda",
+    "english": "turn left",
+    "example": "Una expresión útil es «gire a la izquierda».",
+    "translation": "A useful expression is 'turn left'."
+  },
+  {
+    "id": "es-0302",
+    "level": "A1",
+    "spanish": "siga derecho",
+    "english": "go straight",
+    "example": "Una expresión útil es «siga derecho».",
+    "translation": "A useful expression is 'go straight'."
+  },
+  {
+    "id": "es-0303",
+    "level": "A1",
+    "spanish": "al lado de",
+    "english": "next to",
+    "example": "Una expresión útil es «al lado de».",
+    "translation": "A useful expression is 'next to'."
+  },
+  {
+    "id": "es-0304",
+    "level": "A2",
+    "spanish": "en frente de",
+    "english": "in front of",
+    "example": "Una expresión útil es «en frente de».",
+    "translation": "A useful expression is 'in front of'."
+  },
+  {
+    "id": "es-0305",
+    "level": "A1",
+    "spanish": "detrás de",
+    "english": "behind",
+    "example": "Una expresión útil es «detrás de».",
+    "translation": "A useful expression is 'behind'."
+  },
+  {
+    "id": "es-0306",
+    "level": "A1",
+    "spanish": "entre",
+    "english": "between",
+    "example": "Una expresión útil es «entre».",
+    "translation": "A useful expression is 'between'."
+  },
+  {
+    "id": "es-0307",
+    "level": "A1",
+    "spanish": "familia",
+    "english": "the family",
+    "example": "Una palabra útil es «familia».",
+    "translation": "A useful word is 'the family'."
+  },
+  {
+    "id": "es-0308",
+    "level": "A1",
+    "spanish": "madre",
+    "english": "the mother",
+    "example": "Una palabra útil es «madre».",
+    "translation": "A useful word is 'the mother'."
+  },
+  {
+    "id": "es-0309",
+    "level": "A1",
+    "spanish": "padre",
+    "english": "the father",
+    "example": "Una palabra útil es «padre».",
+    "translation": "A useful word is 'the father'."
+  },
+  {
+    "id": "es-0310",
+    "level": "A1",
+    "spanish": "mamá",
+    "english": "mom",
+    "example": "Una palabra útil es «mamá».",
+    "translation": "A useful word is 'mom'."
+  },
+  {
+    "id": "es-0311",
+    "level": "A1",
+    "spanish": "papá",
+    "english": "dad",
+    "example": "Una palabra útil es «papá».",
+    "translation": "A useful word is 'dad'."
+  },
+  {
+    "id": "es-0312",
+    "level": "A1",
+    "spanish": "hijo",
+    "english": "the son",
+    "example": "Una palabra útil es «hijo».",
+    "translation": "A useful word is 'the son'."
+  },
+  {
+    "id": "es-0313",
+    "level": "A1",
+    "spanish": "hija",
+    "english": "the daughter",
+    "example": "Una palabra útil es «hija».",
+    "translation": "A useful word is 'the daughter'."
+  },
+  {
+    "id": "es-0314",
+    "level": "A1",
+    "spanish": "hermano",
+    "english": "the brother",
+    "example": "Una palabra útil es «hermano».",
+    "translation": "A useful word is 'the brother'."
+  },
+  {
+    "id": "es-0315",
+    "level": "A1",
+    "spanish": "hermana",
+    "english": "the sister",
+    "example": "Una palabra útil es «hermana».",
+    "translation": "A useful word is 'the sister'."
+  },
+  {
+    "id": "es-0316",
+    "level": "A1",
+    "spanish": "abuelo",
+    "english": "the grandfather",
+    "example": "Una palabra útil es «abuelo».",
+    "translation": "A useful word is 'the grandfather'."
+  },
+  {
+    "id": "es-0317",
+    "level": "A1",
+    "spanish": "abuela",
+    "english": "the grandmother",
+    "example": "Una palabra útil es «abuela».",
+    "translation": "A useful word is 'the grandmother'."
+  },
+  {
+    "id": "es-0318",
+    "level": "A1",
+    "spanish": "tío",
+    "english": "the uncle",
+    "example": "Una palabra útil es «tío».",
+    "translation": "A useful word is 'the uncle'."
+  },
+  {
+    "id": "es-0319",
+    "level": "A1",
+    "spanish": "tía",
+    "english": "the aunt",
+    "example": "Una palabra útil es «tía».",
+    "translation": "A useful word is 'the aunt'."
+  },
+  {
+    "id": "es-0320",
+    "level": "A1",
+    "spanish": "primo",
+    "english": "the cousin",
+    "example": "Una palabra útil es «primo».",
+    "translation": "A useful word is 'the cousin'."
+  },
+  {
+    "id": "es-0321",
+    "level": "A1",
+    "spanish": "esposo",
+    "english": "the husband",
+    "example": "Una palabra útil es «esposo».",
+    "translation": "A useful word is 'the husband'."
+  },
+  {
+    "id": "es-0322",
+    "level": "A1",
+    "spanish": "esposa",
+    "english": "the wife",
+    "example": "Una palabra útil es «esposa».",
+    "translation": "A useful word is 'the wife'."
+  },
+  {
+    "id": "es-0323",
+    "level": "A1",
+    "spanish": "novio",
+    "english": "the boyfriend",
+    "example": "Una palabra útil es «novio».",
+    "translation": "A useful word is 'the boyfriend'."
+  },
+  {
+    "id": "es-0324",
+    "level": "A1",
+    "spanish": "novia",
+    "english": "the girlfriend",
+    "example": "Una palabra útil es «novia».",
+    "translation": "A useful word is 'the girlfriend'."
+  },
+  {
+    "id": "es-0325",
+    "level": "A1",
+    "spanish": "amigo",
+    "english": "the friend",
+    "example": "Una palabra útil es «amigo».",
+    "translation": "A useful word is 'the friend'."
+  },
+  {
+    "id": "es-0326",
+    "level": "A1",
+    "spanish": "vecino",
+    "english": "the neighbor",
+    "example": "Una palabra útil es «vecino».",
+    "translation": "A useful word is 'the neighbor'."
+  },
+  {
+    "id": "es-0327",
+    "level": "A1",
+    "spanish": "casa",
+    "english": "the house",
+    "example": "Una palabra útil es «casa».",
+    "translation": "A useful word is 'the house'."
+  },
+  {
+    "id": "es-0328",
+    "level": "A1",
+    "spanish": "departamento",
+    "english": "the apartment",
+    "example": "Una palabra útil es «departamento».",
+    "translation": "A useful word is 'the apartment'."
+  },
+  {
+    "id": "es-0329",
+    "level": "A1",
+    "spanish": "cocina",
+    "english": "the kitchen",
+    "example": "Una palabra útil es «cocina».",
+    "translation": "A useful word is 'the kitchen'."
+  },
+  {
+    "id": "es-0330",
+    "level": "A1",
+    "spanish": "sala",
+    "english": "the living room",
+    "example": "Una palabra útil es «sala».",
+    "translation": "A useful word is 'the living room'."
+  },
+  {
+    "id": "es-0331",
+    "level": "A1",
+    "spanish": "cuarto",
+    "english": "the bedroom",
+    "example": "Una palabra útil es «cuarto».",
+    "translation": "A useful word is 'the bedroom'."
+  },
+  {
+    "id": "es-0332",
+    "level": "A1",
+    "spanish": "puerta",
+    "english": "the door",
+    "example": "Una palabra útil es «puerta».",
+    "translation": "A useful word is 'the door'."
+  },
+  {
+    "id": "es-0333",
+    "level": "A1",
+    "spanish": "ventana",
+    "english": "the window",
+    "example": "Una palabra útil es «ventana».",
+    "translation": "A useful word is 'the window'."
+  },
+  {
+    "id": "es-0334",
+    "level": "A1",
+    "spanish": "silla",
+    "english": "the chair",
+    "example": "Una palabra útil es «silla».",
+    "translation": "A useful word is 'the chair'."
+  },
+  {
+    "id": "es-0335",
+    "level": "A1",
+    "spanish": "niño",
+    "english": "the child",
+    "example": "Una palabra útil es «niño».",
+    "translation": "A useful word is 'the child'."
+  },
+  {
+    "id": "es-0336",
+    "level": "A1",
+    "spanish": "bebé",
+    "english": "the baby",
+    "example": "Una palabra útil es «bebé».",
+    "translation": "A useful word is 'the baby'."
+  },
+  {
+    "id": "es-0337",
+    "level": "A1",
+    "spanish": "se llama",
+    "english": "his/her name is",
+    "example": "Una expresión útil es «se llama».",
+    "translation": "A useful expression is 'his/her name is'."
+  },
+  {
+    "id": "es-0338",
+    "level": "A1",
+    "spanish": "Mi familia es grande",
+    "english": "My family is large",
+    "example": "Una expresión útil es «Mi familia es grande».",
+    "translation": "A useful expression is 'My family is large'."
+  },
+  {
+    "id": "es-0339",
+    "level": "A1",
+    "spanish": "Vivo con mis padres",
+    "english": "I live with my parents",
+    "example": "Una expresión útil es «Vivo con mis padres».",
+    "translation": "A useful expression is 'I live with my parents'."
+  },
+  {
+    "id": "es-0340",
+    "level": "A1",
+    "spanish": "¿Cuántos años tienes?",
+    "english": "How old are you?",
+    "example": "Una expresión útil es «¿Cuántos años tienes?».",
+    "translation": "A useful expression is 'How old are you?'."
+  },
+  {
+    "id": "es-0341",
+    "level": "A1",
+    "spanish": "feliz",
+    "english": "happy",
+    "example": "Este lugar está feliz.",
+    "translation": "This place is happy."
+  },
+  {
+    "id": "es-0342",
+    "level": "A1",
+    "spanish": "triste",
+    "english": "sad",
+    "example": "Este lugar está triste.",
+    "translation": "This place is sad."
+  },
+  {
+    "id": "es-0343",
+    "level": "A1",
+    "spanish": "enojado",
+    "english": "angry",
+    "example": "Este lugar está enojado.",
+    "translation": "This place is angry."
+  },
+  {
+    "id": "es-0344",
+    "level": "A1",
+    "spanish": "tranquilo",
+    "english": "calm",
+    "example": "Este lugar está tranquilo.",
+    "translation": "This place is calm."
+  },
+  {
+    "id": "es-0345",
+    "level": "A1",
+    "spanish": "nervioso",
+    "english": "nervous",
+    "example": "Este lugar está nervioso.",
+    "translation": "This place is nervous."
+  },
+  {
+    "id": "es-0346",
+    "level": "A1",
+    "spanish": "cansado",
+    "english": "tired",
+    "example": "Este lugar está cansado.",
+    "translation": "This place is tired."
+  },
+  {
+    "id": "es-0347",
+    "level": "A1",
+    "spanish": "emocionado",
+    "english": "excited",
+    "example": "Este lugar está emocionado.",
+    "translation": "This place is excited."
+  },
+  {
+    "id": "es-0348",
+    "level": "A1",
+    "spanish": "preocupado",
+    "english": "worried",
+    "example": "Este lugar está preocupado.",
+    "translation": "This place is worried."
+  },
+  {
+    "id": "es-0349",
+    "level": "A1",
+    "spanish": "aburrido",
+    "english": "bored",
+    "example": "Este lugar está aburrido.",
+    "translation": "This place is bored."
+  },
+  {
+    "id": "es-0350",
+    "level": "A2",
+    "spanish": "asustado",
+    "english": "scared",
+    "example": "Este lugar está asustado.",
+    "translation": "This place is scared."
+  },
+  {
+    "id": "es-0351",
+    "level": "A2",
+    "spanish": "orgulloso",
+    "english": "proud",
+    "example": "Este lugar está orgulloso.",
+    "translation": "This place is proud."
+  },
+  {
+    "id": "es-0352",
+    "level": "A1",
+    "spanish": "solo",
+    "english": "alone",
+    "example": "Este lugar está solo.",
+    "translation": "This place is alone."
+  },
+  {
+    "id": "es-0353",
+    "level": "A1",
+    "spanish": "joven",
+    "english": "young",
+    "example": "Este lugar está joven.",
+    "translation": "This place is young."
+  },
+  {
+    "id": "es-0354",
+    "level": "A1",
+    "spanish": "alto",
+    "english": "tall",
+    "example": "Este lugar está alto.",
+    "translation": "This place is tall."
+  },
+  {
+    "id": "es-0355",
+    "level": "A1",
+    "spanish": "bajo",
+    "english": "short",
+    "example": "Este lugar está bajo.",
+    "translation": "This place is short."
+  },
+  {
+    "id": "es-0356",
+    "level": "A1",
+    "spanish": "bonito",
+    "english": "pretty",
+    "example": "Este lugar está bonito.",
+    "translation": "This place is pretty."
+  },
+  {
+    "id": "es-0357",
+    "level": "A1",
+    "spanish": "feo",
+    "english": "ugly",
+    "example": "Este lugar está feo.",
+    "translation": "This place is ugly."
+  },
+  {
+    "id": "es-0358",
+    "level": "A1",
+    "spanish": "fácil",
+    "english": "easy",
+    "example": "Este lugar está fácil.",
+    "translation": "This place is easy."
+  },
+  {
+    "id": "es-0359",
+    "level": "A1",
+    "spanish": "difícil",
+    "english": "difficult",
+    "example": "Este lugar está difícil.",
+    "translation": "This place is difficult."
+  },
+  {
+    "id": "es-0360",
+    "level": "A1",
+    "spanish": "rápido",
+    "english": "fast",
+    "example": "Este lugar está rápido.",
+    "translation": "This place is fast."
+  },
+  {
+    "id": "es-0361",
+    "level": "A1",
+    "spanish": "lento",
+    "english": "slow",
+    "example": "Este lugar está lento.",
+    "translation": "This place is slow."
+  },
+  {
+    "id": "es-0362",
+    "level": "A1",
+    "spanish": "nuevo",
+    "english": "new",
+    "example": "Este lugar está nuevo.",
+    "translation": "This place is new."
+  },
+  {
+    "id": "es-0363",
+    "level": "A1",
+    "spanish": "viejo",
+    "english": "old",
+    "example": "Este lugar está viejo.",
+    "translation": "This place is old."
+  },
+  {
+    "id": "es-0364",
+    "level": "A1",
+    "spanish": "bueno",
+    "english": "good",
+    "example": "Este lugar está bueno.",
+    "translation": "This place is good."
+  },
+  {
+    "id": "es-0365",
+    "level": "A1",
+    "spanish": "malo",
+    "english": "bad",
+    "example": "Este lugar está malo.",
+    "translation": "This place is bad."
+  },
+  {
+    "id": "es-0366",
+    "level": "A1",
+    "spanish": "interesante",
+    "english": "interesting",
+    "example": "Este lugar está interesante.",
+    "translation": "This place is interesting."
+  },
+  {
+    "id": "es-0367",
+    "level": "A2",
+    "spanish": "importante",
+    "english": "important",
+    "example": "Este lugar está importante.",
+    "translation": "This place is important."
+  },
+  {
+    "id": "es-0368",
+    "level": "A1",
+    "spanish": "Me siento bien",
+    "english": "I feel well",
+    "example": "Una expresión útil es «Me siento bien».",
+    "translation": "A useful expression is 'I feel well'."
+  },
+  {
+    "id": "es-0369",
+    "level": "A1",
+    "spanish": "Estoy enfermo",
+    "english": "I am sick",
+    "example": "Una expresión útil es «Estoy enfermo».",
+    "translation": "A useful expression is 'I am sick'."
+  },
+  {
+    "id": "es-0370",
+    "level": "A1",
+    "spanish": "Tengo miedo",
+    "english": "I am afraid",
+    "example": "Una expresión útil es «Tengo miedo».",
+    "translation": "A useful expression is 'I am afraid'."
+  },
+  {
+    "id": "es-0371",
+    "level": "A1",
+    "spanish": "Tengo sueño",
+    "english": "I am sleepy",
+    "example": "Una expresión útil es «Tengo sueño».",
+    "translation": "A useful expression is 'I am sleepy'."
+  },
+  {
+    "id": "es-0372",
+    "level": "A1",
+    "spanish": "Tengo prisa",
+    "english": "I am in a hurry",
+    "example": "Una expresión útil es «Tengo prisa».",
+    "translation": "A useful expression is 'I am in a hurry'."
+  },
+  {
+    "id": "es-0373",
+    "level": "A1",
+    "spanish": "sol",
+    "english": "the sun",
+    "example": "Una palabra útil es «sol».",
+    "translation": "A useful word is 'the sun'."
+  },
+  {
+    "id": "es-0374",
+    "level": "A1",
+    "spanish": "lluvia",
+    "english": "the rain",
+    "example": "Una palabra útil es «lluvia».",
+    "translation": "A useful word is 'the rain'."
+  },
+  {
+    "id": "es-0375",
+    "level": "A1",
+    "spanish": "nieve",
+    "english": "the snow",
+    "example": "Una palabra útil es «nieve».",
+    "translation": "A useful word is 'the snow'."
+  },
+  {
+    "id": "es-0376",
+    "level": "A1",
+    "spanish": "nube",
+    "english": "the cloud",
+    "example": "Una palabra útil es «nube».",
+    "translation": "A useful word is 'the cloud'."
+  },
+  {
+    "id": "es-0377",
+    "level": "A1",
+    "spanish": "viento",
+    "english": "the wind",
+    "example": "Una palabra útil es «viento».",
+    "translation": "A useful word is 'the wind'."
+  },
+  {
+    "id": "es-0378",
+    "level": "A1",
+    "spanish": "tormenta",
+    "english": "the storm",
+    "example": "Una palabra útil es «tormenta».",
+    "translation": "A useful word is 'the storm'."
+  },
+  {
+    "id": "es-0379",
+    "level": "A1",
+    "spanish": "calor",
+    "english": "the heat",
+    "example": "Una palabra útil es «calor».",
+    "translation": "A useful word is 'the heat'."
+  },
+  {
+    "id": "es-0380",
+    "level": "A1",
+    "spanish": "frío",
+    "english": "the cold",
+    "example": "Una palabra útil es «frío».",
+    "translation": "A useful word is 'the cold'."
+  },
+  {
+    "id": "es-0381",
+    "level": "A1",
+    "spanish": "clima",
+    "english": "the climate",
+    "example": "Una palabra útil es «clima».",
+    "translation": "A useful word is 'the climate'."
+  },
+  {
+    "id": "es-0382",
+    "level": "A2",
+    "spanish": "pronóstico",
+    "english": "the forecast",
+    "example": "Una palabra útil es «pronóstico».",
+    "translation": "A useful word is 'the forecast'."
+  },
+  {
+    "id": "es-0383",
+    "level": "A1",
+    "spanish": "paraguas",
+    "english": "the umbrella",
+    "example": "Una palabra útil es «paraguas».",
+    "translation": "A useful word is 'the umbrella'."
+  },
+  {
+    "id": "es-0384",
+    "level": "A1",
+    "spanish": "abrigo",
+    "english": "the coat",
+    "example": "Una palabra útil es «abrigo».",
+    "translation": "A useful word is 'the coat'."
+  },
+  {
+    "id": "es-0385",
+    "level": "A1",
+    "spanish": "lentes de sol",
+    "english": "the sunglasses",
+    "example": "Una palabra útil es «lentes de sol».",
+    "translation": "A useful word is 'the sunglasses'."
+  },
+  {
+    "id": "es-0386",
+    "level": "A1",
+    "spanish": "playa",
+    "english": "the beach",
+    "example": "Una palabra útil es «playa».",
+    "translation": "A useful word is 'the beach'."
+  },
+  {
+    "id": "es-0387",
+    "level": "A1",
+    "spanish": "montaña",
+    "english": "the mountain",
+    "example": "Una palabra útil es «montaña».",
+    "translation": "A useful word is 'the mountain'."
+  },
+  {
+    "id": "es-0388",
+    "level": "A1",
+    "spanish": "bosque",
+    "english": "the forest",
+    "example": "Una palabra útil es «bosque».",
+    "translation": "A useful word is 'the forest'."
+  },
+  {
+    "id": "es-0389",
+    "level": "A1",
+    "spanish": "río",
+    "english": "the river",
+    "example": "Una palabra útil es «río».",
+    "translation": "A useful word is 'the river'."
+  },
+  {
+    "id": "es-0390",
+    "level": "A1",
+    "spanish": "lago",
+    "english": "the lake",
+    "example": "Una palabra útil es «lago».",
+    "translation": "A useful word is 'the lake'."
+  },
+  {
+    "id": "es-0391",
+    "level": "A2",
+    "spanish": "sendero",
+    "english": "the trail",
+    "example": "Una palabra útil es «sendero».",
+    "translation": "A useful word is 'the trail'."
+  },
+  {
+    "id": "es-0392",
+    "level": "A1",
+    "spanish": "nadar",
+    "english": "to swim",
+    "example": "Voy a nadar mañana.",
+    "translation": "I'm going to swim tomorrow."
+  },
+  {
+    "id": "es-0393",
+    "level": "A1",
+    "spanish": "acampar",
+    "english": "to camp",
+    "example": "Voy a acampar mañana.",
+    "translation": "I'm going to camp tomorrow."
+  },
+  {
+    "id": "es-0394",
+    "level": "A2",
+    "spanish": "hacer senderismo",
+    "english": "to hike",
+    "example": "Voy a hacer senderismo mañana.",
+    "translation": "I'm going to hike tomorrow."
+  },
+  {
+    "id": "es-0395",
+    "level": "A1",
+    "spanish": "pescar",
+    "english": "to fish",
+    "example": "Voy a pescar mañana.",
+    "translation": "I'm going to fish tomorrow."
+  },
+  {
+    "id": "es-0396",
+    "level": "A2",
+    "spanish": "broncearse",
+    "english": "to sunbathe",
+    "example": "Voy a broncearse mañana.",
+    "translation": "I'm going to sunbathe tomorrow."
+  },
+  {
+    "id": "es-0397",
+    "level": "A1",
+    "spanish": "llover",
+    "english": "to rain",
+    "example": "Voy a llover mañana.",
+    "translation": "I'm going to rain tomorrow."
+  },
+  {
+    "id": "es-0398",
+    "level": "A1",
+    "spanish": "Está lloviendo",
+    "english": "It is raining",
+    "example": "Una expresión útil es «Está lloviendo».",
+    "translation": "A useful expression is 'It is raining'."
+  },
+  {
+    "id": "es-0399",
+    "level": "A1",
+    "spanish": "Hace buen tiempo",
+    "english": "The weather is nice",
+    "example": "Una expresión útil es «Hace buen tiempo».",
+    "translation": "A useful expression is 'The weather is nice'."
+  },
+  {
+    "id": "es-0400",
+    "level": "A1",
+    "spanish": "Hace mal tiempo",
+    "english": "The weather is bad",
+    "example": "Una expresión útil es «Hace mal tiempo».",
+    "translation": "A useful expression is 'The weather is bad'."
+  },
+  {
+    "id": "es-0401",
+    "level": "A1",
+    "spanish": "Qué calor",
+    "english": "How hot it is",
+    "example": "Una expresión útil es «Qué calor».",
+    "translation": "A useful expression is 'How hot it is'."
+  },
+  {
+    "id": "es-0402",
+    "level": "A1",
+    "spanish": "¿Cómo te llamas?",
+    "english": "What is your name?",
+    "example": "Una expresión útil es «¿Cómo te llamas?».",
+    "translation": "A useful expression is 'What is your name?'."
+  },
+  {
+    "id": "es-0403",
+    "level": "A1",
+    "spanish": "¿Dónde vives?",
+    "english": "Where do you live?",
+    "example": "Una expresión útil es «¿Dónde vives?».",
+    "translation": "A useful expression is 'Where do you live?'."
+  },
+  {
+    "id": "es-0404",
+    "level": "A1",
+    "spanish": "¿Qué haces?",
+    "english": "What do you do?",
+    "example": "Una expresión útil es «¿Qué haces?».",
+    "translation": "A useful expression is 'What do you do?'."
+  },
+  {
+    "id": "es-0405",
+    "level": "A1",
+    "spanish": "¿Qué quieres?",
+    "english": "What do you want?",
+    "example": "Una expresión útil es «¿Qué quieres?».",
+    "translation": "A useful expression is 'What do you want?'."
+  },
+  {
+    "id": "es-0406",
+    "level": "A1",
+    "spanish": "¿Qué necesitas?",
+    "english": "What do you need?",
+    "example": "Una expresión útil es «¿Qué necesitas?».",
+    "translation": "A useful expression is 'What do you need?'."
+  },
+  {
+    "id": "es-0407",
+    "level": "A1",
+    "spanish": "¿Cómo se dice...?",
+    "english": "How do you say...?",
+    "example": "Una expresión útil es «¿Cómo se dice...?».",
+    "translation": "A useful expression is 'How do you say...?'."
+  },
+  {
+    "id": "es-0408",
+    "level": "A1",
+    "spanish": "¿Puedes ayudarme?",
+    "english": "Can you help me?",
+    "example": "Una expresión útil es «¿Puedes ayudarme?».",
+    "translation": "A useful expression is 'Can you help me?'."
+  },
+  {
+    "id": "es-0409",
+    "level": "A1",
+    "spanish": "¿Me entiendes?",
+    "english": "Do you understand me?",
+    "example": "Una expresión útil es «¿Me entiendes?».",
+    "translation": "A useful expression is 'Do you understand me?'."
+  },
+  {
+    "id": "es-0410",
+    "level": "A1",
+    "spanish": "Repite, por favor",
+    "english": "Repeat, please",
+    "example": "Una expresión útil es «Repite, por favor».",
+    "translation": "A useful expression is 'Repeat, please'."
+  },
+  {
+    "id": "es-0411",
+    "level": "A1",
+    "spanish": "Más despacio, por favor",
+    "english": "More slowly, please",
+    "example": "Una expresión útil es «Más despacio, por favor».",
+    "translation": "A useful expression is 'More slowly, please'."
+  },
+  {
+    "id": "es-0412",
+    "level": "A1",
+    "spanish": "Con permiso",
+    "english": "Excuse me",
+    "example": "Una expresión útil es «Con permiso».",
+    "translation": "A useful expression is 'Excuse me'."
+  },
+  {
+    "id": "es-0413",
+    "level": "A1",
+    "spanish": "Disculpa",
+    "english": "Excuse me",
+    "example": "Una expresión útil es «Disculpa».",
+    "translation": "A useful expression is 'Excuse me'."
+  },
+  {
+    "id": "es-0414",
+    "level": "A1",
+    "spanish": "Lo siento",
+    "english": "I'm sorry",
+    "example": "Una expresión útil es «Lo siento».",
+    "translation": "A useful expression is 'I'm sorry'."
+  },
+  {
+    "id": "es-0415",
+    "level": "A1",
+    "spanish": "No pasa nada",
+    "english": "It's nothing / no problem",
+    "example": "Una expresión útil es «No pasa nada».",
+    "translation": "A useful expression is 'It's nothing / no problem'."
+  },
+  {
+    "id": "es-0416",
+    "level": "A1",
+    "spanish": "Claro",
+    "english": "Of course",
+    "example": "Una expresión útil es «Claro».",
+    "translation": "A useful expression is 'Of course'."
+  },
+  {
+    "id": "es-0417",
+    "level": "A1",
+    "spanish": "Por supuesto",
+    "english": "Of course",
+    "example": "Una expresión útil es «Por supuesto».",
+    "translation": "A useful expression is 'Of course'."
+  },
+  {
+    "id": "es-0418",
+    "level": "A1",
+    "spanish": "Tal vez",
+    "english": "Maybe",
+    "example": "Una expresión útil es «Tal vez».",
+    "translation": "A useful expression is 'Maybe'."
+  },
+  {
+    "id": "es-0419",
+    "level": "A1",
+    "spanish": "Quizá",
+    "english": "Maybe",
+    "example": "Una expresión útil es «Quizá».",
+    "translation": "A useful expression is 'Maybe'."
+  },
+  {
+    "id": "es-0420",
+    "level": "A1",
+    "spanish": "Estoy de acuerdo",
+    "english": "I agree",
+    "example": "Una expresión útil es «Estoy de acuerdo».",
+    "translation": "A useful expression is 'I agree'."
+  },
+  {
+    "id": "es-0421",
+    "level": "A1",
+    "spanish": "No estoy de acuerdo",
+    "english": "I don't agree",
+    "example": "Una expresión útil es «No estoy de acuerdo».",
+    "translation": "A useful expression is 'I don't agree'."
+  },
+  {
+    "id": "es-0422",
+    "level": "A1",
+    "spanish": "Tiene razón",
+    "english": "You're right",
+    "example": "Una expresión útil es «Tiene razón».",
+    "translation": "A useful expression is 'You're right'."
+  },
+  {
+    "id": "es-0423",
+    "level": "A1",
+    "spanish": "No sé",
+    "english": "I don't know",
+    "example": "Una expresión útil es «No sé».",
+    "translation": "A useful expression is 'I don't know'."
+  },
+  {
+    "id": "es-0424",
+    "level": "A1",
+    "spanish": "Creo que sí",
+    "english": "I think so",
+    "example": "Una expresión útil es «Creo que sí».",
+    "translation": "A useful expression is 'I think so'."
+  },
+  {
+    "id": "es-0425",
+    "level": "A1",
+    "spanish": "Creo que no",
+    "english": "I don't think so",
+    "example": "Una expresión útil es «Creo que no».",
+    "translation": "A useful expression is 'I don't think so'."
+  },
+  {
+    "id": "es-0426",
+    "level": "A1",
+    "spanish": "Claro que sí",
+    "english": "Of course",
+    "example": "Una expresión útil es «Claro que sí».",
+    "translation": "A useful expression is 'Of course'."
+  },
+  {
+    "id": "es-0427",
+    "level": "A1",
+    "spanish": "Claro que no",
+    "english": "Of course not",
+    "example": "Una expresión útil es «Claro que no».",
+    "translation": "A useful expression is 'Of course not'."
+  },
+  {
+    "id": "es-0428",
+    "level": "A1",
+    "spanish": "¿Qué pasó?",
+    "english": "What happened?",
+    "example": "Una expresión útil es «¿Qué pasó?».",
+    "translation": "A useful expression is 'What happened?'."
+  },
+  {
+    "id": "es-0429",
+    "level": "A1",
+    "spanish": "¿Qué te parece?",
+    "english": "What do you think?",
+    "example": "Una expresión útil es «¿Qué te parece?».",
+    "translation": "A useful expression is 'What do you think?'."
+  },
+  {
+    "id": "es-0430",
+    "level": "A1",
+    "spanish": "No hay problema",
+    "english": "No problem",
+    "example": "Una expresión útil es «No hay problema».",
+    "translation": "A useful expression is 'No problem'."
+  },
+  {
+    "id": "es-0431",
+    "level": "A1",
+    "spanish": "algo",
+    "english": "something",
+    "example": "Una expresión útil es «algo».",
+    "translation": "A useful expression is 'something'."
+  },
+  {
+    "id": "es-0432",
+    "level": "A1",
+    "spanish": "alguien",
+    "english": "someone",
+    "example": "Una expresión útil es «alguien».",
+    "translation": "A useful expression is 'someone'."
+  },
+  {
+    "id": "es-0433",
+    "level": "A1",
+    "spanish": "nada",
+    "english": "nothing",
+    "example": "Una expresión útil es «nada».",
+    "translation": "A useful expression is 'nothing'."
+  },
+  {
+    "id": "es-0434",
+    "level": "A1",
+    "spanish": "nadie",
+    "english": "nobody",
+    "example": "Una expresión útil es «nadie».",
+    "translation": "A useful expression is 'nobody'."
+  },
+  {
+    "id": "es-0435",
+    "level": "A1",
+    "spanish": "siempre",
+    "english": "always",
+    "example": "Una expresión útil es «siempre».",
+    "translation": "A useful expression is 'always'."
+  },
+  {
+    "id": "es-0436",
+    "level": "A1",
+    "spanish": "nunca",
+    "english": "never",
+    "example": "Una expresión útil es «nunca».",
+    "translation": "A useful expression is 'never'."
+  },
+  {
+    "id": "es-0437",
+    "level": "A1",
+    "spanish": "todavía",
+    "english": "still",
+    "example": "Una expresión útil es «todavía».",
+    "translation": "A useful expression is 'still'."
+  },
+  {
+    "id": "es-0438",
+    "level": "A1",
+    "spanish": "ya",
+    "english": "already",
+    "example": "Una expresión útil es «ya».",
+    "translation": "A useful expression is 'already'."
+  },
+  {
+    "id": "es-0439",
+    "level": "A1",
+    "spanish": "después",
+    "english": "after",
+    "example": "Una expresión útil es «después».",
+    "translation": "A useful expression is 'after'."
+  },
+  {
+    "id": "es-0440",
+    "level": "A1",
+    "spanish": "antes",
+    "english": "before",
+    "example": "Una expresión útil es «antes».",
+    "translation": "A useful expression is 'before'."
+  },
+  {
+    "id": "es-0441",
+    "level": "A1",
+    "spanish": "durante",
+    "english": "during",
+    "example": "Una expresión útil es «durante».",
+    "translation": "A useful expression is 'during'."
+  },
+  {
+    "id": "es-0442",
+    "level": "A2",
+    "spanish": "mientras",
+    "english": "while",
+    "example": "Una expresión útil es «mientras».",
+    "translation": "A useful expression is 'while'."
+  },
+  {
+    "id": "es-0443",
+    "level": "A1",
+    "spanish": "también",
+    "english": "also",
+    "example": "Una expresión útil es «también».",
+    "translation": "A useful expression is 'also'."
+  },
+  {
+    "id": "es-0444",
+    "level": "A2",
+    "spanish": "tampoco",
+    "english": "neither",
+    "example": "Una expresión útil es «tampoco».",
+    "translation": "A useful expression is 'neither'."
+  },
+  {
+    "id": "es-0445",
+    "level": "A1",
+    "spanish": "pero",
+    "english": "but",
+    "example": "Una expresión útil es «pero».",
+    "translation": "A useful expression is 'but'."
+  },
+  {
+    "id": "es-0446",
+    "level": "A1",
+    "spanish": "porque",
+    "english": "because",
+    "example": "Una expresión útil es «porque».",
+    "translation": "A useful expression is 'because'."
+  },
+  {
+    "id": "es-0447",
+    "level": "A1",
+    "spanish": "entonces",
+    "english": "then",
+    "example": "Una expresión útil es «entonces».",
+    "translation": "A useful expression is 'then'."
+  },
+  {
+    "id": "es-0448",
+    "level": "A2",
+    "spanish": "sin embargo",
+    "english": "however",
+    "example": "Una expresión útil es «sin embargo».",
+    "translation": "A useful expression is 'however'."
+  },
+  {
+    "id": "es-0449",
+    "level": "A2",
+    "spanish": "aunque",
+    "english": "although",
+    "example": "Una expresión útil es «aunque».",
+    "translation": "A useful expression is 'although'."
+  },
+  {
+    "id": "es-0450",
+    "level": "A1",
+    "spanish": "en casa",
+    "english": "at home",
+    "example": "Una expresión útil es «en casa».",
+    "translation": "A useful expression is 'at home'."
+  },
+  {
+    "id": "es-0451",
+    "level": "A1",
+    "spanish": "en el trabajo",
+    "english": "at work",
+    "example": "Una expresión útil es «en el trabajo».",
+    "translation": "A useful expression is 'at work'."
+  },
+  {
+    "id": "es-0452",
+    "level": "A1",
+    "spanish": "en la escuela",
+    "english": "at school",
+    "example": "Una expresión útil es «en la escuela».",
+    "translation": "A useful expression is 'at school'."
+  },
+  {
+    "id": "es-0453",
+    "level": "A1",
+    "spanish": "por la mañana",
+    "english": "in the morning",
+    "example": "Una expresión útil es «por la mañana».",
+    "translation": "A useful expression is 'in the morning'."
+  },
+  {
+    "id": "es-0454",
+    "level": "A1",
+    "spanish": "por la tarde",
+    "english": "in the afternoon",
+    "example": "Una expresión útil es «por la tarde».",
+    "translation": "A useful expression is 'in the afternoon'."
+  },
+  {
+    "id": "es-0455",
+    "level": "A1",
+    "spanish": "por la noche",
+    "english": "at night",
+    "example": "Una expresión útil es «por la noche».",
+    "translation": "A useful expression is 'at night'."
+  },
+  {
+    "id": "es-0456",
+    "level": "A1",
+    "spanish": "la próxima semana",
+    "english": "next week",
+    "example": "Una expresión útil es «la próxima semana».",
+    "translation": "A useful expression is 'next week'."
+  },
+  {
+    "id": "es-0457",
+    "level": "A2",
+    "spanish": "el fin de semana pasado",
+    "english": "last weekend",
+    "example": "Una expresión útil es «el fin de semana pasado».",
+    "translation": "A useful expression is 'last weekend'."
+  },
+  {
+    "id": "es-0458",
+    "level": "A2",
+    "spanish": "la semana que viene",
+    "english": "next week",
+    "example": "Una expresión útil es «la semana que viene».",
+    "translation": "A useful expression is 'next week'."
+  },
+  {
+    "id": "es-0459",
+    "level": "A1",
+    "spanish": "todos los días",
+    "english": "every day",
+    "example": "Una expresión útil es «todos los días».",
+    "translation": "A useful expression is 'every day'."
+  },
+  {
+    "id": "es-0460",
+    "level": "A1",
+    "spanish": "una vez",
+    "english": "once",
+    "example": "Una expresión útil es «una vez».",
+    "translation": "A useful expression is 'once'."
+  },
+  {
+    "id": "es-0461",
+    "level": "A1",
+    "spanish": "dos veces",
+    "english": "twice",
+    "example": "Una expresión útil es «dos veces».",
+    "translation": "A useful expression is 'twice'."
+  },
+  {
+    "id": "es-0462",
+    "level": "A1",
+    "spanish": "con frecuencia",
+    "english": "frequently",
+    "example": "Una expresión útil es «con frecuencia».",
+    "translation": "A useful expression is 'frequently'."
+  },
+  {
+    "id": "es-0463",
+    "level": "A1",
+    "spanish": "de vez en cuando",
+    "english": "once in a while",
+    "example": "Una expresión útil es «de vez en cuando».",
+    "translation": "A useful expression is 'once in a while'."
+  },
+  {
+    "id": "es-0464",
+    "level": "A1",
+    "spanish": "No tengo tiempo",
+    "english": "I don't have time",
+    "example": "Una expresión útil es «No tengo tiempo».",
+    "translation": "A useful expression is 'I don't have time'."
+  },
+  {
+    "id": "es-0465",
+    "level": "A1",
+    "spanish": "Tengo una pregunta",
+    "english": "I have a question",
+    "example": "Una expresión útil es «Tengo una pregunta».",
+    "translation": "A useful expression is 'I have a question'."
+  },
+  {
+    "id": "es-0466",
+    "level": "A1",
+    "spanish": "¿Puedo entrar?",
+    "english": "May I come in?",
+    "example": "Una expresión útil es «¿Puedo entrar?».",
+    "translation": "A useful expression is 'May I come in?'."
+  },
+  {
+    "id": "es-0467",
+    "level": "A1",
+    "spanish": "¿Puedo salir?",
+    "english": "May I leave?",
+    "example": "Una expresión útil es «¿Puedo salir?».",
+    "translation": "A useful expression is 'May I leave?'."
+  },
+  {
+    "id": "es-0468",
+    "level": "A1",
+    "spanish": "¿Me esperas?",
+    "english": "Will you wait for me?",
+    "example": "Una expresión útil es «¿Me esperas?».",
+    "translation": "A useful expression is 'Will you wait for me?'."
+  },
+  {
+    "id": "es-0469",
+    "level": "A1",
+    "spanish": "¿Vamos juntos?",
+    "english": "Shall we go together?",
+    "example": "Una expresión útil es «¿Vamos juntos?».",
+    "translation": "A useful expression is 'Shall we go together?'."
+  },
+  {
+    "id": "es-0470",
+    "level": "A1",
+    "spanish": "Nos vemos luego",
+    "english": "See you later",
+    "example": "Una expresión útil es «Nos vemos luego».",
+    "translation": "A useful expression is 'See you later'."
+  },
+  {
+    "id": "es-0471",
+    "level": "A1",
+    "spanish": "Que tengas buen día",
+    "english": "Have a good day",
+    "example": "Una expresión útil es «Que tengas buen día».",
+    "translation": "A useful expression is 'Have a good day'."
+  },
+  {
+    "id": "es-0472",
+    "level": "A1",
+    "spanish": "Que te vaya bien",
+    "english": "Take care",
+    "example": "Una expresión útil es «Que te vaya bien».",
+    "translation": "A useful expression is 'Take care'."
+  },
+  {
+    "id": "es-0473",
+    "level": "A1",
+    "spanish": "Igualmente",
+    "english": "Likewise",
+    "example": "Una expresión útil es «Igualmente».",
+    "translation": "A useful expression is 'Likewise'."
+  },
+  {
+    "id": "es-0474",
+    "level": "A1",
+    "spanish": "Bienvenido",
+    "english": "Welcome",
+    "example": "Una expresión útil es «Bienvenido».",
+    "translation": "A useful expression is 'Welcome'."
+  },
+  {
+    "id": "es-0475",
+    "level": "A1",
+    "spanish": "Bienvenida",
+    "english": "Welcome",
+    "example": "Una expresión útil es «Bienvenida».",
+    "translation": "A useful expression is 'Welcome'."
+  },
+  {
+    "id": "es-0476",
+    "level": "A1",
+    "spanish": "Hasta pronto",
+    "english": "See you soon",
+    "example": "Una expresión útil es «Hasta pronto».",
+    "translation": "A useful expression is 'See you soon'."
+  },
+  {
+    "id": "es-0477",
+    "level": "A1",
+    "spanish": "Cuídate",
+    "english": "Take care",
+    "example": "Una expresión útil es «Cuídate».",
+    "translation": "A useful expression is 'Take care'."
+  },
+  {
+    "id": "es-0478",
+    "level": "A1",
+    "spanish": "Buen viaje",
+    "english": "Have a good trip",
+    "example": "Una expresión útil es «Buen viaje».",
+    "translation": "A useful expression is 'Have a good trip'."
+  },
+  {
+    "id": "es-0479",
+    "level": "A1",
+    "spanish": "Que descanses",
+    "english": "Rest well",
+    "example": "Una expresión útil es «Que descanses».",
+    "translation": "A useful expression is 'Rest well'."
+  },
+  {
+    "id": "es-0480",
+    "level": "A1",
+    "spanish": "Feliz cumpleaños",
+    "english": "Happy birthday",
+    "example": "Una expresión útil es «Feliz cumpleaños».",
+    "translation": "A useful expression is 'Happy birthday'."
+  },
+  {
+    "id": "es-0481",
+    "level": "A1",
+    "spanish": "calle tranquila",
+    "english": "a quiet street",
+    "example": "Una palabra útil es «calle tranquila».",
+    "translation": "A useful word is 'a quiet street'."
+  },
+  {
+    "id": "es-0482",
+    "level": "A2",
+    "spanish": "boleto sencillo",
+    "english": "a one-way ticket",
+    "example": "Una palabra útil es «boleto sencillo».",
+    "translation": "A useful word is 'a one-way ticket'."
+  },
+  {
+    "id": "es-0483",
+    "level": "A2",
+    "spanish": "recepción abierta",
+    "english": "open reception desk",
+    "example": "Una expresión útil es «recepción abierta».",
+    "translation": "A useful expression is 'open reception desk'."
+  },
+  {
+    "id": "es-0484",
+    "level": "A1",
+    "spanish": "mesa disponible",
+    "english": "a table available",
+    "example": "Una expresión útil es «mesa disponible».",
+    "translation": "A useful expression is 'a table available'."
+  },
+  {
+    "id": "es-0485",
+    "level": "A2",
+    "spanish": "cuarto compartido",
+    "english": "a shared room",
+    "example": "Una palabra útil es «cuarto compartido».",
+    "translation": "A useful word is 'a shared room'."
+  },
+  {
+    "id": "es-0486",
+    "level": "A1",
+    "spanish": "la próxima salida",
+    "english": "the next departure",
+    "example": "Una palabra útil es «la próxima salida».",
+    "translation": "A useful word is 'the next departure'."
+  },
+  {
+    "id": "es-0487",
+    "level": "A2",
+    "spanish": "efectivo disponible",
+    "english": "cash available",
+    "example": "Una expresión útil es «efectivo disponible».",
+    "translation": "A useful expression is 'cash available'."
+  },
+  {
+    "id": "es-0488",
+    "level": "A2",
+    "spanish": "llover fuerte",
+    "english": "to rain heavily",
+    "example": "Voy a llover fuerte mañana.",
+    "translation": "I'm going to rain heavily tomorrow."
+  },
+  {
+    "id": "es-0489",
+    "level": "A2",
+    "spanish": "salida del sol",
+    "english": "the sunrise",
+    "example": "Una palabra útil es «salida del sol».",
+    "translation": "A useful word is 'the sunrise'."
+  },
+  {
+    "id": "es-0490",
+    "level": "A1",
+    "spanish": "buen camino",
+    "english": "a good journey",
+    "example": "Una expresión útil es «buen camino».",
+    "translation": "A useful expression is 'a good journey'."
+  },
+  {
+    "id": "es-0491",
+    "level": "A1",
+    "spanish": "¿Cuál prefieres?",
+    "english": "Which do you prefer?",
+    "example": "Una expresión útil es «¿Cuál prefieres?».",
+    "translation": "A useful expression is 'Which do you prefer?'."
+  },
+  {
+    "id": "es-0492",
+    "level": "A1",
+    "spanish": "Todo está bien",
+    "english": "Everything is fine",
+    "example": "Una expresión útil es «Todo está bien».",
+    "translation": "A useful expression is 'Everything is fine'."
+  },
+  {
+    "id": "es-0493",
+    "level": "A1",
+    "spanish": "Feliz año nuevo",
+    "english": "Happy New Year",
+    "example": "Una expresión útil es «Feliz año nuevo».",
+    "translation": "A useful expression is 'Happy New Year'."
+  },
+  {
+    "id": "es-0494",
+    "level": "A1",
+    "spanish": "Buen fin de semana",
+    "english": "Have a good weekend",
+    "example": "Una expresión útil es «Buen fin de semana».",
+    "translation": "A useful expression is 'Have a good weekend'."
+  },
+  {
+    "id": "es-0495",
+    "level": "A1",
+    "spanish": "Muchas felicidades",
+    "english": "Congratulations",
+    "example": "Una expresión útil es «Muchas felicidades».",
+    "translation": "A useful expression is 'Congratulations'."
+  },
+  {
+    "id": "es-0496",
+    "level": "A1",
+    "spanish": "Enhorabuena",
+    "english": "Congratulations",
+    "example": "Una expresión útil es «Enhorabuena».",
+    "translation": "A useful expression is 'Congratulations'."
+  },
+  {
+    "id": "es-0497",
+    "level": "A1",
+    "spanish": "Que se mejore",
+    "english": "Get well soon",
+    "example": "Una expresión útil es «Que se mejore».",
+    "translation": "A useful expression is 'Get well soon'."
+  },
+  {
+    "id": "es-0498",
+    "level": "A1",
+    "spanish": "Poco a poco",
+    "english": "Little by little",
+    "example": "Una expresión útil es «Poco a poco».",
+    "translation": "A useful expression is 'Little by little'."
+  },
+  {
+    "id": "es-0499",
+    "level": "A1",
+    "spanish": "Paso a paso",
+    "english": "Step by step",
+    "example": "Una expresión útil es «Paso a paso».",
+    "translation": "A useful expression is 'Step by step'."
+  },
+  {
+    "id": "es-0500",
+    "level": "A1",
+    "spanish": "De acuerdo",
+    "english": "Agreed",
+    "example": "Una expresión útil es «De acuerdo».",
+    "translation": "A useful expression is 'Agreed'."
+  }
+]

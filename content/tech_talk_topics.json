@@ -1,0 +1,500 @@
+[
+  {
+    "id": "under-hood-01",
+    "category": "Under the Hood",
+    "title": "How AI helped build Morning Edition",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-02",
+    "category": "Under the Hood",
+    "title": "Exploring the source code",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-03",
+    "category": "Under the Hood",
+    "title": "Change something small",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-04",
+    "category": "Under the Hood",
+    "title": "What does a browser do with code?",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-05",
+    "category": "Under the Hood",
+    "title": "Where does the app store information?",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-06",
+    "category": "Under the Hood",
+    "title": "Explore the GitHub repository",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-07",
+    "category": "Under the Hood",
+    "title": "Why use version control?",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-08",
+    "category": "Under the Hood",
+    "title": "What makes a good commit?",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-09",
+    "category": "Under the Hood",
+    "title": "Build validation into data analysis",
+    "status": "published"
+  },
+  {
+    "id": "under-hood-10",
+    "category": "Under the Hood",
+    "title": "Documentation for your future self",
+    "status": "published"
+  },
+  {
+    "id": "idea-011",
+    "category": "General coding",
+    "title": "Meaningful names",
+    "status": "idea"
+  },
+  {
+    "id": "idea-013",
+    "category": "General coding",
+    "title": "Functions and modularity",
+    "status": "idea"
+  },
+  {
+    "id": "idea-014",
+    "category": "General coding",
+    "title": "Errors versus warnings",
+    "status": "idea"
+  },
+  {
+    "id": "idea-015",
+    "category": "General coding",
+    "title": "Input and output contracts",
+    "status": "idea"
+  },
+  {
+    "id": "idea-016",
+    "category": "General coding",
+    "title": "Why test small changes",
+    "status": "idea"
+  },
+  {
+    "id": "idea-020",
+    "category": "Data science",
+    "title": "Units and conversions",
+    "status": "idea"
+  },
+  {
+    "id": "idea-021",
+    "category": "Data science",
+    "title": "Assumptions and uncertainty",
+    "status": "idea"
+  },
+  {
+    "id": "idea-022",
+    "category": "Data science",
+    "title": "Correlation versus causation",
+    "status": "idea"
+  },
+  {
+    "id": "idea-024",
+    "category": "Data science",
+    "title": "Sampling bias",
+    "status": "idea"
+  },
+  {
+    "id": "idea-027",
+    "category": "QA/QC",
+    "title": "Unexpected ranges",
+    "status": "idea"
+  },
+  {
+    "id": "idea-028",
+    "category": "QA/QC",
+    "title": "Validating before and after joins",
+    "status": "idea"
+  },
+  {
+    "id": "idea-031",
+    "category": "QA/QC",
+    "title": "Known-input test cases",
+    "status": "idea"
+  },
+  {
+    "id": "idea-032",
+    "category": "AI",
+    "title": "What is an LLM?",
+    "status": "idea"
+  },
+  {
+    "id": "idea-034",
+    "category": "AI",
+    "title": "Context windows",
+    "status": "idea"
+  },
+  {
+    "id": "idea-035",
+    "category": "AI",
+    "title": "Prompting with relevant context",
+    "status": "idea"
+  },
+  {
+    "id": "idea-036",
+    "category": "AI",
+    "title": "Checking AI-generated work",
+    "status": "idea"
+  },
+  {
+    "id": "idea-042",
+    "category": "Version control",
+    "title": "Merge conflicts",
+    "status": "idea"
+  },
+  {
+    "id": "idea-043",
+    "category": "Version control",
+    "title": "Git versus GitHub",
+    "status": "idea"
+  },
+  {
+    "id": "idea-044",
+    "category": "Version control",
+    "title": "Recovering earlier versions",
+    "status": "idea"
+  },
+  {
+    "id": "idea-045",
+    "category": "Version control",
+    "title": "What belongs in a repository?",
+    "status": "idea"
+  },
+  {
+    "id": "idea-047",
+    "category": "Databases & SQL",
+    "title": "Foreign keys",
+    "status": "idea"
+  },
+  {
+    "id": "idea-048",
+    "category": "Databases & SQL",
+    "title": "NULL in SQL",
+    "status": "idea"
+  },
+  {
+    "id": "idea-052",
+    "category": "Snowflake",
+    "title": "Databases and schemas",
+    "status": "idea"
+  },
+  {
+    "id": "idea-054",
+    "category": "Snowflake",
+    "title": "Roles and permissions",
+    "status": "idea"
+  },
+  {
+    "id": "idea-055",
+    "category": "Snowflake",
+    "title": "Staging data",
+    "status": "idea"
+  },
+  {
+    "id": "idea-057",
+    "category": "Development tools",
+    "title": "What is VS Code?",
+    "status": "idea"
+  },
+  {
+    "id": "idea-058",
+    "category": "Development tools",
+    "title": "What is GitHub Copilot?",
+    "status": "idea"
+  },
+  {
+    "id": "idea-059",
+    "category": "Development tools",
+    "title": "Azure DevOps repositories",
+    "status": "idea"
+  },
+  {
+    "id": "idea-061",
+    "category": "Development tools",
+    "title": "Continuous integration",
+    "status": "idea"
+  },
+  {
+    "id": "idea-062",
+    "category": "Professional practices",
+    "title": "Single source of truth",
+    "status": "idea"
+  },
+  {
+    "id": "idea-063",
+    "category": "Professional practices",
+    "title": "Data governance",
+    "status": "idea"
+  },
+  {
+    "id": "idea-064",
+    "category": "Professional practices",
+    "title": "Data dictionaries",
+    "status": "idea"
+  },
+  {
+    "id": "idea-065",
+    "category": "Professional practices",
+    "title": "Knowledge transfer",
+    "status": "idea"
+  },
+  {
+    "id": "idea-066",
+    "category": "Professional practices",
+    "title": "Reproducible handoffs",
+    "status": "idea"
+  },
+  {
+    "id": "idea-067",
+    "category": "Professional practices",
+    "title": "Responsible automation",
+    "status": "idea"
+  },
+  {
+    "id": "idea-072",
+    "category": "AI",
+    "title": "When to use external tools",
+    "status": "idea"
+  },
+  {
+    "id": "idea-074",
+    "category": "AI",
+    "title": "Uncertainty and model confidence",
+    "status": "idea"
+  },
+  {
+    "id": "idea-075",
+    "category": "AI",
+    "title": "Human oversight and validation",
+    "status": "idea"
+  },
+  {
+    "id": "idea-076",
+    "category": "AI",
+    "title": "Agentic workflows and boundaries",
+    "status": "idea"
+  },
+  {
+    "id": "idea-079",
+    "category": "AI",
+    "title": "Providing relevant reference files to AI",
+    "status": "idea"
+  },
+  {
+    "id": "idea-080",
+    "category": "AI",
+    "title": "Delegation and appropriate constraints",
+    "status": "idea"
+  },
+  {
+    "id": "idea-081",
+    "category": "AI",
+    "title": "Defining acceptance criteria",
+    "status": "idea"
+  },
+  {
+    "id": "idea-082",
+    "category": "AI",
+    "title": "Human judgment when evaluating AI-generated work",
+    "status": "idea"
+  },
+  {
+    "id": "tech-011",
+    "category": "AI",
+    "title": "How does an LLM learn?",
+    "status": "published"
+  },
+  {
+    "id": "tech-012",
+    "category": "AI",
+    "title": "From plain language to code",
+    "status": "published"
+  },
+  {
+    "id": "tech-013",
+    "category": "AI",
+    "title": "What is inference?",
+    "status": "published"
+  },
+  {
+    "id": "tech-014",
+    "category": "AI",
+    "title": "Why do LLMs hallucinate?",
+    "status": "published"
+  },
+  {
+    "id": "tech-015",
+    "category": "AI",
+    "title": "Training knowledge versus conversational context",
+    "status": "published"
+  },
+  {
+    "id": "tech-016",
+    "category": "AI",
+    "title": "Why context quality matters more than prompt length",
+    "status": "published"
+  },
+  {
+    "id": "tech-017",
+    "category": "AI",
+    "title": "Prompts versus persistent instructions",
+    "status": "published"
+  },
+  {
+    "id": "tech-018",
+    "category": "AI",
+    "title": "Why AI sometimes tells you what you want to hear",
+    "status": "published"
+  },
+  {
+    "id": "tech-019",
+    "category": "AI",
+    "title": "Protecting sensitive information",
+    "status": "published"
+  },
+  {
+    "id": "tech-020",
+    "category": "AI",
+    "title": "Agents, skills and external tools",
+    "status": "published"
+  },
+  {
+    "id": "tech-022",
+    "category": "Data Science",
+    "title": "Why missing values aren't necessarily errors",
+    "status": "published"
+  },
+  {
+    "id": "tech-023",
+    "category": "QA/QC",
+    "title": "Checking for duplicate identifiers",
+    "status": "published"
+  },
+  {
+    "id": "tech-024",
+    "category": "QA/QC",
+    "title": "Validating row counts",
+    "status": "published"
+  },
+  {
+    "id": "tech-025",
+    "category": "QA/QC",
+    "title": "Checking data types, units and ranges",
+    "status": "published"
+  },
+  {
+    "id": "tech-026",
+    "category": "QA/QC",
+    "title": "When should processing stop?",
+    "status": "published"
+  },
+  {
+    "id": "tech-027",
+    "category": "QA/QC",
+    "title": "Quality assurance versus quality control",
+    "status": "published"
+  },
+  {
+    "id": "tech-028",
+    "category": "Data Science",
+    "title": "What makes an analysis reproducible?",
+    "status": "published"
+  },
+  {
+    "id": "tech-030",
+    "category": "Coding",
+    "title": "Hardcoding versus configurable values",
+    "status": "published"
+  },
+  {
+    "id": "tech-031",
+    "category": "Coding",
+    "title": "What is an API?",
+    "status": "published"
+  },
+  {
+    "id": "tech-032",
+    "category": "Development",
+    "title": "Why use Git branches?",
+    "status": "published"
+  },
+  {
+    "id": "tech-033",
+    "category": "Development",
+    "title": "What is a pull request?",
+    "status": "published"
+  },
+  {
+    "id": "tech-034",
+    "category": "Development",
+    "title": "What is an automated pipeline?",
+    "status": "published"
+  },
+  {
+    "id": "tech-035",
+    "category": "Databases",
+    "title": "Why use a database instead of a spreadsheet?",
+    "status": "published"
+  },
+  {
+    "id": "tech-036",
+    "category": "Databases",
+    "title": "What is a primary key?",
+    "status": "published"
+  },
+  {
+    "id": "tech-037",
+    "category": "Databases",
+    "title": "What happens when we join tables?",
+    "status": "published"
+  },
+  {
+    "id": "tech-038",
+    "category": "Databases",
+    "title": "Tables versus views",
+    "status": "published"
+  },
+  {
+    "id": "tech-039",
+    "category": "Databases",
+    "title": "Understanding Snowflake warehouses",
+    "status": "published"
+  },
+  {
+    "id": "tech-040",
+    "category": "Databases",
+    "title": "Why separate development and production?",
+    "status": "published"
+  },
+  {
+    "id": "tech-021",
+    "category": "Data science",
+    "title": "Completeness versus accuracy",
+    "status": "published"
+  },
+  {
+    "id": "tech-029",
+    "category": "Coding",
+    "title": "What is a configuration file?",
+    "status": "published"
+  }
+]

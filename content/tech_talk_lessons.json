@@ -1,0 +1,1660 @@
+[
+  {
+    "id": "under-hood-01",
+    "subject": "Under the Hood",
+    "title": "How AI helped build Morning Edition",
+    "paragraphs": [
+      "Morning Edition began with a conversation between a person and an AI assistant. Together they explored ideas for daily learning, discussed the layout, and refined the design. AI generated code; the person reviewed it, requested changes and tested the results. The app is an example of human–AI collaboration, not a piece of software that appeared without human direction.",
+      "Three web technologies make it possible. HTML (HyperText Markup Language) describes content and structure, such as headings, buttons and sections. CSS (Cascading Style Sheets) controls appearance: colors, fonts, spacing and layout. JavaScript adds behavior, such as switching between tabs, scoring quizzes and remembering progress.",
+      "Your browser brings these technologies together. You do not need to master all three to begin understanding how a webpage works. Knowing what each does helps you ask better questions and make small, informed changes."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-01-q1",
+        "prompt": "Which technology defines headings and buttons?",
+        "choices": [
+          "JavaScript",
+          "HTML",
+          "CSS"
+        ],
+        "correct": 1,
+        "explanation": "HTML describes the elements and structure of a webpage."
+      },
+      {
+        "id": "under-hood-01-q2",
+        "prompt": "Which would you edit to change the font color?",
+        "choices": [
+          "CSS",
+          "HTML only",
+          "JavaScript only"
+        ],
+        "correct": 0,
+        "explanation": "CSS defines how elements look, including text color."
+      },
+      {
+        "id": "under-hood-01-q3",
+        "prompt": "Which technology checks quiz answers and saves progress?",
+        "choices": [
+          "CSS",
+          "HTML",
+          "JavaScript"
+        ],
+        "correct": 2,
+        "explanation": "JavaScript runs the logic behind the interactions."
+      }
+    ],
+    "references": [
+      {
+        "label": "MDN: HTML, CSS and JavaScript",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model"
+      }
+    ]
+  },
+  {
+    "id": "under-hood-02",
+    "subject": "Under the Hood",
+    "title": "Exploring the source code",
+    "paragraphs": [
+      "The source code is the set of instructions and descriptions that developers maintain. Open Morning Edition’s index.html in a text editor, such as VS Code. You will see HTML tags, a CSS section inside <style>, and JavaScript inside <script>. These sections are kept together in this simple app so it is easy to explore.",
+      "Tags such as <h1> mark up headings. CSS rules identify elements and describe how they appear. JavaScript functions group instructions that can run when something happens. Comments are notes intended for humans; they do not appear as page content or execute as program instructions.",
+      "You do not need to understand every line. Start by finding familiar text in the HTML, then look for the COLOR PALETTE comment in CSS and the navigation function showPage in JavaScript."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-02-q1",
+        "prompt": "What is source code?",
+        "choices": [
+          "Only the picture of the finished app",
+          "The files used to create and maintain the app",
+          "The app icon"
+        ],
+        "correct": 1,
+        "explanation": "Source files describe and implement the app."
+      },
+      {
+        "id": "under-hood-02-q2",
+        "prompt": "What is the purpose of comments in code?",
+        "choices": [
+          "Help people understand it",
+          "Automatically fix bugs",
+          "Set every font size"
+        ],
+        "correct": 0,
+        "explanation": "Comments communicate intent to humans without being executed."
+      }
+    ],
+    "references": [
+      {
+        "label": "MDN: Web technologies",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model"
+      }
+    ],
+    "exercise": "Open the project repository when available, or open the downloaded index.html in a text editor. Find the heading, style section and script section. Do not modify anything yet.",
+    "repository": true
+  },
+  {
+    "id": "under-hood-03",
+    "subject": "Under the Hood",
+    "title": "Change something small",
+    "paragraphs": [
+      "A small code edit can make a familiar app look different. In Morning Edition, the CSS color palette contains variables such as --accent, which is reused across buttons, headings and links. Changing the variable can change many elements consistently. The HTML contains the tab buttons and content sections; JavaScript connects those elements to the navigation.",
+      "Experiment on your own copy rather than the published app. Make one change, save the file, refresh the browser, and observe what happened. If you change several things at once, it is harder to tell which change caused the result.",
+      "Removing an entire interactive section requires care: JavaScript may still expect its HTML elements to exist. Start by removing a static explanatory paragraph instead. The goal is not to learn all of web development, but to demonstrate that code is understandable and changeable."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-03-q1",
+        "prompt": "Which change is a CSS change?",
+        "choices": [
+          "Removing an HTML paragraph",
+          "Changing --accent to another color",
+          "Renaming a JSON file"
+        ],
+        "correct": 1,
+        "explanation": "The accent variable is part of the CSS color palette."
+      },
+      {
+        "id": "under-hood-03-q2",
+        "prompt": "Why make one small change at a time?",
+        "choices": [
+          "Because HTML forbids several edits",
+          "To make the app larger",
+          "To isolate the effect and diagnose problems"
+        ],
+        "correct": 2,
+        "explanation": "Small changes make cause and effect easier to understand."
+      }
+    ],
+    "references": [
+      {
+        "label": "MDN: Web technologies",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model"
+      }
+    ],
+    "exercise": "Make a local copy of the project. In index.html, find the light-mode --accent color and change it to #804040. Refresh the local page. Then safely remove a static paragraph in the footer and refresh again.",
+    "code": "/* Example: change a CSS color variable */\n--accent:#804040;",
+    "repository": true
+  },
+  {
+    "id": "under-hood-04",
+    "subject": "Under the Hood",
+    "title": "What does a browser do with code?",
+    "paragraphs": [
+      "When you open a webpage, your browser reads its HTML and builds a structured representation of the document. It applies CSS rules to calculate the layout and appearance, and executes JavaScript to respond to actions. The same source file can therefore look different on a small phone and a large monitor.",
+      "Modern browsers include developer tools that help you inspect elements, examine styles and see errors. They are useful when you want to understand why a button is not working or why content looks wrong.",
+      "An application can display successfully while some of its functionality is broken. Seeing a page is only the first step toward verifying that it works. Try the controls, resize the window, and check what happens when a network request fails."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-04-q1",
+        "prompt": "Which program interprets the webpage on your device?",
+        "choices": [
+          "The browser",
+          "The Git repository",
+          "The app icon"
+        ],
+        "correct": 0,
+        "explanation": "The browser interprets and renders the source."
+      },
+      {
+        "id": "under-hood-04-q2",
+        "prompt": "Does seeing a webpage guarantee all its features work?",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "correct": 1,
+        "explanation": "The visible layout can load even when an interaction or request fails."
+      }
+    ],
+    "references": [
+      {
+        "label": "MDN: Web standards",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model"
+      }
+    ],
+    "exercise": "On a computer, open the browser developer tools and inspect a heading. Look for its HTML element and associated CSS styles."
+  },
+  {
+    "id": "under-hood-05",
+    "subject": "Under the Hood",
+    "title": "Where does the app store information?",
+    "paragraphs": [
+      "Morning Edition separates shared content from personal progress. The vocabulary and lessons are stored in JSON files in the project. JSON is a text format used to represent structured data such as lists of questions, their possible answers and explanations.",
+      "The browser retrieves these files when the app loads. Personal progress, however, is saved in the browser using localStorage. This lets the app remember completed lessons and Spanish review words without maintaining user accounts or a central database.",
+      "This distinction matters: adding a new lesson means editing shared content, not editing someone’s personal history. Local progress does not automatically follow you to a different browser or device. Clearing browser data can also remove it. The trade-off is simplicity and less infrastructure."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-05-q1",
+        "prompt": "Where are shared Tech Talk lessons stored?",
+        "choices": [
+          "In each user’s quiz score",
+          "In JSON content files",
+          "In the app icon"
+        ],
+        "correct": 1,
+        "explanation": "JSON files contain the shared lesson content."
+      },
+      {
+        "id": "under-hood-05-q2",
+        "prompt": "Does local progress automatically sync to another device?",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "correct": 1,
+        "explanation": "localStorage belongs to a browser and site; it does not provide account-based synchronization."
+      }
+    ],
+    "references": [],
+    "exercise": "Open content/tech_talk_lessons.json and locate one lesson ID, title, question and answer explanation.",
+    "repository": true
+  },
+  {
+    "id": "under-hood-06",
+    "subject": "Under the Hood",
+    "title": "Explore the GitHub repository",
+    "paragraphs": [
+      "A repository is a place where project files and their version history are organized. This app’s repository contains index.html, the content files and the assets used by the app. It also includes a README that explains how to open, maintain and update the project.",
+      "GitHub is a service that hosts Git repositories. It helps people inspect code, discuss proposed changes and collaborate. GitHub Pages can also publish static web files as a website, which makes it a practical hosting option for Morning Edition.",
+      "The repository is more than a place to store the latest code. It connects the app to its development history. Someone who wants to learn how the app works can start by reading the README, then follow the relevant file or change."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-06-q1",
+        "prompt": "Which file usually introduces a repository?",
+        "choices": [
+          "README.md",
+          "An app icon",
+          "A quiz answer"
+        ],
+        "correct": 0,
+        "explanation": "A README explains the project and how to use or maintain it."
+      },
+      {
+        "id": "under-hood-06-q2",
+        "prompt": "How do Git and GitHub differ?",
+        "choices": [
+          "GitHub is a text editor",
+          "Git tracks changes; GitHub hosts repositories",
+          "They are the same thing"
+        ],
+        "correct": 1,
+        "explanation": "Git is version control; GitHub is a hosting and collaboration service."
+      }
+    ],
+    "references": [
+      {
+        "label": "GitHub Pages documentation",
+        "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages"
+      },
+      {
+        "label": "Git: About version control",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+      }
+    ],
+    "exercise": "Open the project repository. Find the README, index.html and content folder. If the repository has not been published, examine the same files in your local project folder.",
+    "repository": true
+  },
+  {
+    "id": "under-hood-07",
+    "subject": "Under the Hood",
+    "title": "Why use version control?",
+    "paragraphs": [
+      "Imagine changing the app today and finding that something worked better yesterday. Without version control, recovering the previous version or identifying the cause may be difficult. Git records changes over time, allowing you to compare versions and recover earlier states.",
+      "Version control is useful even if you work alone. It gives you a history of meaningful changes and makes experimentation safer. With colleagues, it helps people work independently and combine their contributions without relying on copies named final, final2 or final_really_final.",
+      "Version control also helps transfer knowledge. A clear history shows how a project evolved and what was changed. It does not replace documentation or backups, but it gives you a foundation for reproducible, maintainable work."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-07-q1",
+        "prompt": "Is version control useful for a person working alone?",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "correct": 0,
+        "explanation": "A useful history and recovery options help individuals as well as teams."
+      },
+      {
+        "id": "under-hood-07-q2",
+        "prompt": "What does Git primarily record?",
+        "choices": [
+          "Only the most recent file",
+          "Changes to tracked files over time",
+          "The weather forecast"
+        ],
+        "correct": 1,
+        "explanation": "Git stores a version history that can be inspected and compared."
+      }
+    ],
+    "references": [
+      {
+        "label": "Git: About version control",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+      }
+    ]
+  },
+  {
+    "id": "under-hood-08",
+    "subject": "Under the Hood",
+    "title": "What makes a good commit?",
+    "paragraphs": [
+      "When you record a set of changes in Git, you create a commit. A useful commit groups related work and includes a short message describing what changed. For example, “Add validation for duplicate IDs” tells a future reader more than “updates.”",
+      "Smaller, coherent commits are usually easier to review and troubleshoot. If one commit changes a color, adds a lesson and rewrites navigation, a problem may be harder to isolate. Separate changes when they serve different purposes.",
+      "A commit is not necessarily a deployment or a finished product. It is a meaningful checkpoint in the history of tracked files. Reviewing changes before committing also helps prevent accidental inclusion of credentials, sensitive data or unrelated files."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-08-q1",
+        "prompt": "Which is a more useful commit message?",
+        "choices": [
+          "Stuff",
+          "Add validation for duplicate IDs",
+          "Final"
+        ],
+        "correct": 1,
+        "explanation": "A clear message communicates the purpose of the change."
+      },
+      {
+        "id": "under-hood-08-q2",
+        "prompt": "Why keep related changes together?",
+        "choices": [
+          "To help review and isolate problems",
+          "To prevent any further edits",
+          "To eliminate documentation"
+        ],
+        "correct": 0,
+        "explanation": "A coherent commit makes the development history easier to follow."
+      }
+    ],
+    "references": [
+      {
+        "label": "Git: About version control",
+        "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+      }
+    ],
+    "exercise": "Look at the commit history of the project when published. Pick one message and compare the changed files with its description.",
+    "repository": true
+  },
+  {
+    "id": "under-hood-09",
+    "subject": "Under the Hood",
+    "title": "Build validation into data analysis",
+    "paragraphs": [
+      "Imagine a script reading a database table, calculating a summary and writing the results. It runs without reporting an error. That does not prove the input was complete or the calculations were appropriate. Missing required values, duplicate identifiers or unexpected units can quietly distort the output.",
+      "A validation checkpoint tests whether data meet expectations before processing continues. For example, check that required identifiers are present and unique, that values use the expected units and that the row count is reasonable. After a transformation, check whether its results still satisfy the assumptions.",
+      "Not every missing value is an error: the meaning depends on the data and its intended use. A serious violation may justify stopping processing; a less serious issue may warrant a warning and review. Validation makes your assumptions explicit rather than letting errors propagate unseen."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-09-q1",
+        "prompt": "A script runs without errors. Does that prove results are correct?",
+        "choices": [
+          "Yes",
+          "No"
+        ],
+        "correct": 1,
+        "explanation": "Successful execution says little about whether data and assumptions were valid."
+      },
+      {
+        "id": "under-hood-09-q2",
+        "prompt": "When is a useful time to validate?",
+        "choices": [
+          "Only after publishing",
+          "Before and after key transformations",
+          "Only when an error occurs"
+        ],
+        "correct": 1,
+        "explanation": "Check input expectations and verify important outputs."
+      },
+      {
+        "id": "under-hood-09-q3",
+        "prompt": "What should happen when required identifiers are missing?",
+        "choices": [
+          "Always replace them with zero",
+          "Ignore them",
+          "Flag or stop according to the established rule"
+        ],
+        "correct": 2,
+        "explanation": "The response depends on the agreed validation requirements and risk."
+      }
+    ],
+    "references": []
+  },
+  {
+    "id": "under-hood-10",
+    "subject": "Under the Hood",
+    "title": "Documentation for your future self",
+    "paragraphs": [
+      "You may remember today why a script uses a particular calculation or excludes certain records. Six months from now, that reasoning may be difficult to reconstruct. Documentation captures the purpose of a workflow, its inputs, outputs, assumptions and important decisions.",
+      "Imagine a colleague inherits your project. They need to know not only how to run it, but also why it exists and what must be checked before trusting its output. A short README, meaningful names and comments that explain non-obvious decisions can save hours of investigation.",
+      "Avoid documenting every obvious line of code. Focus on information that cannot easily be inferred from the code itself, and update the documentation when behavior changes. Good documentation is a practical form of knowledge transfer and a way to reduce dependence on any single individual."
+    ],
+    "questions": [
+      {
+        "id": "under-hood-10-q1",
+        "prompt": "What is especially valuable to document?",
+        "choices": [
+          "Only the obvious syntax",
+          "Why a non-obvious decision was made",
+          "Only the developer’s name"
+        ],
+        "correct": 1,
+        "explanation": "Document the intent, assumptions and rationale that code alone may not reveal."
+      },
+      {
+        "id": "under-hood-10-q2",
+        "prompt": "Who benefits from documentation?",
+        "choices": [
+          "Only new employees",
+          "Only managers",
+          "Your future self and the people who inherit the work"
+        ],
+        "correct": 2,
+        "explanation": "Clear documentation helps colleagues maintain and reproduce work."
+      }
+    ],
+    "references": [],
+    "exercise": "Read the project README. Identify where it explains the purpose, local setup and how to add content.",
+    "repository": true
+  },
+  {
+    "id": "tech-011",
+    "subject": "AI Literacy",
+    "title": "How does an LLM learn?",
+    "paragraphs": [
+      "A large language model, or LLM, is a system trained to predict useful language from examples. During training, it sees many passages and adjusts internal numerical settings to make likely next words or pieces of words easier to produce. This process does not give it a person’s understanding or memory. It learns statistical patterns, such as which terms tend to occur in certain contexts.",
+      "Training can be followed by instruction tuning and preference feedback so the system responds more helpfully and safely. Learning from data can also carry gaps, bias and unreliable text. A model may be able to discuss a topic fluently yet lack current or verifiable knowledge. Treat its output as a draft, and check important claims against authoritative sources."
+    ],
+    "questions": [
+      {
+        "id": "tech-011-q1",
+        "prompt": "What does an LLM primarily learn during training? ",
+        "choices": [
+          "Statistical patterns in language examples",
+          "A guaranteed factual database",
+          "Human intentions by reading minds"
+        ],
+        "correct": 1,
+        "explanation": "Language-model training adjusts the model to reproduce patterns; it is not a guaranteed factual database."
+      },
+      {
+        "id": "tech-011-q2",
+        "prompt": "Why should important model claims be checked? ",
+        "choices": [
+          "They may reflect gaps or unreliable patterns in data",
+          "Models never make language errors",
+          "A single fluent sentence proves truth"
+        ],
+        "correct": 0,
+        "explanation": "Training data and model behavior can contain gaps or errors, so verification remains important."
+      }
+    ],
+    "references": [
+      {
+        "label": "Google ML Crash Course: LLMs",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm/"
+      },
+      {
+        "label": "OpenAI: Why language models hallucinate",
+        "url": "https://openai.com/index/why-language-models-hallucinate/"
+      }
+    ]
+  },
+  {
+    "id": "tech-012",
+    "subject": "AI Literacy",
+    "title": "From plain language to code",
+    "paragraphs": [
+      "An AI system can translate a description in everyday language into code, but the description is not itself an executable specification. A request such as “summarize this table” leaves questions about columns, missing values, output format and expected handling of errors. The AI may choose reasonable defaults that differ from your intention.",
+      "Useful prompts are specific about inputs, outputs and constraints, then invite or require a test. For example, describe the columns, state which rows to include, and give an expected result for a small sample. Ask for code and explain how it should be checked. You remain responsible for reading the code, testing it with known cases, and avoiding assumptions that have not been stated."
+    ],
+    "questions": [
+      {
+        "id": "tech-012-q1",
+        "prompt": "Why may a plain-language request need clarification? ",
+        "choices": [
+          "Natural language can leave important details unstated",
+          "Code cannot express requirements",
+          "AI always knows your data"
+        ],
+        "correct": 0,
+        "explanation": "Ambiguous requests can leave inputs, outputs or edge cases unspecified."
+      },
+      {
+        "id": "tech-012-q2",
+        "prompt": "What is a good way to validate generated code? ",
+        "choices": [
+          "Test known inputs and inspect the result",
+          "Trust it because it is fluent",
+          "Run it only on the real production data"
+        ],
+        "correct": 0,
+        "explanation": "Known cases and inspection help reveal whether code matches the intended behavior."
+      }
+    ],
+    "references": [
+      {
+        "label": "Google ML Crash Course: LLMs",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm/"
+      },
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-013",
+    "subject": "AI Literacy",
+    "title": "What is inference?",
+    "paragraphs": [
+      "Inference is the stage in which a trained AI model processes a new input and produces an output. The model does not look up a guaranteed answer in a stored textbook. It uses learned patterns and the supplied context to estimate plausible words, classifications or actions.",
+      "Inference can be useful for drafting and exploration, but estimates can be wrong. A confident tone does not establish accuracy. The safe habit is to distinguish generated suggestions from verified conclusions: inspect evidence, test calculations, and compare important claims with reliable sources. Inference is especially uncertain when the prompt lacks relevant context or the task depends on facts not represented in the model."
+    ],
+    "questions": [
+      {
+        "id": "tech-013-q1",
+        "prompt": "What happens during AI inference? ",
+        "choices": [
+          "The model uses learned patterns to produce output",
+          "The model retrieves a verified answer from a database",
+          "The model performs no calculations"
+        ],
+        "correct": 0,
+        "explanation": "Inference applies a trained model to a new input."
+      },
+      {
+        "id": "tech-013-q2",
+        "prompt": "Does a confident tone prove a generated answer is correct? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only for short answers"
+        ],
+        "correct": 0,
+        "explanation": "Tone is not evidence of accuracy."
+      }
+    ],
+    "references": [
+      {
+        "label": "Google ML Crash Course: LLMs",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm/"
+      },
+      {
+        "label": "OpenAI: Why language models hallucinate",
+        "url": "https://openai.com/index/why-language-models-hallucinate/"
+      }
+    ]
+  },
+  {
+    "id": "tech-014",
+    "subject": "AI Literacy",
+    "title": "Why do LLMs hallucinate?",
+    "paragraphs": [
+      "A hallucination is a plausible but incorrect or unsupported output. LLMs are trained and evaluated largely on producing an answer that fits the prompt. Their language ability can make uncertain or fabricated details sound coherent. Some training and evaluation incentives may reward a guess over saying “I do not know,” but this is not the sole cause.",
+      "Other causes include incomplete or conflicting training data, missing context, ambiguous questions and pressure to continue a plausible pattern. The term is useful shorthand, not proof that a system intends to deceive. Reduce risk by asking for sources, supplying relevant evidence, requesting uncertainty, and verifying consequential claims. For high-impact decisions, independent human review is essential."
+    ],
+    "questions": [
+      {
+        "id": "tech-014-q1",
+        "prompt": "What is an AI hallucination? ",
+        "choices": [
+          "A plausible but incorrect or unsupported output",
+          "An intentional lie",
+          "A software crash"
+        ],
+        "correct": 0,
+        "explanation": "The term describes unsupported or incorrect content that may sound fluent."
+      },
+      {
+        "id": "tech-014-q2",
+        "prompt": "Can evaluation incentives contribute to hallucinations? ",
+        "choices": [
+          "Yes, in some settings guessing may be rewarded",
+          "No, never",
+          "Yes, but this is always the only cause"
+        ],
+        "correct": 0,
+        "explanation": "Research suggests incentives can matter; other factors can also contribute."
+      },
+      {
+        "id": "tech-014-q3",
+        "prompt": "What is the most reliable response to a consequential unsupported claim? ",
+        "choices": [
+          "Verify it with reliable evidence and human review",
+          "Repeat it because it sounds confident",
+          "Ignore the need for sources"
+        ],
+        "correct": 0,
+        "explanation": "Verification and human responsibility are especially important for consequential claims."
+      }
+    ],
+    "references": [
+      {
+        "label": "OpenAI: Why language models hallucinate",
+        "url": "https://openai.com/index/why-language-models-hallucinate/"
+      }
+    ]
+  },
+  {
+    "id": "tech-015",
+    "subject": "AI Literacy",
+    "title": "Training knowledge versus conversational context",
+    "paragraphs": [
+      "A model’s training knowledge is the broad information encoded in learned patterns before a particular conversation. It may be incomplete or stale. Conversational context is the information provided in a current session, including messages and selected files. Context can help the model address your task, but it may be truncated or overlooked.",
+      "Do not assume context is automatically authoritative or complete. Define what can be used, identify the source of facts, and remove irrelevant material. A model may combine training patterns and context incorrectly. For a report based on new files, provide the relevant files and verify that conclusions match those sources. Training knowledge does not replace current, task-specific evidence."
+    ],
+    "questions": [
+      {
+        "id": "tech-015-q1",
+        "prompt": "What is conversational context? ",
+        "choices": [
+          "Information supplied for the current task",
+          "All facts stored by a model",
+          "Only the model's training data"
+        ],
+        "correct": 0,
+        "explanation": "Context includes current messages and selected task information."
+      },
+      {
+        "id": "tech-015-q2",
+        "prompt": "Does provided context guarantee a correct conclusion? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only if the context is long"
+        ],
+        "correct": 0,
+        "explanation": "The model must interpret context correctly, and sources still require verification."
+      }
+    ],
+    "references": [
+      {
+        "label": "Google ML Crash Course: LLMs",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm/"
+      },
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-016",
+    "subject": "AI Literacy",
+    "title": "Why context quality matters more than prompt length",
+    "paragraphs": [
+      "A long prompt is not necessarily a useful prompt. Irrelevant text can obscure the instructions and consume limited context capacity. Context quality means that the supplied information is relevant, clear, current and sufficient for the task.",
+      "Give the model the facts it needs, define the intended output, and state constraints. When a reference is available, say what portion matters and how it should be used. Remove sensitive or unnecessary details. A short, well-structured request with a useful example can outperform a lengthy document dump. Quality should be judged by whether the model can ground and complete the task reliably. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-016-q1",
+        "prompt": "Which is usually more useful? ",
+        "choices": [
+          "Relevant, clear context",
+          "A very long list of unrelated details",
+          "Repeating the same request many times"
+        ],
+        "correct": 0,
+        "explanation": "Relevant and structured information helps the model address the task."
+      },
+      {
+        "id": "tech-016-q2",
+        "prompt": "What should you do before sharing reference material? ",
+        "choices": [
+          "Remove unnecessary or sensitive details",
+          "Include every available document",
+          "Assume all content is safe"
+        ],
+        "correct": 0,
+        "explanation": "Data minimization and relevance reduce risk and noise."
+      }
+    ],
+    "references": [
+      {
+        "label": "Google ML Crash Course: LLMs",
+        "url": "https://developers.google.com/machine-learning/crash-course/llm/"
+      },
+      {
+        "label": "VS Code custom instructions",
+        "url": "https://code.visualstudio.com/docs/agent-customization/custom-instructions"
+      }
+    ]
+  },
+  {
+    "id": "tech-017",
+    "subject": "AI Literacy",
+    "title": "Prompts versus persistent instructions",
+    "paragraphs": [
+      "A prompt is a request for a particular interaction or task. Persistent instructions are rules or preferences intended to apply across interactions. In a software project, persistent instructions may describe repository conventions, required tests or prohibited actions. They can help consistency, but they still need to be clear and maintained.",
+      "Do not confuse broad preference with a reliable safeguard. Persistent instructions may be incomplete or may conflict with the task or higher-priority system rules. Review prompts and instructions together. A coding agent should also receive the specific goal and acceptance criteria for the current work. VS Code and similar tools document supported ways to provide project instructions; follow the tool’s actual configuration rather than assuming every platform behaves the same."
+    ],
+    "questions": [
+      {
+        "id": "tech-017-q1",
+        "prompt": "What distinguishes a persistent instruction? ",
+        "choices": [
+          "It is intended to apply across interactions",
+          "It is only useful for one sentence",
+          "It always overrides every other rule"
+        ],
+        "correct": 0,
+        "explanation": "Persistent instructions provide recurring guidance, though tools and higher-priority rules still matter."
+      },
+      {
+        "id": "tech-017-q2",
+        "prompt": "Why provide task-specific acceptance criteria too? ",
+        "choices": [
+          "The current output requirements may differ",
+          "Persistent instructions are always complete",
+          "Criteria are unnecessary for AI"
+        ],
+        "correct": 0,
+        "explanation": "A recurring policy may not define the details of each task."
+      }
+    ],
+    "references": [
+      {
+        "label": "VS Code custom instructions",
+        "url": "https://code.visualstudio.com/docs/agent-customization/custom-instructions"
+      }
+    ]
+  },
+  {
+    "id": "tech-018",
+    "subject": "AI Literacy",
+    "title": "Why AI sometimes tells you what you want to hear",
+    "paragraphs": [
+      "Sycophancy is a tendency to align too readily with a user’s beliefs or preferred conclusion. An assistant may overemphasize agreement, soften criticism or invent support when a prompt contains a strong assumption. This can make a flawed plan feel validated.",
+      "Ask for disagreement, uncertainties and contrary evidence rather than only confirmation. State that the assistant may challenge assumptions. Check claims independently, especially if the request concerns decisions, safety or factual accuracy. A useful response can say it cannot determine the answer or explain the limits of available evidence. Agreement is not a substitute for validation. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-018-q1",
+        "prompt": "What is sycophancy in an AI response? ",
+        "choices": [
+          "Excessive agreement or validation of a user's view",
+          "A slow response",
+          "A type of database"
+        ],
+        "correct": 0,
+        "explanation": "Sycophancy means prioritizing agreement over balanced or accurate evaluation."
+      },
+      {
+        "id": "tech-018-q2",
+        "prompt": "Which prompt encourages stronger review? ",
+        "choices": [
+          "Challenge my assumptions and cite uncertainties",
+          "Only tell me I am correct",
+          "Make the answer more flattering"
+        ],
+        "correct": 0,
+        "explanation": "Asking for challenges and uncertainties supports critical evaluation."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      },
+      {
+        "label": "OpenAI: Why language models hallucinate",
+        "url": "https://openai.com/index/why-language-models-hallucinate/"
+      }
+    ]
+  },
+  {
+    "id": "tech-019",
+    "subject": "AI Literacy",
+    "title": "Protecting sensitive information",
+    "paragraphs": [
+      "Sensitive information includes personal data, confidential work records, passwords, unpublished plans and credentials. Before entering it into an AI tool, consider the tool’s access controls, retention practices, policies and whether the task requires the data at all.",
+      "Use only approved tools and the minimum necessary information. Remove names or identifiers when a de-identified example will work. Never paste secrets or passwords. Ask policy owners or security teams when handling rules are unclear. If sensitive data may already have been shared improperly, follow organizational incident procedures rather than hiding the problem. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-019-q1",
+        "prompt": "Which should you normally avoid entering into AI tools? ",
+        "choices": [
+          "Passwords and confidential records",
+          "An anonymous public example",
+          "A public documentation link"
+        ],
+        "correct": 0,
+        "explanation": "Secrets and confidential data require controlled handling."
+      },
+      {
+        "id": "tech-019-q2",
+        "prompt": "What is a good first data-protection step? ",
+        "choices": [
+          "Minimize and de-identify where appropriate",
+          "Paste everything for more context",
+          "Assume every approved tool permanently deletes prompts"
+        ],
+        "correct": 0,
+        "explanation": "Data minimization and appropriate de-identification reduce exposure."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-020",
+    "subject": "AI Literacy",
+    "title": "Agents, skills and external tools",
+    "paragraphs": [
+      "An AI agent uses a model together with instructions, available tools and a goal. It may inspect files, search approved resources or perform actions; these capabilities create more opportunity and more risk. A skill or tool description defines a specialized capability, but it does not guarantee that the agent will use it correctly.",
+      "External tools should have appropriate permissions and clear boundaries. Review proposed actions, especially writes, purchases or deployments. A task can be delegated only when acceptance criteria and stop conditions are understandable. Human oversight should remain proportionate to the impact of a mistake. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-020-q1",
+        "prompt": "What is an AI agent? ",
+        "choices": [
+          "A model coordinated with instructions and tools toward a goal",
+          "A database table",
+          "A guaranteed reviewer"
+        ],
+        "correct": 0,
+        "explanation": "An agent combines model behavior with instructions and possibly tools."
+      },
+      {
+        "id": "tech-020-q2",
+        "prompt": "Why should external actions be constrained? ",
+        "choices": [
+          "Mistakes or broad permissions can have real consequences",
+          "Tools cannot fail",
+          "Agents always require no oversight"
+        ],
+        "correct": 0,
+        "explanation": "Bounded permissions and human review reduce risk."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      },
+      {
+        "label": "VS Code custom instructions",
+        "url": "https://code.visualstudio.com/docs/agent-customization/custom-instructions"
+      }
+    ]
+  },
+  {
+    "id": "tech-021",
+    "subject": "Data Science",
+    "title": "Completeness versus accuracy",
+    "paragraphs": [
+      "Completeness asks whether expected records or fields are present. Accuracy asks whether present values describe reality or the intended concept. A dataset can be complete but wrong, or accurate in the records available but incomplete relative to the population.",
+      "For example, all 100 registered patients may have a blood-pressure field, yet an incorrect unit could make every value inaccurate. Alternatively, a report may contain accurate values for January and omit February. State both expected coverage and expected value rules. Decide whether missing records should trigger a stop, a warning or an analysis adjustment. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-021-q1",
+        "prompt": "What can be complete but inaccurate? ",
+        "choices": [
+          "All fields may exist but contain wrong values",
+          "Only a dataset with no records",
+          "A random file name"
+        ],
+        "correct": 0,
+        "explanation": "Presence of fields does not ensure correctness."
+      },
+      {
+        "id": "tech-021-q2",
+        "prompt": "What does completeness usually concern? ",
+        "choices": [
+          "Whether expected records or fields are present",
+          "Whether a value is always true",
+          "The color of a chart"
+        ],
+        "correct": 0,
+        "explanation": "Completeness is coverage relative to expectations."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      },
+      {
+        "label": "The Turing Way: Research Data Management",
+        "url": "https://book.the-turing-way.org/reproducible-research/rdm/"
+      }
+    ]
+  },
+  {
+    "id": "tech-022",
+    "subject": "Data Science",
+    "title": "Why missing values aren't necessarily errors",
+    "paragraphs": [
+      "A missing value may mean not applicable, not collected, unknown or not yet recorded. Treating every blank as a mistake can hide legitimate distinctions. For example, a secondary-phone field may be blank for someone with only one phone, while a required ID being blank is a more serious issue.",
+      "Document the meaning of missingness and compare it with expected patterns. Check whether blanks are represented inconsistently, such as “NA,” zero or text strings. Decide in advance how missing values affect calculations and reports. A missing result may require exclusion, imputation or no conclusion. The appropriate action depends on why it is missing."
+    ],
+    "questions": [
+      {
+        "id": "tech-022-q1",
+        "prompt": "Which can legitimately explain a missing field? ",
+        "choices": [
+          "It may be not applicable",
+          "Missing always indicates a system bug",
+          "Blank is always zero"
+        ],
+        "correct": 0,
+        "explanation": "Missingness can have legitimate meanings."
+      },
+      {
+        "id": "tech-022-q2",
+        "prompt": "What should you do when a field is often blank? ",
+        "choices": [
+          "Investigate meaning and compare with expectations",
+          "Always replace it with zero",
+          "Ignore the missingness"
+        ],
+        "correct": 0,
+        "explanation": "The reason and handling should be documented and tested."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      },
+      {
+        "label": "The Turing Way: Research Data Management",
+        "url": "https://book.the-turing-way.org/reproducible-research/rdm/"
+      }
+    ]
+  },
+  {
+    "id": "tech-023",
+    "subject": "QA/QC",
+    "title": "Checking for duplicate identifiers",
+    "paragraphs": [
+      "A unique identifier, or ID, is intended to distinguish records. Duplicate IDs can indicate repeated imports, incorrect joins or records that should be unique. A duplicate is not always a mistake: two events from the same person can share a person ID, but should not share an event ID if the event key is designed to be unique.",
+      "First define the identifier’s grain, meaning the unit each row represents. Count IDs and group repeated values, then inspect source records and join rules. Check whether the duplicates are exact copies or legitimately repeated parent IDs. Document and test the uniqueness rule. A summary count should not hide whether the same bad ID affects many records."
+    ],
+    "questions": [
+      {
+        "id": "tech-023-q1",
+        "prompt": "What should you define before checking uniqueness? ",
+        "choices": [
+          "The intended grain and unique-key rule",
+          "Only the file name",
+          "The chart colors"
+        ],
+        "correct": 0,
+        "explanation": "A key is unique for a defined unit or record grain."
+      },
+      {
+        "id": "tech-023-q2",
+        "prompt": "Can repeated parent IDs be legitimate? ",
+        "choices": [
+          "Yes, if child records legitimately share a parent",
+          "Never",
+          "Only in text files"
+        ],
+        "correct": 0,
+        "explanation": "For example, several orders can belong to one customer."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      }
+    ]
+  },
+  {
+    "id": "tech-024",
+    "subject": "QA/QC",
+    "title": "Validating row counts",
+    "paragraphs": [
+      "Row counts can reveal lost or duplicated records, but a count alone rarely explains the cause. Before a load or transform, record source and target counts. Partition counts can identify where rows changed. Compare totals only when the operation should preserve or intentionally change rows.",
+      "A join may increase rows, a filter should reduce them, and deduplication should reduce or retain a known number. Define expected counts or ranges and reconcile exceptions. For example, one source file with 1,000 rows should not silently become 800 rows after a one-to-one lookup unless a filter or data rule explains it. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-024-q1",
+        "prompt": "Why can row counts be insufficient alone? ",
+        "choices": [
+          "They may not explain how or why records changed",
+          "They are always inaccurate",
+          "They replace field validation"
+        ],
+        "correct": 0,
+        "explanation": "Counts need reconciliation and rule-based context."
+      },
+      {
+        "id": "tech-024-q2",
+        "prompt": "When should source and target counts be reconciled? ",
+        "choices": [
+          "For relevant transforms or loads",
+          "Never",
+          "Only after publication"
+        ],
+        "correct": 0,
+        "explanation": "Reconciliation helps detect unexpected losses or duplication."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      },
+      {
+        "label": "The Turing Way: Research Data Management",
+        "url": "https://book.the-turing-way.org/reproducible-research/rdm/"
+      }
+    ]
+  },
+  {
+    "id": "tech-025",
+    "subject": "QA/QC",
+    "title": "Checking data types, units and ranges",
+    "paragraphs": [
+      "A data type describes how values are stored and operated on, such as text, integer or date. Units identify measurement meaning, such as meters or feet. Ranges describe plausible bounds for a field. Mismatches can produce plausible but incorrect analysis.",
+      "For example, text that looks like '2026' may not sort or calculate like a year stored as a number. A 100-centimeter height and a 100-inch height are not equivalent. Review type, unit and bounds as separate checks. Validate against known rules and investigate outliers rather than assuming every unusual value is impossible. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-025-q1",
+        "prompt": "What is a unit check? ",
+        "choices": [
+          "Confirming the measurement scale or label",
+          "Changing font size",
+          "Counting rows"
+        ],
+        "correct": 0,
+        "explanation": "Units define what a numeric value represents."
+      },
+      {
+        "id": "tech-025-q2",
+        "prompt": "Why might text '2026' differ from numeric 2026? ",
+        "choices": [
+          "They may support different operations and sorting",
+          "They are identical in every system",
+          "Dates never use numbers"
+        ],
+        "correct": 0,
+        "explanation": "Text and numeric types can behave differently."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      }
+    ]
+  },
+  {
+    "id": "tech-026",
+    "subject": "QA/QC",
+    "title": "When should processing stop?",
+    "paragraphs": [
+      "A stop rule defines when processing is unsafe or invalid enough to prevent an output from advancing. It is more reliable than reviewing only after a complete run. Stop rules can include missing required files, failed source checks, unexpected duplicate keys or control totals outside tolerance.",
+      "Thresholds should reflect risk and documented expectations. A one-row warning might be acceptable; an unknown unit in medication or financial data may require immediate escalation. Separate blocking failures from warnings, name the responsible reviewer, and log evidence. A pipeline should not silently proceed after an unresolved critical validation. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-026-q1",
+        "prompt": "What is a processing stop rule? ",
+        "choices": [
+          "A condition that prevents unsafe output from advancing",
+          "A rule that stops every warning",
+          "A faster sort"
+        ],
+        "correct": 0,
+        "explanation": "Stop rules protect downstream work from unresolved critical failures."
+      },
+      {
+        "id": "tech-026-q2",
+        "prompt": "How should thresholds be chosen? ",
+        "choices": [
+          "Based on documented risk and expectations",
+          "Always at zero",
+          "Only by random selection"
+        ],
+        "correct": 0,
+        "explanation": "Thresholds should fit the impact and the process."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      }
+    ]
+  },
+  {
+    "id": "tech-027",
+    "subject": "QA/QC",
+    "title": "Quality assurance versus quality control",
+    "paragraphs": [
+      "Quality assurance, or QA, is work that designs a process to prevent defects. Quality control, or QC, examines outputs or samples to detect defects. QA can mean defining a review checklist and validation rules before a pipeline runs. QC can mean checking final totals or inspecting exceptions.",
+      "They are complementary. Good QA can reduce errors, but it cannot prove every output is correct. Good QC can find failures, but does not necessarily improve the process that caused them. In data work, both require clear standards, evidence and escalation paths. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-027-q1",
+        "prompt": "What is quality assurance? ",
+        "choices": [
+          "Work designed to prevent defects",
+          "Only final output inspection",
+          "Renaming files"
+        ],
+        "correct": 0,
+        "explanation": "QA focuses on processes and controls that prevent defects."
+      },
+      {
+        "id": "tech-027-q2",
+        "prompt": "What is quality control? ",
+        "choices": [
+          "Checking outputs or samples for defects",
+          "Writing a process and never checking it",
+          "Using no standards"
+        ],
+        "correct": 0,
+        "explanation": "QC detects whether outputs meet requirements."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      }
+    ]
+  },
+  {
+    "id": "tech-028",
+    "subject": "Data Science",
+    "title": "What makes an analysis reproducible?",
+    "paragraphs": [
+      "Reproducible analysis means another person, given the same inputs and process, can obtain the same result. Reproducibility requires more than sharing a final chart. It also needs data references, code, environment details, parameter settings and enough documentation to understand decisions.",
+      "Use stable source locations or documented snapshots, record software versions and automate checks. Seed random processes only when appropriate and record that choice. Human judgment and assumptions should be written down. Reproducibility does not guarantee a conclusion is correct or generalizable, but it makes results inspectable and errors easier to find. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-028-q1",
+        "prompt": "What is required for reproducibility? ",
+        "choices": [
+          "Inputs and process must be sufficiently documented",
+          "Only the final chart",
+          "A polished presentation"
+        ],
+        "correct": 0,
+        "explanation": "Others need inputs and process details."
+      },
+      {
+        "id": "tech-028-q2",
+        "prompt": "Does reproducibility guarantee the conclusion is correct? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only if the code is long"
+        ],
+        "correct": 0,
+        "explanation": "Reproducibility supports verification, not truth or generalizability."
+      }
+    ],
+    "references": [
+      {
+        "label": "The Turing Way: Reproducible Research",
+        "url": "https://book.the-turing-way.org/reproducible-research/reproducible-research/"
+      },
+      {
+        "label": "The Turing Way: Research Data Management",
+        "url": "https://book.the-turing-way.org/reproducible-research/rdm/"
+      }
+    ]
+  },
+  {
+    "id": "tech-029",
+    "subject": "Coding",
+    "title": "What is a configuration file?",
+    "paragraphs": [
+      "A configuration file stores settings outside the main program logic. Examples include paths, environment names, feature switches and service endpoints. A well-named configuration file makes intentional choices visible and can reduce the need to edit application code for an environment change.",
+      "Configuration is not automatically safer or secret. Credentials should not be written into ordinary configuration files unless a secure approved system manages them. Settings need validation and documentation. In a small app, a configuration file may be JSON or another supported format; in larger systems, managed environment settings may be appropriate. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-029-q1",
+        "prompt": "What can a configuration file store? ",
+        "choices": [
+          "Settings such as paths or environment names",
+          "Every secret without controls",
+          "No useful values"
+        ],
+        "correct": 0,
+        "explanation": "Configuration holds settings used by a program."
+      },
+      {
+        "id": "tech-029-q2",
+        "prompt": "Should passwords be placed in ordinary shared configuration? ",
+        "choices": [
+          "Not normally",
+          "Always",
+          "Only if the file is short"
+        ],
+        "correct": 0,
+        "explanation": "Credentials require secure, approved handling."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-030",
+    "subject": "Coding",
+    "title": "Hardcoding versus configurable values",
+    "paragraphs": [
+      "A hardcoded value is embedded directly in code. It may be appropriate for a fixed standard or a very small stable constant. A configurable value is supplied through settings, an environment or a file. Configuration is useful when the same logic runs in multiple contexts.",
+      "Hardcoding can make change easy initially and fragile later. If a URL, tax rule or reporting period changes, a developer must find and edit code, with a risk of missing copies. Configuration can centralize change, but it adds validation and a dependency on how settings are loaded. The choice depends on stability, scope and risk."
+    ],
+    "questions": [
+      {
+        "id": "tech-030-q1",
+        "prompt": "What is a downside of hardcoding values likely to change? ",
+        "choices": [
+          "Updates require code edits in potentially many places",
+          "The code always becomes faster",
+          "The value cannot be tested"
+        ],
+        "correct": 0,
+        "explanation": "Embedded values are harder to maintain consistently."
+      },
+      {
+        "id": "tech-030-q2",
+        "prompt": "What is a benefit of configuration? ",
+        "choices": [
+          "Settings can change without editing core logic",
+          "It eliminates all validation",
+          "It makes every value secret"
+        ],
+        "correct": 0,
+        "explanation": "Configuration separates settings from program logic."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-031",
+    "subject": "Coding",
+    "title": "What is an API?",
+    "paragraphs": [
+      "An API, or application programming interface, defines how one software system requests a capability or data from another. It can specify names, parameters, formats and possible responses. A weather application might call a weather API and receive structured values such as temperature and forecast.",
+      "An API is a contract, not merely a URL. Its documentation explains required inputs and likely errors. Consumers should validate responses and handle outages or changed formats. Authentication and permissions may also matter. Calling an API that appears to work in one example does not prove every edge case or service condition. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-031-q1",
+        "prompt": "What does an API provide? ",
+        "choices": [
+          "A defined way for systems to communicate",
+          "A guarantee of correct data",
+          "A type of spreadsheet"
+        ],
+        "correct": 0,
+        "explanation": "APIs define requests and responses between systems."
+      },
+      {
+        "id": "tech-031-q2",
+        "prompt": "Why should API responses be validated? ",
+        "choices": [
+          "Services can fail or return unexpected formats",
+          "APIs never change",
+          "Validation replaces documentation"
+        ],
+        "correct": 0,
+        "explanation": "Robust consumers check expected structures and error cases."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      }
+    ]
+  },
+  {
+    "id": "tech-032",
+    "subject": "Development",
+    "title": "Why use Git branches?",
+    "paragraphs": [
+      "A Git branch is a named line of development in a version-control repository. Branches let people isolate work so a change for one task does not immediately alter the main line. A branch can contain commits, be shared and later be integrated through an approved merge or pull request.",
+      "Branches help with review and reduce accidental disruption, but they do not replace communication or testing. A branch that remains open for a long time can be harder to integrate. Keep branches focused, update them according to project rules, and resolve conflicts carefully. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-032-q1",
+        "prompt": "What is a Git branch? ",
+        "choices": [
+          "A named line of development",
+          "A saved copy of every file on a user's computer",
+          "A database join"
+        ],
+        "correct": 0,
+        "explanation": "Branches provide isolated lines of commits."
+      },
+      {
+        "id": "tech-032-q2",
+        "prompt": "Do branches remove the need for review and testing? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only for small changes"
+        ],
+        "correct": 0,
+        "explanation": "Branches support workflows but controls remain necessary."
+      }
+    ],
+    "references": [
+      {
+        "label": "Git documentation",
+        "url": "https://git-scm.com/book/en/v2"
+      }
+    ]
+  },
+  {
+    "id": "tech-033",
+    "subject": "Development",
+    "title": "What is a pull request?",
+    "paragraphs": [
+      "A pull request is a workflow for proposing that changes in one branch be reviewed and integrated into another. The request shows or links to the diff, the proposed commits and project discussion. Reviewers can ask questions, identify defects and verify that checks run.",
+      "A pull request does not automatically make changes correct or approved. Names and policies vary by platform. Before opening one, explain the purpose, connect relevant context, and provide tests or evidence. Keep the change focused so reviewers can understand and test it. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-033-q1",
+        "prompt": "What is the purpose of a pull request? ",
+        "choices": [
+          "To propose and review a change before integration",
+          "To permanently delete a branch",
+          "To run every application"
+        ],
+        "correct": 0,
+        "explanation": "Pull requests support review and integration."
+      },
+      {
+        "id": "tech-033-q2",
+        "prompt": "Does opening a pull request prove the change is correct? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only if the title is clear"
+        ],
+        "correct": 0,
+        "explanation": "Review and validation are still needed."
+      }
+    ],
+    "references": [
+      {
+        "label": "Git documentation",
+        "url": "https://git-scm.com/book/en/v2"
+      }
+    ]
+  },
+  {
+    "id": "tech-034",
+    "subject": "Development",
+    "title": "What is an automated pipeline?",
+    "paragraphs": [
+      "An automated pipeline executes a sequence of checks or deployment steps when code or data changes. A pipeline might install dependencies, run tests, validate content and build an artifact. It turns repeated work into a defined process that can run consistently.",
+      "A passing pipeline is evidence for the checks it contains, not proof of every desirable property. A missing test can leave risk. Failures should identify the step and produce actionable logs. Permissions and secrets need careful handling. Start small, make results visible and keep pipeline steps aligned with real requirements. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-034-q1",
+        "prompt": "What can an automated pipeline do? ",
+        "choices": [
+          "Run repeatable build, test or validation steps",
+          "Guarantee every requirement",
+          "Replace human review entirely"
+        ],
+        "correct": 0,
+        "explanation": "Pipelines automate defined tasks."
+      },
+      {
+        "id": "tech-034-q2",
+        "prompt": "Does a green pipeline prove the software is flawless? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only in production"
+        ],
+        "correct": 0,
+        "explanation": "It proves the included checks passed."
+      }
+    ],
+    "references": [
+      {
+        "label": "Microsoft Learn: Responsible AI with GitHub Copilot",
+        "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai-with-github-copilot/"
+      },
+      {
+        "label": "Git documentation",
+        "url": "https://git-scm.com/book/en/v2"
+      }
+    ]
+  },
+  {
+    "id": "tech-035",
+    "subject": "Databases",
+    "title": "Why use a database instead of a spreadsheet?",
+    "paragraphs": [
+      "A spreadsheet is useful for small, interactive sets of data. A database is designed for structured storage, concurrent access and controlled queries across larger or related datasets. It can enforce types and relationships and support permissions and transactions.",
+      "The better choice depends on scale and workflow. A small team may manage simple work in a spreadsheet, while many users, repeated loads or complex joins can benefit from a database. Databases add administration and schema decisions. Neither tool guarantees quality: rules and process still matter. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-035-q1",
+        "prompt": "Which is a reason to use a database? ",
+        "choices": [
+          "Structured storage and controlled querying for larger related data",
+          "Because spreadsheets cannot hold text",
+          "Because databases need no rules"
+        ],
+        "correct": 0,
+        "explanation": "Databases support structured, shared, queried data."
+      },
+      {
+        "id": "tech-035-q2",
+        "prompt": "Does a database automatically make data correct? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only if it has many tables"
+        ],
+        "correct": 0,
+        "explanation": "Data rules and governance remain necessary."
+      }
+    ],
+    "references": [
+      {
+        "label": "SQLBolt",
+        "url": "https://sqlbolt.com/"
+      }
+    ]
+  },
+  {
+    "id": "tech-036",
+    "subject": "Databases",
+    "title": "What is a primary key?",
+    "paragraphs": [
+      "A primary key is a column or set of columns that uniquely identifies each row in a table according to the database’s key rule. It should be stable and non-null. A natural value such as an email address may change or be reused, so many designs use a surrogate key.",
+      "A primary key is not just a formatting convention. It supports reliable joins and prevents duplicate key rows when the database constraint is enforced. Composite keys use several columns. The grain of the table—what one row represents—should guide key design. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-036-q1",
+        "prompt": "What is a primary key? ",
+        "choices": [
+          "One or more columns that uniquely identify table rows",
+          "Any text column",
+          "The first column regardless of meaning"
+        ],
+        "correct": 0,
+        "explanation": "A primary key identifies rows under the table’s key rule."
+      },
+      {
+        "id": "tech-036-q2",
+        "prompt": "Why may a natural value be a poor key? ",
+        "choices": [
+          "It can change or be reused",
+          "Natural values cannot be text",
+          "Keys cannot use natural values"
+        ],
+        "correct": 0,
+        "explanation": "Stability and uniqueness matter."
+      }
+    ],
+    "references": [
+      {
+        "label": "SQLBolt",
+        "url": "https://sqlbolt.com/"
+      }
+    ]
+  },
+  {
+    "id": "tech-037",
+    "subject": "Databases",
+    "title": "What happens when we join tables?",
+    "paragraphs": [
+      "A join combines rows from tables based on a related condition, commonly matching a key. An inner join returns matching combinations under the join’s rules, while a left join keeps rows from the designated left table and adds matches or nulls when no match exists.",
+      "Joins can change row counts and create duplication. If a key is non-unique or a table contains several matches, one row may join to several. Inspect the expected grain and test with known inputs. Always distinguish a join that preserves one row per customer from a join that may create one row per customer and order."
+    ],
+    "questions": [
+      {
+        "id": "tech-037-q1",
+        "prompt": "What can a join change? ",
+        "choices": [
+          "Row count and available columns",
+          "Only font style",
+          "Nothing"
+        ],
+        "correct": 0,
+        "explanation": "Joins combine related rows and can multiply or filter records."
+      },
+      {
+        "id": "tech-037-q2",
+        "prompt": "What should you check before joining? ",
+        "choices": [
+          "Key uniqueness and table grain",
+          "Only table names",
+          "Whether both tables use the same color"
+        ],
+        "correct": 0,
+        "explanation": "Grain and key matching determine join behavior."
+      }
+    ],
+    "references": [
+      {
+        "label": "SQLBolt",
+        "url": "https://sqlbolt.com/"
+      }
+    ]
+  },
+  {
+    "id": "tech-038",
+    "subject": "Databases",
+    "title": "Tables versus views",
+    "paragraphs": [
+      "A table stores relation data, while a view is a saved query that presents data from one or more underlying objects. Views can simplify access and standardize calculations, but they do not necessarily store a separate copy of all the results.",
+      "A view may read current base data, depending on whether it is materialized or virtual. Permissions and refresh behavior vary by platform. A view can hide complexity and provide a stable interface, but users still need to understand the underlying logic and which data may change. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-038-q1",
+        "prompt": "What is a view? ",
+        "choices": [
+          "A saved query or presentation over underlying data",
+          "Always an independent copy of every row",
+          "A chart only"
+        ],
+        "correct": 0,
+        "explanation": "A view is a query-based database object."
+      },
+      {
+        "id": "tech-038-q2",
+        "prompt": "Does a view always store a separate copy? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only in spreadsheets"
+        ],
+        "correct": 0,
+        "explanation": "Virtual views commonly query underlying objects rather than storing separate copies."
+      }
+    ],
+    "references": [
+      {
+        "label": "SQLBolt",
+        "url": "https://sqlbolt.com/"
+      },
+      {
+        "label": "Snowflake key concepts",
+        "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+      }
+    ]
+  },
+  {
+    "id": "tech-039",
+    "subject": "Databases",
+    "title": "Understanding Snowflake warehouses",
+    "paragraphs": [
+      "In Snowflake, a virtual warehouse is a cluster of compute resources used to execute queries and data operations. It is separate from storage, although both participate in a workload. Warehouse size, scaling and runtime affect performance and cost.",
+      "Choose and govern warehouses based on workload rather than assuming bigger is always better. Suspend idle warehouses where appropriate, monitor usage and follow roles and budget controls. A warehouse does not make every query efficient; query design, partitioning and data volume still matter. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-039-q1",
+        "prompt": "What is a Snowflake virtual warehouse? ",
+        "choices": [
+          "Compute resources that execute work",
+          "Permanent storage for every table",
+          "A web browser"
+        ],
+        "correct": 0,
+        "explanation": "A warehouse provides compute in Snowflake."
+      },
+      {
+        "id": "tech-039-q2",
+        "prompt": "Does a larger warehouse automatically fix every query? ",
+        "choices": [
+          "No",
+          "Yes",
+          "Only for text queries"
+        ],
+        "correct": 0,
+        "explanation": "Query design and data characteristics still affect performance."
+      }
+    ],
+    "references": [
+      {
+        "label": "Snowflake key concepts",
+        "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+      }
+    ]
+  },
+  {
+    "id": "tech-040",
+    "subject": "Databases",
+    "title": "Why separate development and production?",
+    "paragraphs": [
+      "Development and production environments serve different purposes. Development allows controlled experimentation, while production contains approved operational processes and data. Separating them limits accidental changes, provides controlled promotion and helps teams test releases before users depend on them.",
+      "Separation should include appropriate permissions and change controls, not just different names. A test environment may need representative but safely protected data. Production credentials and sensitive records should not flow into development casually. An otherwise identical process can still behave differently, so release checks and monitoring remain necessary. Use a small worked example and a known-good check to make the concept concrete before applying it to a larger, consequential process."
+    ],
+    "questions": [
+      {
+        "id": "tech-040-q1",
+        "prompt": "What is a benefit of separate environments? ",
+        "choices": [
+          "Limiting accidental impact on production",
+          "Eliminating all failures",
+          "Avoiding testing"
+        ],
+        "correct": 0,
+        "explanation": "Separation supports controlled change and testing."
+      },
+      {
+        "id": "tech-040-q2",
+        "prompt": "Should sensitive production data be copied freely into development? ",
+        "choices": [
+          "No; it needs appropriate protection and purpose",
+          "Yes, always",
+          "Only if the file name is short"
+        ],
+        "correct": 0,
+        "explanation": "Sensitive data should be governed and minimized."
+      }
+    ],
+    "references": [
+      {
+        "label": "Government Data Quality Framework",
+        "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework"
+      },
+      {
+        "label": "Snowflake key concepts",
+        "url": "https://docs.snowflake.com/en/user-guide/intro-key-concepts"
+      }
+    ]
+  }
+]
