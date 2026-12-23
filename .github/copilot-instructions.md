@@ -34,3 +34,31 @@
 - Prefer natural, unambiguous English meanings and Spanish examples. Translations should preserve the example's meaning without unnatural literal phrasing.
 - Preserve Spanish accents and punctuation. Avoid duplicate or near-duplicate Spanish terms and entries whose English answers could reasonably include multiple meanings.
 - Validate exact library counts for planned expansions, sequential permanent IDs for appended entries, unique IDs, unique normalized Spanish terms, required fields and valid levels.
+## Development Principles and Approval Boundaries
+
+- Prefer the simplest solution that meets the objective.
+- Investigate existing solutions before building new ones.
+- Prefer authorized external resources, URLs, APIs,
+  and embeds over unnecessary duplication of content.
+- Use conventional programming for deterministic tasks.
+- Preserve existing working functionality.
+
+### Require approval before
+
+- Downloading or generating assets in bulk.
+- Generating large amounts of content.
+- Introducing dependencies or infrastructure.
+- Changing unrelated functionality.
+- Expanding the agreed scope.
+
+For unfamiliar approaches, demonstrate one to three
+examples before scaling up.
+
+### Change Control
+
+- Make one focused, testable change at a time.
+- Identify expected changes before implementation.
+- Review Git diffs and run relevant tests.
+- Stop and report unexpected regressions.
+- Do not weaken tests to obtain passing results.
+- Do not commit or push without approval.
