@@ -1,0 +1,128 @@
+[
+  {
+    "number": "002",
+    "text": "Follow the belt across the gap between the pulleys. The two strands cross, so turning one pulley clockwise turns the other counterclockwise."
+  },
+  {
+    "number": "234",
+    "text": "Two small stops on the rocking spindle take turns catching and releasing the teeth of the crown wheel. Each swing lets the wheel advance one step."
+  },
+  {
+    "number": "507",
+    "text": "A rotating arm carries two joined gears around the central shaft. Their gear ratios nearly cancel each other’s motion, so the output wheel turns only once for every 25,000 turns of the arm."
+  },
+  {
+    "terms": [
+      "epicyclic"
+    ],
+    "text": "A planet gear spins on its own shaft while its shaft travels around a central gear. Both motions contribute to the output speed."
+  },
+  {
+    "terms": [
+      "escapement"
+    ],
+    "text": "An escapement releases a moving wheel in small steps. The time between releases sets the pace of the mechanism."
+  },
+  {
+    "terms": [
+      "ratchet",
+      "pawl"
+    ],
+    "text": "A pawl catches against a tooth to hold or advance a wheel or bar. On the return stroke it can slip over the teeth."
+  },
+  {
+    "terms": [
+      "governor"
+    ],
+    "text": "A governor responds to changes in speed. Its movement adjusts the drive to bring the speed back toward the desired value."
+  },
+  {
+    "terms": [
+      "belt"
+    ],
+    "text": "Friction between a moving belt and a pulley transfers motion. The belt can carry power between shafts that are too far apart for their wheels to touch."
+  },
+  {
+    "terms": [
+      "pulley",
+      "pulleys",
+      "tackle",
+      "barton"
+    ],
+    "text": "A pulley changes the direction of a pull. When several strands support a moving load, each strand carries part of its weight."
+  },
+  {
+    "terms": [
+      "crank"
+    ],
+    "text": "A crank pin moves in a circle around a shaft. A link attached to the pin can turn that circular path into a repeated push and pull."
+  },
+  {
+    "terms": [
+      "cam ",
+      "cam-",
+      "grooved cam"
+    ],
+    "text": "The shape of a cam controls the motion of a part that follows its surface. A steeper change in the profile moves the follower farther over the same turn."
+  },
+  {
+    "terms": [
+      "screw"
+    ],
+    "text": "A screw thread follows a spiral around a shaft. Relative rotation between the screw and its mating part produces travel along the shaft."
+  },
+  {
+    "terms": [
+      "friction"
+    ],
+    "text": "Friction resists sliding where two surfaces meet. That resistance can transmit a turning force or slow a moving part."
+  },
+  {
+    "terms": [
+      "gears",
+      "gearing",
+      "pinion",
+      "spur gear",
+      "bevel gear",
+      "gear train",
+      "geared",
+      "gear and rack"
+    ],
+    "text": "Meshing teeth pass motion from one part to the next. A smaller gear turns farther than a larger gear for the same number of teeth passing the contact point."
+  },
+  {
+    "terms": [
+      " pump"
+    ],
+    "text": "A pump adds energy to a fluid so it can move to a higher level or against pressure. Trace the path from the inlet to the outlet."
+  },
+  {
+    "terms": [
+      "lever"
+    ],
+    "text": "A lever pivots around a support. A force applied farther from the pivot produces a greater turning effect."
+  },
+  {
+    "terms": [
+      "valve",
+      "cock"
+    ],
+    "text": "Changing the position of a valve opens, narrows or closes a passage. This controls where fluid can flow."
+  },
+  {
+    "terms": [
+      "pendulum"
+    ],
+    "text": "Gravity pulls the pendulum toward its lowest point. Momentum carries it past that point and up the other side."
+  },
+  {
+    "terms": [
+      "water wheel",
+      "windmill"
+    ],
+    "text": "Moving water or air pushes on surfaces set around a shaft. The resulting turning force drives the shaft."
+  },
+  {
+    "text": "The input is the force or motion applied to a mechanism. The output is the result. Compare where the effort enters with where the device does its work."
+  }
+]

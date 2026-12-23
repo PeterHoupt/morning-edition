@@ -1,11 +1,11 @@
 // Cache the complete local app shell; prefer fresh published files when online.
 // Bump CACHE_VERSION when changing the shell or adding required assets.
-const CACHE_VERSION = 'morning-edition-v11';
+const CACHE_VERSION = 'morning-edition-v12';
 const LOCAL_FILES = [
   './', './index.html', './manifest.json',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/maskable-512.png',
   './content/words.json', './content/spanish.json', './content/wisdom.json',
-  './content/mechanics.json', './content/tech_talk_lessons.json', './content/tech_talk_topics.json'
+  './content/mechanics.json', './content/movement_notes.json', './content/tech_talk_lessons.json', './content/tech_talk_topics.json'
 ];
 const LOCAL_URLS = new Set(LOCAL_FILES.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener('install',event=>{

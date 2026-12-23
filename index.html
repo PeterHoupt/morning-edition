@@ -46,7 +46,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 .choice:disabled{opacity:.76;cursor:default}.choice.correct{border:2px solid var(--ok);background:var(--tint);opacity:1;color:var(--ok)}.choice.incorrect{border:2px solid var(--wrong);opacity:1;color:var(--wrong)}
 .feedback{background:var(--tint);border-radius:8px;padding:16px;margin-top:18px}.feedback strong{font-size:17px}.feedback p{margin-top:7px}.translation{font-style:italic;color:var(--muted)}.quiz-bottom{display:flex;justify-content:end;margin-top:18px}.quiz-result{margin-top:12px}.score{font:500 56px/1.1 Georgia,serif;color:var(--accent);margin:10px 0}
 .review{border-top:1px solid var(--line);padding-top:12px;margin-top:22px}.review-row{display:grid;grid-template-columns:1fr 1fr 22px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.review-row .result-mark{text-align:right;font-weight:750}.result-mark.ok{color:var(--ok)}.result-mark.bad{color:var(--wrong)}.review-row small{display:block;color:var(--muted)}
-.online-entry{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;min-height:120px;background:var(--paper);border:0;border-radius:6px;margin:15px auto 12px;padding:24px;text-align:center}
+.mechanics .simulation{display:inline-block;background:var(--accent);color:var(--paper);border-radius:7px;padding:12px 16px;font-size:15px;font-weight:650;text-align:center;text-decoration:none}
 .illustration{display:flex;justify-content:center;align-items:center;background:#fff;border:1px solid #dddccf;border-radius:6px;margin:15px auto 14px;min-height:215px;overflow:hidden;max-width:735px}.illustration img{display:block;width:100%;height:330px;object-fit:contain;padding:9px}#image-fallback{color:#444;text-align:center;padding:26px}
 .ops{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px;font-weight:650}
 .wisdom-quote{font:italic clamp(25px,4vw,37px)/1.5 Georgia,serif;margin:8px 0 20px;max-width:790px}.wisdom-source{color:var(--muted);font-size:14px;margin-bottom:28px}.wisdom-block{border-top:1px solid var(--line);padding-top:18px;margin-top:17px;max-width:750px}.wisdom-block h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:7px}.wisdom-block p{font:19px/1.65 Georgia,serif}.wisdom-practice{background:var(--tint);border-radius:8px;padding:17px 19px}
@@ -101,10 +101,10 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 <article class="mechanics" id="page-2" hidden>
 <div class="eyebrow"><span>507 Mechanical movements</span><span id="movement-count"></span></div>
 <h2 id="movement-title" tabindex="-1"></h2>
-<div class="online-entry" id="online-entry"><p>Animated illustrations are hosted by 507 Movements and are not reproduced in this app.</p><a id="animation-direct" target="_blank" rel="noopener noreferrer">Open the animation on 507 Movements ↗</a></div>
-<div class="illustration" id="static-entry" hidden><img id="movement-image" alt=""><div id="image-fallback" hidden>Illustration unavailable offline.<br>Open the original page when connected.</div></div>
-<div class="ops"><button id="toggle-view">Static illustration</button><a id="movement-page" target="_blank" rel="noopener noreferrer">Open original page ↗</a><a id="movement-sim" target="_blank" rel="noopener noreferrer">Explore the simulation ↗</a></div>
-<p class="source">Henry T. Brown · <cite>Five Hundred and Seven Mechanical Movements</cite> · original illustrations via <a href="https://507movements.com/" target="_blank" rel="noopener noreferrer">507movements.com</a></p>
+<div class="illustration"><img id="movement-image" alt=""><div id="image-fallback" hidden>Illustration unavailable.</div></div>
+<p id="movement-note"></p>
+<div class="ops"><a class="simulation" id="movement-sim" target="_blank" rel="noopener noreferrer">Explore the interactive simulation</a></div>
+<p class="source">Henry T. Brown · <cite>Five Hundred and Seven Mechanical Movements</cite> · Illustration via 507simulations.com</p>
 </article>
 <article class="wisdom" id="page-3" hidden>
 <div class="eyebrow"><span>Daily wisdom</span><span id="wisdom-tradition"></span></div>
@@ -143,7 +143,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 "use strict";
 // Shared JSON keeps the app independent of the size of its content library.
 async function boot(){
-const names=['words','spanish','wisdom','mechanics','tech_talk_lessons'];
+const names=['words','spanish','wisdom','mechanics','movement_notes','tech_talk_lessons'];
 const loaded=await Promise.all(names.map(async name=>{
  const response=await fetch('./content/'+name+'.json',{cache:'no-cache'});
  if(!response.ok)throw new Error('Could not load '+name);
@@ -169,7 +169,7 @@ if(!startKey||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(startKey)||!Number.isFinite(s
 let startDay=serial(startKey),selected=serial(todayKey()),page=0;
 function saveStart(){try{localStorage.setItem(STORAGE.start,startKey);return true}catch(e){put('status','Start date cannot be saved in this browser.');return false}}
 saveStart();
-let activeSpanish='',staticView=navigator.onLine===false,mechanicalUrl='';
+let activeSpanish='';
 let quiz;
 const pageNames=['Word of the Day','Spanish quiz','Mechanical movements','Daily wisdom','Tech Talk'];
 const editionKey=()=>new Date(selected*DAY).toISOString().slice(0,10);
@@ -238,10 +238,26 @@ function resumeSpanish(){
 resumeSpanish();
 function updateMechanical(){
  if(page!==2)return;
- el('online-entry').hidden=staticView;el('static-entry').hidden=!staticView;
- put('toggle-view',staticView?'Animated page':'Static illustration');
- el('animation-direct').href=mechanicalUrl;
- if(staticView){const img=el('movement-image');const url=mechanicalUrl.replace('/mm_','/img/mm_').replace('.html','.png');if(img.getAttribute('src')!==url){img.hidden=false;el('image-fallback').hidden=true;img.src=url}}
+ const index=Math.max(0,selected-startDay)%507;
+ const number=String(index+1).padStart(3,'0');
+ const title=CONTENT.mechanics[index];
+ const notes=CONTENT.movement_notes;
+ const name=title.toLowerCase();
+ const note=notes.find(item=>item.number===number)
+  ||notes.find(item=>item.terms?.some(term=>name.includes(term)))
+  ||notes.find(item=>!item.number&&!item.terms);
+ put('movement-count',(index+1)+' / 507');
+ put('movement-title',title);
+ put('movement-note',note.text);
+ el('movement-sim').href='https://507simulations.com/movement/'+number+'/';
+ const img=el('movement-image');
+ const url='https://507simulations.com/media/fig-hd-'+number+'.png';
+ if(img.getAttribute('src')!==url||img.hidden){
+  img.alt='Henry T. Brown’s illustration of '+title;
+  img.hidden=false;
+  el('image-fallback').hidden=true;
+  img.src=url;
+ }
 }
 function score(){return quiz.answers.reduce((total,a,i)=>total+(a===quiz.questions[i].correct?1:0),0)}
 function renderQuiz(){
@@ -423,18 +439,15 @@ el('page-next').onclick=()=>{
  else if(completedEditions.has(editionKey()))nextEdition(true);
 };
 function renderDate(focus=false){
- const index=Math.max(0,selected-startDay),m=index%507,w=index%CONTENT.wisdom.length,e=index%CONTENT.words.length;
- const num=String(m+1).padStart(3,'0'),d=new Date(selected*DAY);
+ const index=Math.max(0,selected-startDay),w=index%CONTENT.wisdom.length,e=index%CONTENT.words.length;
+ const d=new Date(selected*DAY);
  put('date',new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(d));
  el('prev').disabled=selected<=startDay;el('today').disabled=selected===serial(todayKey());
- put('movement-count',(m+1)+' / 507');put('movement-title',CONTENT.mechanics[m]||'Movement '+(m+1));el('movement-image').alt='Henry T. Brown’s original illustration of movement '+(m+1);
- mechanicalUrl='https://507movements.com/mm_'+num+'.html';el('movement-page').href=mechanicalUrl;el('movement-sim').href='https://507simulations.com/movement/'+num+'/';
  const wisdom=CONTENT.wisdom[w];put('wisdom-tradition',wisdom.tradition);put('wisdom-quote','“'+wisdom.quote+'”');put('wisdom-source',wisdom.source);put('wisdom-meaning',wisdom.meaning);put('wisdom-practice',wisdom.practice);el('wisdom-link').href=wisdom.url;
  const word=CONTENT.words[e];put('english-word',word[0]);put('english-part',word[1]);put('english-definition',word[2]);put('english-example',word[3]);el('dictionary').href='https://www.merriam-webster.com/dictionary/'+encodeURIComponent(word[0]);
  el('start').value=startKey;el('start').max=todayKey();showPage(0,focus);
 }
 el('movement-image').addEventListener('error',()=>{el('movement-image').hidden=true;el('image-fallback').hidden=false});
-el('toggle-view').onclick=()=>{staticView=!staticView;updateMechanical()};
 el('prev').onclick=()=>{if(selected>startDay){selected--;renderDate()}};
 function nextEdition(focus=false){selected++;renderDate(focus)}
 el('next').onclick=()=>nextEdition();
