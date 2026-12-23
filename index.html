@@ -28,7 +28,7 @@ This is a plain HTML app, not a framework project.
 h1,h2,h3,p{margin:0}h1{font:500 clamp(36px,5vw,60px)/1.03 Georgia,serif;letter-spacing:-.045em}
 button,a{touch-action:manipulation}button{appearance:none;font:inherit;font-size:14px;font-weight:650;cursor:pointer;padding:10px 15px;border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:7px;min-height:43px}button:hover:not(:disabled){border-color:var(--accent);background:var(--tint)}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}
 .date-nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:12px}
-.dayline{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:8px 0 10px;color:var(--muted);font-size:13px}
+#status{margin:8px 0 10px;color:var(--muted);font-size:13px}
 .weather{display:flex;align-items:center;gap:13px;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:11px 14px;margin:0 0 12px;box-shadow:var(--shadow);min-height:58px}.weather-icon{font-size:30px;line-height:1}.weather-main{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.weather-main strong{font:500 18px Georgia,serif}.weather-details{color:var(--muted);font-size:13px;margin-left:auto;text-align:right}.weather button{min-height:32px;padding:4px 8px;border:0;background:transparent;font-size:17px}.weather-error{font-size:13px;color:var(--muted)}
 article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);border:0;border-radius:10px;box-shadow:var(--shadow);min-width:0}
 .eyebrow{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:750;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:24px}
@@ -51,7 +51,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 .ops{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:14px;font-weight:650}
 .wisdom-quote{font:italic clamp(25px,4vw,37px)/1.5 Georgia,serif;margin:8px 0 20px;max-width:790px}.wisdom-source{color:var(--muted);font-size:14px;margin-bottom:28px}.wisdom-block{border-top:1px solid var(--line);padding-top:18px;margin-top:17px;max-width:750px}.wisdom-block h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:7px}.wisdom-block p{font:19px/1.65 Georgia,serif}.wisdom-practice{background:var(--tint);border-radius:8px;padding:17px 19px}
 [hidden]{display:none!important}footer{border-top:1px solid var(--line);margin-top:26px;padding-top:15px;color:var(--muted);font-size:12px}details{max-width:680px}summary{cursor:pointer;color:var(--accent);font-weight:650}details p{margin:7px 0}input[type=date]{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:7px;font:inherit;margin:5px}
-@media(max-width:620px){.wrap{padding:18px 13px}.masthead{align-items:start;flex-direction:column;gap:14px}.weather{gap:9px;padding:9px 11px}.weather-icon{font-size:26px}.weather-details{font-size:12px}.steps button{padding:6px 10px;font-size:12px}.choices{grid-template-columns:1fr}.review-row{grid-template-columns:1fr 1fr 17px}.page-nav button{max-width:55%}.english{min-height:310px}.illustration img{height:240px}.wisdom-block p{font-size:18px}}
+@media(max-width:620px){.wrap{padding:18px 13px}.masthead{align-items:start;flex-direction:column;gap:14px}.weather{gap:9px;padding:9px 11px}.weather-icon{font-size:26px}.weather-details{font-size:12px}.steps button{padding:6px 10px;font-size:12px}.choices{grid-template-columns:1fr}.review-row{grid-template-columns:1fr 1fr 17px}.page-nav button{max-width:55%}body[data-page="4"] .page-nav:has(#page-next:enabled){flex-wrap:wrap}body[data-page="4"] #page-next:enabled{width:100%;max-width:none}.english{min-height:310px}.illustration img{height:240px}.wisdom-block p{font-size:18px}}
 .tech-body{max-width:740px;font-size:17px;line-height:1.65;margin-top:18px}.tech-body p{margin:0 0 15px}.tech-body pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--tint);padding:12px;border-radius:7px;font-size:14px}.tech-question{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}.tech-question h3{font-size:17px;line-height:1.4}.tech-question .choices{grid-template-columns:1fr}.tech-question .choice{min-height:43px;font-size:15px}.learning-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}.learning-nav .primary{margin-left:auto}.tech-summary{margin-top:20px}.tech-body a{overflow-wrap:anywhere}.tech-exercise{border-left:2px solid var(--gold);padding-left:12px;margin:18px 0}.tech-exercise h3{font-size:15px;margin-bottom:6px}
 </style>
 </head>
@@ -60,7 +60,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 <header class="masthead">
 <div><div class="date" id="date"></div><h1>Morning Edition</h1></div>
 </header>
-<div class="dayline"><span id="day"></span><span id="status" role="status"></span></div>
+<div id="status" role="status"></div>
 <!-- Weather is shown on the opening Word page only. -->
 <section class="weather" aria-label="Today's Sacramento weather">
 <div class="weather-icon" id="weather-icon" aria-hidden="true">…</div>
@@ -157,7 +157,7 @@ const el=id=>document.getElementById(id);
 const DAY=86400000;
 const QUIZ_LENGTH=10;
 const SACRAMENTO={latitude:38.5816,longitude:-121.4944};
-const STORAGE={start:'morning-edition-start-v1',missed:'morning-edition-missed-spanish-v1',weather:'morning-edition-weather-v1',routine:'morning-edition-routine-v1'};
+const STORAGE={start:'morning-edition-start-v1',missed:'morning-edition-missed-spanish-v1',weather:'morning-edition-weather-v1',routine:'morning-edition-routine-v1',partial:'morning-edition-routine-partial-v1'};
 const pad=n=>String(n).padStart(2,'0');
 const localKey=d=>[d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-');
 const serial=key=>{const [y,m,d]=key.split('-').map(Number);return Math.floor(Date.UTC(y,m-1,d)/DAY)};
@@ -172,14 +172,21 @@ saveStart();
 let activeSpanish='',staticView=navigator.onLine===false,mechanicalUrl='';
 let quiz;
 const pageNames=['Word of the Day','Spanish quiz','Mechanical movements','Daily wisdom','Tech Talk'];
-function morningRoutineComplete(){
- const spanishDone=spanish.quizzes.some(q=>q.completedOn===todayKey());
- const techDone=Object.values(tech.completed).includes(todayKey());
- if(spanishDone&&techDone){
-  let dates=[];try{dates=JSON.parse(localStorage.getItem(STORAGE.routine)||'[]');if(!Array.isArray(dates))dates=[]}catch(e){}
-  if(!dates.includes(todayKey())){dates.push(todayKey());try{localStorage.setItem(STORAGE.routine,JSON.stringify(dates))}catch(e){}}
- }
- return spanishDone&&techDone;
+const editionKey=()=>new Date(selected*DAY).toISOString().slice(0,10);
+const historyDates=readState(STORAGE.routine,[]);
+const completedEditions=new Set(Array.isArray(historyDates)?historyDates:[]);
+// An unfinished edition needs only the name of the activity already completed.
+const partial=readState(STORAGE.partial,null)??{};
+function recordActivity(activity){
+ const key=editionKey();
+ if(completedEditions.has(key)||partial[key]===activity)return;
+ if(partial[key]){
+  completedEditions.add(key);
+  saveState(STORAGE.routine,[...completedEditions]);
+  delete partial[key];
+ }else partial[key]=activity;
+ saveState(STORAGE.partial,partial);
+ if(page===pageNames.length-1)updateRoutineAction();
 }
 // Deterministic shuffling keeps each calendar day's choices stable while revisiting.
 function rng(seed){let x=(seed>>>0)||1;return ()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)/4294967296}}
@@ -270,6 +277,7 @@ function quizFocus(){el(quiz.position>=quiz.questions.length?'result-title':'spa
 el('quiz-next').onclick=()=>{
  if(quiz.position>=quiz.questions.length||quiz.answers[quiz.position]===undefined)return;
  quiz.position++;if(quiz.position>=quiz.questions.length)quiz.completedOn=todayKey();saveSpanish();renderQuiz();quizFocus();
+ if(quiz.completedOn)recordActivity('spanish');
 };
 el('retry').onclick=()=>{quiz.answers=[];quiz.position=0;quiz.completedOn=null;saveSpanish();renderQuiz();quizFocus()};
 el('spanish-next').onclick=()=>{if(spanishIndex<spanish.quizzes.length-1)selectSpanish(spanishIndex+1);else appendSpanish();renderQuiz();quizFocus()};
@@ -290,6 +298,13 @@ function resumeTech(){
 }
 function saveTech(){tech.current=lessons[techIndex].id;saveState(TECH_KEY,tech)}
 resumeTech();
+// Import the old calendar-based status once, before browsing other editions.
+if(readState(STORAGE.partial,null)===null){
+ const today=todayKey();
+ if(spanish.quizzes.some(q=>q.completedOn===today))recordActivity('spanish');
+ if(Object.values(tech.completed).includes(today))recordActivity('tech');
+ saveState(STORAGE.partial,partial);
+}
 // Set a URL after the repository is established, or infer a project Pages URL.
 const REPOSITORY_URL='';
 function projectRepoUrl(){
@@ -348,6 +363,7 @@ function answerTech(l,q,j){
  else if(!tech.missed.includes(q.id))tech.missed.push(q.id);
  if(l.questions.every(x=>Number.isInteger(tech.answers[l.id][x.id])))tech.completed[l.id]=todayKey();
  saveTech();
+ if(tech.completed[l.id])recordActivity('tech');
 }
 function selectTech(i){techIndex=i;saveTech();renderTech();el('tech-title').focus({preventScroll:true});window.scrollTo(0,0)}
 function retryTech(i){const l=lessons[i];delete tech.answers[l.id];delete tech.completed[l.id];selectTech(i)}
@@ -378,6 +394,12 @@ async function loadWeather(){
 }
 el('weather-refresh').onclick=loadWeather;
 
+function updateRoutineAction(){
+ const done=completedEditions.has(editionKey());
+ put('page-next',done?'Would you like to move on to the next day?':'Complete routine');
+ el('page-next').disabled=!done;
+ el('routine-complete').hidden=!done;
+}
 function showPage(n,focus=true){
  page=Math.max(0,Math.min(pageNames.length-1,n));
  document.body.dataset.page=String(page);
@@ -385,35 +407,37 @@ function showPage(n,focus=true){
  for(let i=0;i<pageNames.length;i++)el('page-'+i).hidden=i!==page;
  put('page-label','Page '+(page+1)+' of '+pageNames.length);el('page-back').disabled=page===0;
  put('page-back',page===0?'← Back':'← '+pageNames[page-1]);
- const routineComplete=morningRoutineComplete();
  if(page===pageNames.length-1){
-  put('page-next',routineComplete?'Routine complete':'Complete routine');
-  el('page-next').disabled=!routineComplete;
+  updateRoutineAction();
  }else{
+  el('routine-complete').hidden=true;
   el('page-next').disabled=false;
   put('page-next',page===pageNames.length-2?'Tech Talk →':pageNames[page+1]+' →');
  }
- el('routine-complete').hidden=page!==4||!routineComplete;
  if(page===1)renderQuiz();if(page===4)renderTech();updateMechanical();
  if(focus){el(['english-word',quiz.position>=quiz.questions.length?'result-title':'spanish-word','movement-title','wisdom-quote','tech-title'][page]).focus({preventScroll:true});window.scrollTo({top:0,behavior:'auto'})}
 }
 el('page-back').onclick=()=>{if(page>0)showPage(page-1)};
-el('page-next').onclick=()=>{if(page<pageNames.length-1)showPage(page+1)};
-function renderDate(){
+el('page-next').onclick=()=>{
+ if(page<pageNames.length-1)showPage(page+1);
+ else if(completedEditions.has(editionKey()))nextEdition(true);
+};
+function renderDate(focus=false){
  const index=Math.max(0,selected-startDay),m=index%507,w=index%CONTENT.wisdom.length,e=index%CONTENT.words.length;
  const num=String(m+1).padStart(3,'0'),d=new Date(selected*DAY);
  put('date',new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(d));
- put('day','Day '+(index+1)+(selected===serial(todayKey())?' · Today':''));el('prev').disabled=selected<=startDay;el('today').disabled=selected===serial(todayKey());
+ el('prev').disabled=selected<=startDay;el('today').disabled=selected===serial(todayKey());
  put('movement-count',(m+1)+' / 507');put('movement-title',CONTENT.mechanics[m]||'Movement '+(m+1));el('movement-image').alt='Henry T. Brown’s original illustration of movement '+(m+1);
  mechanicalUrl='https://507movements.com/mm_'+num+'.html';el('movement-page').href=mechanicalUrl;el('movement-sim').href='https://507simulations.com/movement/'+num+'/';
  const wisdom=CONTENT.wisdom[w];put('wisdom-tradition',wisdom.tradition);put('wisdom-quote','“'+wisdom.quote+'”');put('wisdom-source',wisdom.source);put('wisdom-meaning',wisdom.meaning);put('wisdom-practice',wisdom.practice);el('wisdom-link').href=wisdom.url;
  const word=CONTENT.words[e];put('english-word',word[0]);put('english-part',word[1]);put('english-definition',word[2]);put('english-example',word[3]);el('dictionary').href='https://www.merriam-webster.com/dictionary/'+encodeURIComponent(word[0]);
- el('start').value=startKey;el('start').max=todayKey();showPage(0,false);
+ el('start').value=startKey;el('start').max=todayKey();showPage(0,focus);
 }
 el('movement-image').addEventListener('error',()=>{el('movement-image').hidden=true;el('image-fallback').hidden=false});
 el('toggle-view').onclick=()=>{staticView=!staticView;updateMechanical()};
 el('prev').onclick=()=>{if(selected>startDay){selected--;renderDate()}};
-el('next').onclick=()=>{selected++;renderDate()};
+function nextEdition(focus=false){selected++;renderDate(focus)}
+el('next').onclick=()=>nextEdition();
 el('today').onclick=()=>{selected=serial(todayKey());renderDate()};
 el('speak').onclick=()=>{
  if(!('speechSynthesis' in window)){put('status','Speech is not available in this browser.');return}
