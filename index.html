@@ -20,7 +20,7 @@ This is a plain HTML app, not a framework project.
 <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
 <style>
 /* ======================== COLOR PALETTE ======================== */
-:root{color-scheme:light;--sky:#C2DBFA;--pink:#F5BFDB;--ink:#222448;--cobalt:#263D9C;--paper:#FAF9FF;--bg:var(--sky);--muted:#55577a;--line:#d8d7e8;--accent:var(--cobalt);--tint:#efeff8;--gold:#263D9C;--ok:#27603c;--wrong:#932d2d;--shadow:0 3px 14px #22244812}
+:root{color-scheme:light;--sky:#C2DBFA;--pink:#F5BFDB;--ink:#222448;--cobalt:#263D9C;--paper:#EDE8D8;--bg:var(--sky);--muted:#55577a;--line:#d8d7e8;--accent:var(--cobalt);--tint:#efeff8;--gold:#263D9C;--ok:#27603c;--wrong:#932d2d;--shadow:0 3px 14px #22244812}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body[data-page="0"],body[data-page="2"],body[data-page="4"]{--bg:var(--sky)}body[data-page="1"],body[data-page="3"]{--bg:var(--pink)}
 .wrap{max-width:1060px;margin:auto;padding:28px clamp(18px,4vw,52px) 36px}
 .masthead{display:flex;align-items:end;justify-content:space-between;gap:18px;padding:0 0 18px;border-bottom:3px double var(--accent)}
@@ -40,7 +40,7 @@ article{background:var(--paper);color:var(--ink);padding:clamp(20px,4vw,42px);bo
 .primary{background:var(--cobalt);color:white;border-color:var(--cobalt)}.primary:hover:not(:disabled){background:#1d307d;color:white}
 .page-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0}.page-nav p{font-size:13px;color:var(--muted);align-self:center}.page-nav .primary{min-width:min(235px,55%);font-size:16px}.optional-learning{font-size:13px;color:var(--muted);margin-top:10px}.routine-complete{background:var(--paper);border:0;border-radius:9px;padding:16px;margin-top:18px}.routine-complete strong{display:block;font:500 22px Georgia,serif}.routine-complete p{margin-top:4px}
 .quiz-meta{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin-bottom:8px}
-.progress{height:5px;background:var(--tint);border-radius:8px;overflow:hidden;margin:0 0 24px}.progress span{height:100%;display:block;background:var(--accent);width:0;transition:width .2s}
+.progress{height:5px;border-radius:8px;overflow:hidden;margin:0 0 24px}.progress span{height:100%;display:block;background:var(--accent);width:0;transition:width .2s}
 .quiz-prompt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0 18px}.quiz-prompt h2{font-size:clamp(30px,4.5vw,45px)}.quiz-prompt button{font-size:13px}
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.choice{display:flex;align-items:center;justify-content:start;gap:10px;text-align:left;min-height:57px;font-size:16px;font-weight:550;color:var(--ink);padding:12px 15px}.choice b{font-size:12px;color:var(--muted);width:20px;flex-shrink:0}
 .choice:disabled{opacity:.76;cursor:default}.choice.correct{border:2px solid var(--ok);background:var(--tint);opacity:1;color:var(--ok)}.choice.incorrect{border:2px solid var(--wrong);opacity:1;color:var(--wrong)}
