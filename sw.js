@@ -1,6 +1,6 @@
 // Cache the complete local app shell; prefer fresh published files when online.
 // Bump CACHE_VERSION when changing the shell or adding required assets.
-const CACHE_VERSION = 'morning-edition-v8';
+const CACHE_VERSION = 'morning-edition-v9';
 const LOCAL_FILES = [
   './', './index.html', './manifest.json',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/maskable-512.png',
